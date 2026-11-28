@@ -421,19 +421,19 @@
   "date": "2026-11-28",
   "weekday": "суббота",
   "wd": 5,
-  "tmax": 11.8,
+  "tmax": 12.4,
   "tmin": -0.4,
-  "feel_max": 8.8,
+  "feel_max": 9.5,
   "feel_min": -3.9,
-  "eve": 5.8,
-  "eve_feel": 3.6,
+  "eve": 6.1,
+  "eve_feel": 3.7,
   "precip": 0.0,
   "pop": 0,
   "code": 3,
   "sky": "пасмурно",
-  "wind": 8.0,
-  "eff": 10.3,
+  "wind": 8.4,
+  "eff": 10.9,
   "season": "cm",
-  "at": "10:57"
+  "at": "17:54"
  }
 }
