@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T22:43+04:00",
+ "updated": "2026-11-29T10:24+04:00",
  "sizes": "Размеры по портрету: верх S (свободный) / M (трикотаж) / L (slim, рубашки); Zara-этикетки 38–42 для брюк; пиджак EU 50–52 (плечи 48,5); низ M или 38/40, длину проверять; обувь EU 42–43 (стопа 25,5, широкая)",
  "plan": [
   {
@@ -26,8 +26,6 @@
    ],
    "sizes_avail": [
     "40",
-    "42",
-    "44",
     "48"
    ],
    "mine": [
@@ -1125,12 +1123,9 @@
     "L-XL"
    ],
    "sizes_avail": [
-    "S-M",
     "L-XL"
    ],
-   "mine": [
-    "S-M"
-   ],
+   "mine": [],
    "need_size": true,
    "comp": "Outer Shell: 55% polyester, 45% elastodiene, 100% cow leather",
    "img": "https://static.zara.net/assets/public/e095/cb94/fab4478faed0/ecbf0232a492/02823301711-e1/02823301711-e1.jpg?ts=1784530636458&w=750",
@@ -1175,13 +1170,11 @@
    ],
    "sizes_avail": [
     "S",
-    "M",
     "L",
     "XL"
    ],
    "mine": [
     "S",
-    "M",
     "L"
    ],
    "need_size": true,
@@ -1232,12 +1225,8 @@
    "sizes_all": [
     "Default Title"
    ],
-   "sizes_avail": [
-    "Default Title"
-   ],
-   "mine": [
-    "Default Title"
-   ],
+   "sizes_avail": [],
+   "mine": [],
    "need_size": false,
    "comp": "",
    "img": "assets/prem/p-conquest.webp",
@@ -1471,7 +1460,6 @@
    "sizes_avail": [
     "5",
     "6.5",
-    "7",
     "7.5",
     "8",
     "8.5",
@@ -2114,12 +2102,10 @@
    "sizes_avail": [
     "40",
     "41",
-    "42",
-    "43"
+    "42"
    ],
    "mine": [
-    "42",
-    "43"
+    "42"
    ],
    "need_size": true,
    "comp": "Upper: 80% cow leather, 15% polyester, 5% elastodiene; Lining: 100% polyester; Sole: 100% sbs; Insole: 86% polyamide, 14% elastane",
@@ -2144,8 +2130,12 @@
     "95 (L)",
     "100 (XL)"
    ],
-   "sizes_avail": [],
-   "mine": [],
+   "sizes_avail": [
+    "90 (M)"
+   ],
+   "mine": [
+    "90 (M)"
+   ],
    "need_size": true,
    "comp": "Outer Shell: 100% cow leather",
    "img": "assets/items/belt.webp",
@@ -2235,8 +2225,12 @@
     "L",
     "XL"
    ],
-   "sizes_avail": [],
-   "mine": [],
+   "sizes_avail": [
+    "L"
+   ],
+   "mine": [
+    "L"
+   ],
    "need_size": true,
    "comp": "Outer Shell: 100% cotton",
    "img": "assets/items/halfzip.webp",
@@ -2360,7 +2354,7 @@
     "47"
    ],
    "sizes_avail": [
-    "41",
+    "40",
     "44"
    ],
    "mine": [],
@@ -2418,12 +2412,9 @@
     "47"
    ],
    "sizes_avail": [
-    "39",
-    "42"
+    "39"
    ],
-   "mine": [
-    "42"
-   ],
+   "mine": [],
    "need_size": true,
    "comp": "Upper: 100% cow leather; Lining: 100% polyester; Sole: 100% rubber; Insole: 86% polyamide, 14% elastane",
    "img": "assets/prem/x-meermin-loafer-suede.webp",
@@ -3010,8 +3001,12 @@
     "L",
     "XL"
    ],
-   "sizes_avail": [],
-   "mine": [],
+   "sizes_avail": [
+    "M"
+   ],
+   "mine": [
+    "M"
+   ],
    "need_size": true,
    "comp": "Outer Shell: 70% cotton, 30% wool",
    "img": "assets/moodi/c-cable.webp",
@@ -3122,9 +3117,11 @@
     "XL"
    ],
    "sizes_avail": [
-    "XL"
+    "M"
    ],
-   "mine": [],
+   "mine": [
+    "M"
+   ],
    "need_size": true,
    "comp": "Outer Shell: 100% wool; Lining: 100% polyester",
    "img": "assets/moodi/d-coat.webp",
@@ -3205,9 +3202,7 @@
     "42",
     "44"
    ],
-   "sizes_avail": [
-    "42"
-   ],
+   "sizes_avail": [],
    "mine": [],
    "need_size": true,
    "comp": "Outer Shell: 100% wool",
@@ -3270,8 +3265,14 @@
     "90 (M)",
     "95 (L)"
    ],
-   "sizes_avail": [],
-   "mine": [],
+   "sizes_avail": [
+    "85 (S)",
+    "90 (M)"
+   ],
+   "mine": [
+    "85 (S)",
+    "90 (M)"
+   ],
    "need_size": true,
    "comp": "Outer Shell: 100% cow leather",
    "img": "assets/moodi/d-belt.webp",
@@ -3304,12 +3305,8 @@
    "sizes_all": [
     "Default Title"
    ],
-   "sizes_avail": [
-    "Default Title"
-   ],
-   "mine": [
-    "Default Title"
-   ],
+   "sizes_avail": [],
+   "mine": [],
    "need_size": false,
    "comp": "",
    "img": "assets/prem/p-bb54.webp",
@@ -4412,12 +4409,8 @@
     "L",
     "XL"
    ],
-   "sizes_avail": [
-    "M"
-   ],
-   "mine": [
-    "M"
-   ],
+   "sizes_avail": [],
+   "mine": [],
    "need_size": true,
    "comp": "Outer Shell: 100% wool",
    "img": "assets/cat/cz-knit-polo.webp",
@@ -4725,12 +4718,10 @@
     "XL"
    ],
    "sizes_avail": [
-    "S",
     "M",
     "L"
    ],
    "mine": [
-    "S",
     "M",
     "L"
    ],
@@ -5092,8 +5083,12 @@
     "L",
     "XL"
    ],
-   "sizes_avail": [],
-   "mine": [],
+   "sizes_avail": [
+    "S"
+   ],
+   "mine": [
+    "S"
+   ],
    "need_size": true,
    "comp": "100% cotton",
    "img": "assets/cat/md-ls-polo.webp",
@@ -5376,7 +5371,9 @@
     "44",
     "46"
    ],
-   "sizes_avail": [],
+   "sizes_avail": [
+    "46"
+   ],
    "mine": [],
    "need_size": true,
    "comp": "Outer Shell: 100% wool",
@@ -6525,7 +6522,6 @@
     "10.5 908",
     "11 908",
     "11.5 908",
-    "13 908",
     "14 908"
    ],
    "mine": [
@@ -8091,12 +8087,8 @@
     "44",
     "45"
    ],
-   "sizes_avail": [
-    "42"
-   ],
-   "mine": [
-    "42"
-   ],
+   "sizes_avail": [],
+   "mine": [],
    "need_size": true,
    "comp": "Upper: 70% polyurethane thermoplastic, 30% polyester; Lining: 85% polyester, 15% elastane; Sole: 100% rubber; Insole: 80% polyester, 20% ethylene vinyl acetate; Tongue: 100% polyurethane",
    "img": "assets/care/run-zara.webp",
@@ -8109,15 +8101,9 @@
    "url": "https://nike.ge/product/nike-air-zoom-pegasus-40/",
    "plan_price": 195,
    "group": "site",
-   "ok": true,
-   "price": 195,
-   "price_foreign": 195.0,
-   "cur": "GEL",
-   "old": null,
-   "need_size": false,
-   "in_stock": true,
-   "img": "assets/care/run-peg40.webp",
-   "note": ""
+   "ok": false,
+   "err": "nike.ge: цены в разметке страницы нет",
+   "img": "assets/care/run-peg40.webp"
   },
   {
    "id": "run-peg41gtx",
@@ -8126,15 +8112,9 @@
    "url": "https://nike.ge/product/nike-air-zoom-pegasus-41-gtx/",
    "plan_price": 200,
    "group": "site",
-   "ok": true,
-   "price": 200,
-   "price_foreign": 200.0,
-   "cur": "GEL",
-   "old": null,
-   "need_size": false,
-   "in_stock": true,
-   "img": "assets/care/run-peg41gtx.webp",
-   "note": ""
+   "ok": false,
+   "err": "nike.ge: цены в разметке страницы нет",
+   "img": "assets/care/run-peg41gtx.webp"
   },
   {
    "id": "shave-razor",
@@ -8209,8 +8189,12 @@
     "Extra Large / Navy / Standard",
     "XX Large / Navy / Standard"
    ],
-   "sizes_avail": [],
-   "mine": [],
+   "sizes_avail": [
+    "Large / Navy / Standard"
+   ],
+   "mine": [
+    "Large / Navy / Standard"
+   ],
    "need_size": true,
    "comp": "",
    "img": "assets/sport/eee62c3a9f2d.webp",
@@ -8702,6 +8686,7 @@
     "S",
     "M",
     "L",
+    "XL",
     "XXL"
    ],
    "mine": [
@@ -9296,7 +9281,9 @@
     "L",
     "XL"
    ],
-   "sizes_avail": [],
+   "sizes_avail": [
+    "S"
+   ],
    "mine": [],
    "need_size": true,
    "comp": "Outer Shell: 83% cotton, 17% polyester",
@@ -9429,12 +9416,8 @@
     "46",
     "47"
    ],
-   "sizes_avail": [
-    "43"
-   ],
-   "mine": [
-    "43"
-   ],
+   "sizes_avail": [],
+   "mine": [],
    "need_size": true,
    "comp": "Upper: 100% cow leather; Lining: 64% polyester, 36% cotton; Sole: 100% sbs; Insole: 65% cotton, 35% polyester; Tongue: 100% cow leather",
    "img": "assets/sport/e01f5670c7ad.webp",
@@ -9516,9 +9499,7 @@
     "45"
    ],
    "sizes_avail": [
-    "41",
-    "42",
-    "44"
+    "42"
    ],
    "mine": [
     "42"
@@ -10547,9 +10528,46 @@
      "price": 159.0
     }
    ]
+  },
+  {
+   "pid": "558231297",
+   "name": "LOOSE-FIT JEANS",
+   "url": "https://www.zara.com/ge/en/loose-fit-jeans-p03409307.html?v1=558231297",
+   "price": 99.0,
+   "old": 179.0,
+   "disc": 45,
+   "cat": "COLLECTION / JEANS / VIEW ALL",
+   "family": "TROUSERS",
+   "comp": "Outer Shell: 82% cotton, 9% viscose, 9% lyocell",
+   "natural": 82.0,
+   "img": "https://static.zara.net/assets/public/b325/a353/999c46aaa7f1/54c34f3f3c7d/05359307822-e1/05359307822-e1.jpg?ts=1788429702077&w=750",
+   "color": "Charcoal",
+   "mine": [],
+   "size_class": "bottom",
+   "verdict": "nosize",
+   "reason": "твоего размера нет",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Charcoal",
+     "url": "https://www.zara.com/ge/en/loose-fit-jeans-p03409307.html?v1=558231297",
+     "img": "https://static.zara.net/assets/public/b325/a353/999c46aaa7f1/54c34f3f3c7d/05359307822-e1/05359307822-e1.jpg?ts=1788429702077&w=750",
+     "mine": [],
+     "price": 99.0
+    }
+   ]
   }
  ],
  "markdowns_rejected": [
+  {
+   "name": "100% LYOCELL RELAXED FIT TROUSERS",
+   "url": "https://www.zara.com/ge/en/100-lyocell-relaxed-fit-trousers-p08574310.html?v1=555071598",
+   "price": 79.0,
+   "old": 159.0,
+   "disc": 50,
+   "comp": "Outer Shell: 100% lyocell",
+   "reason": "натуральных волокон 0% — меньше 80%"
+  },
   {
    "name": "LEATHER CHELSEA BOOTS",
    "url": "https://www.zara.com/ge/en/leather-chelsea-boots-p12007820.html?v1=545437163",
@@ -10677,6 +10695,15 @@
    "reason": "натуральных волокон 0% — меньше 80%"
   },
   {
+   "name": "COMFORT SUIT TROUSERS",
+   "url": "https://www.zara.com/ge/en/comfort-suit-trousers-p04404232.html?v1=549809130",
+   "price": 79.0,
+   "old": 159.0,
+   "disc": 50,
+   "comp": "Outer Shell: 54% polyester, 39% viscose, 7% elastane",
+   "reason": "натуральных волокон 0% — меньше 80%"
+  },
+  {
    "name": "NYLON BACKPACK",
    "url": "https://www.zara.com/ge/en/nylon-backpack-p13219820.html?v1=546982301",
    "price": 69.0,
@@ -10684,33 +10711,6 @@
    "disc": 42,
    "comp": "Outer Shell: 100% polyester, 100% polyurethane; Lining: 100% polyester; Filling: 100% polyester",
    "reason": "натуральных волокон 0% — меньше 80%"
-  },
-  {
-   "name": "RUBBERISED CROSSBODY BAG",
-   "url": "https://www.zara.com/ge/en/rubberised-crossbody-bag-p13524820.html?v1=545474832",
-   "price": 39.0,
-   "old": 79.0,
-   "disc": 51,
-   "comp": "Outer Shell: 100% polyester, 100% polyurethane; Lining: 100% polyester",
-   "reason": "натуральных волокон 0% — меньше 80%"
-  },
-  {
-   "name": "RUBBERISED CROSSBODY BAG WITH BUCKLE",
-   "url": "https://www.zara.com/ge/en/rubberised-crossbody-bag-with-buckle-p13519820.html?v1=545474831",
-   "price": 55.0,
-   "old": 99.0,
-   "disc": 44,
-   "comp": "Outer Shell: 100% polyester, 100% polyurethane; Lining: 100% polyester",
-   "reason": "натуральных волокон 0% — меньше 80%"
-  },
-  {
-   "name": "CASUAL LEATHER TRAINERS",
-   "url": "https://www.zara.com/ge/en/casual-leather-trainers-p12349720.html?v1=545456761",
-   "price": 119.0,
-   "old": 219.0,
-   "disc": 46,
-   "comp": "Upper: 100% cow leather; Lining: 64% polyester, 36% cotton; Sole: 100% sbs; Insole: 65% cotton, 35% polyester; Tongue: 100% cow leather",
-   "reason": "подкладка синтетическая"
   },
   {
    "name": "LEATHER CHELSEA BOOTS",
@@ -10722,15 +10722,6 @@
    "reason": "подкладка синтетическая"
   },
   {
-   "name": "LEATHER DRESS SHOES",
-   "url": "https://www.zara.com/ge/en/leather-dress-shoes-p12429820.html?v1=545437123",
-   "price": 119.0,
-   "old": 219.0,
-   "disc": 46,
-   "comp": "Upper: 100% cow leather; Lining: 84% polyester, 16% polyurethane; Sole: 100% sbs; Insole: 100% polyurethane; Tongue: 100% cow leather",
-   "reason": "подкладка синтетическая"
-  },
-  {
    "name": "LEATHER DECK SHOES",
    "url": "https://www.zara.com/ge/en/leather-deck-shoes-p12456720.html?v1=545422634",
    "price": 119.0,
@@ -10738,24 +10729,6 @@
    "disc": 40,
    "comp": "Upper: 100% cow leather; Lining: 100% polyester; Sole: 100% sbs; Insole: 100% polyester; Tongue: 100% cow leather",
    "reason": "подкладка синтетическая"
-  },
-  {
-   "name": "MONOCHROME CHUNKY TRAINERS",
-   "url": "https://www.zara.com/ge/en/monochrome-chunky-trainers-p12201820.html?v1=545422215",
-   "price": 69.0,
-   "old": 119.0,
-   "disc": 42,
-   "comp": "Upper: 100% polyurethane; Lining: 100% polyester; Sole: 100% polyurethane; Insole: 100% polyester; Tongue: 100% polyurethane",
-   "reason": "натуральных волокон 0% — меньше 80%"
-  },
-  {
-   "name": "MONOCHROME CHUNKY TRAINERS",
-   "url": "https://www.zara.com/ge/en/monochrome-chunky-trainers-p12201820.html?v1=545422214",
-   "price": 69.0,
-   "old": 119.0,
-   "disc": 42,
-   "comp": "Upper: 100% polyurethane; Lining: 100% polyester; Sole: 100% polyurethane; Insole: 100% polyester; Tongue: 100% polyurethane",
-   "reason": "натуральных волокон 0% — меньше 80%"
   },
   {
    "name": "CASUAL LEATHER LOAFERS WITH TASSELS",
@@ -10866,9 +10839,9 @@
   "✓ bresciani 93  размер: 9 1 2,10,10 1 2,11,11 1 2,12,12 1 2,13,9 1 2,10,10 1 2,11,11 1 2,12,12 1 2,13",
   "· jazz-club None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
   "✓ ombre-leather 148  размер: 1.7 fl oz,0.34 fl oz,3.4 fl oz,5.0 fl oz",
-  "✓ run-zara 259.0  размер: 42",
-  "✓ run-peg40 195  размер: ",
-  "✓ run-peg41gtx 200  размер: ",
+  "✓ run-zara 259.0  размер: ",
+  "· run-peg40 None  nike.ge: цены в разметке страницы нет",
+  "· run-peg41gtx None  nike.ge: цены в разметке страницы нет",
   "✓ shave-razor 27  размер: ",
   "✓ shave-blades 47  размер: ",
   "✓ shave-gel 20  размер: ",
@@ -10884,7 +10857,7 @@
   "· z-knit-blue~alt None  dressup.ge: цены в разметке страницы нет",
   "✓ w5-polo-white~alt 299  размер: ",
   "✓ w5-sandals~alt 544  размер: ",
-  "✓ sp00 460  размер: ",
+  "✓ sp00 460  размер: Large / Navy / Standard",
   "✓ sp01 469 769 размер: Medium / Oat / Standard,Extra Large / Oat / Standard",
   "✓ sp02 219.0  размер: S,M,L",
   "✓ sp03 179.0  размер: S",
@@ -10923,7 +10896,7 @@
   "✓ sp38 109.0  размер: M",
   "✓ sp39 244  размер: ",
   "✓ sp40 333  размер: ",
-  "✓ sp42 119.0 219.0 размер: 43",
+  "✓ sp42 119.0 219.0 размер: ",
   "✓ sp43 249  размер: ",
   "· sp44 None  Магазин не отдаёт цены скриптам (защита от ботов): проверять вручную",
   "· sp45 None  Магазин не отдаёт цены скриптам (защита от ботов): проверять вручную",
@@ -10967,65 +10940,46 @@
   "✓ sp86 159.0  размер: ",
   "✓ sp87 323  размер: ",
   "Zara: категорий для уценок — 62",
-  "Zara: уценок от 30% — 27"
+  "Zara: уценок от 30% — 24"
  ],
  "weather": {
   "today": {
-   "date": "2026-11-28",
-   "weekday": "суббота",
-   "wd": 5,
-   "tmax": 12.4,
-   "tmin": -0.4,
-   "feel_max": 9.3,
-   "feel_min": -3.9,
-   "eve": 5.1,
-   "eve_feel": 2.8,
-   "precip": 0.0,
-   "pop": 0,
-   "code": 3,
-   "sky": "пасмурно",
-   "wind": 8.4,
-   "eff": 10.9,
-   "season": "cm"
-  },
-  "tomorrow": {
    "date": "2026-11-29",
    "weekday": "воскресенье",
    "wd": 6,
-   "tmax": 8.1,
-   "tmin": 1.0,
-   "feel_max": 4.3,
-   "feel_min": -1.6,
-   "eve": 4.0,
-   "eve_feel": 2.0,
+   "tmax": 8.3,
+   "tmin": 1.4,
+   "feel_max": 4.1,
+   "feel_min": -1.1,
+   "eve": 4.4,
+   "eve_feel": 2.5,
    "precip": 0.0,
-   "pop": 20,
+   "pop": 43,
    "code": 3,
    "sky": "пасмурно",
-   "wind": 11.7,
+   "wind": 13.2,
    "eff": 6.2,
    "season": "win"
   },
+  "tomorrow": {
+   "date": "2026-11-30",
+   "weekday": "понедельник",
+   "wd": 0,
+   "tmax": 8.0,
+   "tmin": 4.1,
+   "feel_max": 5.1,
+   "feel_min": 1.9,
+   "eve": 5.8,
+   "eve_feel": 3.6,
+   "precip": 9.8,
+   "pop": 100,
+   "code": 61,
+   "sky": "дождь",
+   "wind": 9.7,
+   "eff": 6.5,
+   "season": "win"
+  },
   "recent": [
-   {
-    "date": "2026-11-07",
-    "weekday": "суббота",
-    "wd": 5,
-    "tmax": 8.4,
-    "tmin": 6.3,
-    "feel_max": 6.7,
-    "feel_min": 0.9,
-    "eve": 6.7,
-    "eve_feel": 1.2,
-    "precip": 6.9,
-    "pop": 100,
-    "code": 61,
-    "sky": "дождь",
-    "wind": 27.9,
-    "eff": 7.6,
-    "season": "win",
-    "at": "15:30"
-   },
    {
     "date": "2026-11-08",
     "weekday": "воскресенье",
@@ -11405,6 +11359,25 @@
     "eff": 10.9,
     "season": "cm",
     "at": "22:43"
+   },
+   {
+    "date": "2026-11-29",
+    "weekday": "воскресенье",
+    "wd": 6,
+    "tmax": 8.3,
+    "tmin": 1.4,
+    "feel_max": 4.1,
+    "feel_min": -1.1,
+    "eve": 4.4,
+    "eve_feel": 2.5,
+    "precip": 0.0,
+    "pop": 43,
+    "code": 3,
+    "sky": "пасмурно",
+    "wind": 13.2,
+    "eff": 6.2,
+    "season": "win",
+    "at": "10:24"
    }
   ]
  }
