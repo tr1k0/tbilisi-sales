@@ -442,17 +442,17 @@
   "wd": 6,
   "tmax": 8.3,
   "tmin": 1.4,
-  "feel_max": 4.1,
+  "feel_max": 4.3,
   "feel_min": -1.1,
-  "eve": 4.4,
-  "eve_feel": 2.5,
+  "eve": 5.2,
+  "eve_feel": 3.3,
   "precip": 0.0,
-  "pop": 43,
+  "pop": 35,
   "code": 3,
   "sky": "пасмурно",
-  "wind": 13.2,
-  "eff": 6.2,
+  "wind": 12.9,
+  "eff": 6.3,
   "season": "win",
-  "at": "10:24"
+  "at": "17:57"
  }
 }
