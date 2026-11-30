@@ -459,19 +459,19 @@
   "date": "2026-11-30",
   "weekday": "понедельник",
   "wd": 0,
-  "tmax": 7.0,
+  "tmax": 7.3,
   "tmin": 4.4,
-  "feel_max": 4.5,
+  "feel_max": 4.6,
   "feel_min": 2.1,
-  "eve": 5.3,
-  "eve_feel": 3.1,
-  "precip": 9.7,
+  "eve": 5.6,
+  "eve_feel": 3.3,
+  "precip": 9.5,
   "pop": 100,
   "code": 61,
   "sky": "дождь",
-  "wind": 8.0,
-  "eff": 5.8,
+  "wind": 8.7,
+  "eff": 5.9,
   "season": "win",
-  "at": "11:04"
+  "at": "20:35"
  }
 }
