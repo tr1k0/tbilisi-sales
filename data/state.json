@@ -3,7 +3,7 @@
   "w1-jeans": {
    "price": 129.0,
    "mine": [
-    "40"
+    "38"
    ]
   },
   "w1-oxford": {
@@ -54,7 +54,8 @@
   "w4-trousers": {
    "price": 400.0,
    "mine": [
-    "38"
+    "38",
+    "40"
    ]
   },
   "w5-chino-navy": {
@@ -416,7 +417,7 @@
    "old": null
   },
   "pf-camp": {
-   "price": 463,
+   "price": 466,
    "old": null
   },
   "cz-pima-polo": {
@@ -524,8 +525,8 @@
    "old": null
   },
   "sebago-dock": {
-   "price": 267,
-   "old": 546
+   "price": 546,
+   "old": null
   },
   "cz-laptop": {
    "price": 259.0,
@@ -596,20 +597,20 @@
    "old": null
   },
   "dents-gloves": {
-   "price": 162,
-   "old": 231
+   "price": 231,
+   "old": null
   },
   "cz-tie": {
    "price": 109.0,
    "old": null
   },
   "cdlp-boxer": {
-   "price": 292,
-   "old": 450
+   "price": 450,
+   "old": null
   },
   "sunspel-boxer": {
-   "price": 435,
-   "old": 544
+   "price": 544,
+   "old": null
   },
   "bresciani": {
    "price": 93,
@@ -757,7 +758,9 @@
   },
   "w5-belt-woven~1": {
    "price": 190.0,
-   "mine": []
+   "mine": [
+    "90"
+   ]
   },
   "w5-belt-woven~2": {
    "price": 290.0,
@@ -771,10 +774,12 @@
   },
   "w5-belt-woven~4": {
    "price": 109.0,
-   "mine": []
+   "mine": [
+    "S-M"
+   ]
   },
   "p-coat": {
-   "price": 1608,
+   "price": 2219,
    "mine": []
   },
   "p-allsaints": {
@@ -804,14 +809,14 @@
    ]
   },
   "p-straps~2": {
-   "price": 132,
+   "price": 175,
    "mine": [
     "Stainless Steel",
     "Black PVD"
    ]
   },
   "p-straps~3": {
-   "price": 152,
+   "price": 202,
    "mine": [
     "18mm",
     "20mm",
@@ -871,7 +876,7 @@
    "old": null
   },
   "shave-razor": {
-   "price": 27,
+   "price": 55,
    "old": null
   },
   "shave-blades": {
@@ -896,16 +901,23 @@
   },
   "z-retro": {
    "price": 179.0,
-   "mine": []
+   "mine": [
+    "42",
+    "43"
+   ]
   },
   "z-knit-blue": {
    "price": 159.0,
-   "mine": []
+   "mine": [
+    "M"
+   ]
   },
   "z-track": {
    "price": 179.0,
    "mine": [
-    "S"
+    "S",
+    "M",
+    "L"
    ]
   },
   "z-cap": {
@@ -987,12 +999,12 @@
    "old": null
   },
   "sp11": {
-   "price": 284,
-   "old": 578
+   "price": 578,
+   "old": null
   },
   "sp12": {
-   "price": 695,
-   "old": 864
+   "price": 864,
+   "old": null
   },
   "sp14": {
    "price": 969,
@@ -1047,8 +1059,8 @@
    "old": null
   },
   "sp27": {
-   "price": 848,
-   "old": 1055
+   "price": 1055,
+   "old": null
   },
   "sp28": {
    "price": 428,
@@ -1071,8 +1083,8 @@
    "old": null
   },
   "sp33": {
-   "price": 261,
-   "old": 460
+   "price": 460,
+   "old": null
   },
   "sp34": {
    "price": 396,
@@ -1083,8 +1095,8 @@
    "old": null
   },
   "sp37": {
-   "price": 208,
-   "old": 297
+   "price": 297,
+   "old": null
   },
   "sp38": {
    "price": 109.0,
@@ -1119,8 +1131,8 @@
    "old": null
   },
   "sp49": {
-   "price": 78,
-   "old": 130
+   "price": 130,
+   "old": null
   },
   "sp50": {
    "price": 159,
@@ -1167,8 +1179,8 @@
    "old": 460
   },
   "sp61": {
-   "price": 397,
-   "old": 492
+   "price": 492,
+   "old": null
   },
   "sp62": {
    "price": 492,
@@ -1215,20 +1227,20 @@
    "old": 769
   },
   "sp74": {
-   "price": 200,
-   "old": 492
+   "price": 492,
+   "old": null
   },
   "sp75": {
-   "price": 200,
-   "old": 492
+   "price": 492,
+   "old": null
   },
   "sp76": {
    "price": 969,
    "old": null
   },
   "sp77": {
-   "price": 240,
-   "old": 587
+   "price": 587,
+   "old": null
   },
   "sp79": {
    "price": 627,
@@ -1239,8 +1251,8 @@
    "old": null
   },
   "sp83": {
-   "price": 190,
-   "old": 238
+   "price": 238,
+   "old": null
   },
   "sp84": {
    "price": 265,
@@ -1270,7 +1282,7 @@
    "checked": "2026-12-01"
   },
   "569460886": {
-   "checked": "2026-11-30"
+   "checked": "2026-12-01"
   },
   "565424837": {
    "checked": "2026-12-01"
@@ -1298,12 +1310,12 @@
    "told_price": 159.0
   },
   "549169924": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-01",
    "told": "2026-11-05",
    "told_price": 159.0
   },
   "545465619": {
-   "checked": "2026-11-28",
+   "checked": "2026-12-01",
    "told": "2026-11-10",
    "told_price": 99.0
   },
@@ -1335,25 +1347,25 @@
    "checked": "2026-12-01"
   },
   "555354849": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-01",
    "told": "2026-11-11",
    "told_price": 99.0
   },
   "545465620": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-01",
    "told": "2026-11-05",
    "told_price": 99.0
   },
   "555071597": {
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   "545422945": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-01",
    "told": "2026-11-05",
    "told_price": 99.0
   },
   "555354850": {
-   "checked": "2026-11-20",
+   "checked": "2026-12-01",
    "told": "2026-11-05",
    "told_price": 99.0
   },
@@ -1361,20 +1373,22 @@
    "checked": "2026-12-01"
   },
   "545422944": {
-   "checked": "2026-11-06"
+   "checked": "2026-12-01",
+   "told": "2026-12-01",
+   "told_price": 99.0
   },
   "545422942": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "told": "2026-11-11",
    "told_price": 99.0
   },
   "545490745": {
-   "checked": "2026-11-24",
+   "checked": "2026-12-01",
    "told": "2026-11-12",
    "told_price": 75.0
   },
   "547145160": {
-   "checked": "2026-11-29",
+   "checked": "2026-12-01",
    "told": "2026-11-10",
    "told_price": 99.0
   },
@@ -1384,7 +1398,7 @@
    "told_price": 75.0
   },
   "585541385": {
-   "checked": "2026-11-29",
+   "checked": "2026-12-01",
    "told": "2026-11-10",
    "told_price": 99.0
   },
@@ -1422,15 +1436,15 @@
    "told_price": 99.0
   },
   "558231297": {
-   "checked": "2026-11-29",
+   "checked": "2026-12-01",
    "told": "2026-11-28",
    "told_price": 99.0
   },
   "545422215": {
-   "checked": "2026-11-30"
+   "checked": "2026-12-01"
   },
   "545437123": {
-   "checked": "2026-11-28"
+   "checked": "2026-12-01"
   },
   "545422214": {
    "checked": "2026-11-30"
@@ -1439,10 +1453,10 @@
    "checked": "2026-12-01"
   },
   "545474832": {
-   "checked": "2026-11-30"
+   "checked": "2026-12-01"
   },
   "545474831": {
-   "checked": "2026-11-28"
+   "checked": "2026-12-01"
   },
   "553363803": {
    "checked": "2026-11-27"
@@ -2431,6 +2445,11 @@
    "checked": "2026-11-27",
    "told": "2026-11-27",
    "told_price": 77.0
+  },
+  "545422943": {
+   "checked": "2026-12-01",
+   "told": "2026-12-01",
+   "told_price": 99.0
   }
  },
  "first": false
