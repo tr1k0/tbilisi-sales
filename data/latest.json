@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T17:06+04:00",
+ "updated": "2026-12-02T03:28+04:00",
  "sizes": "Размеры по портрету: верх S (свободный) / M (трикотаж) / L (slim, рубашки); Zara-этикетки 38–42 для брюк; пиджак EU 50–52 (плечи 48,5); низ M или 38/40, длину проверять; обувь EU 42–43 (стопа 25,5, широкая)",
  "plan": [
   {
@@ -27,6 +27,7 @@
    "sizes_avail": [
     "36",
     "38",
+    "46",
     "48"
    ],
    "mine": [
@@ -1042,6 +1043,8 @@
    ],
    "sizes_avail": [
     "90",
+    "95",
+    "100",
     "105"
    ],
    "mine": [
@@ -1662,7 +1665,7 @@
    ],
    "need_size": true,
    "comp": "",
-   "img": "https://cdn.shopify.com/s/files/1/1002/1104/files/Low1White_1.jpg?v=1742224497",
+   "img": "https://cdn.shopify.com/s/files/1/1002/1104/files/New_WhiteProfile_d10fb62c-a4e9-4f6a-a4b5-0009c3b40275.jpg?v=1796141265",
    "note": "Цена в USD пересчитана в ₾ с НДС 18% и сбором, без доставки"
   },
   {
@@ -1929,8 +1932,12 @@
    "sizes_all": [
     "M"
    ],
-   "sizes_avail": [],
-   "mine": [],
+   "sizes_avail": [
+    "M"
+   ],
+   "mine": [
+    "M"
+   ],
    "need_size": false,
    "comp": "Outer Shell: 70% cotton, 30% polyamide; Lining: 100% cotton",
    "img": "assets/items/z-cap.webp",
@@ -2022,7 +2029,6 @@
    ],
    "sizes_avail": [
     "38",
-    "42",
     "44"
    ],
    "mine": [
@@ -2182,7 +2188,9 @@
     "95 (L)",
     "100 (XL)"
    ],
-   "sizes_avail": [],
+   "sizes_avail": [
+    "100 (XL)"
+   ],
    "mine": [],
    "need_size": true,
    "comp": "Outer Shell: 100% cow leather",
@@ -2233,14 +2241,8 @@
     "46",
     "47"
    ],
-   "sizes_avail": [
-    "41",
-    "43",
-    "44"
-   ],
-   "mine": [
-    "43"
-   ],
+   "sizes_avail": [],
+   "mine": [],
    "need_size": true,
    "comp": "Upper: 100% cow leather; Lining: 100% polyester; Sole: 100% polyurethane thermoplastic; Insole: 100% polyurethane",
    "img": "assets/prem/x-meermin-loafer-black.webp",
@@ -2370,13 +2372,11 @@
     "XL"
    ],
    "sizes_avail": [
-    "S",
     "M",
     "L",
     "XL"
    ],
    "mine": [
-    "S",
     "M",
     "L"
    ],
@@ -2438,8 +2438,12 @@
     "L",
     "XL"
    ],
-   "sizes_avail": [],
-   "mine": [],
+   "sizes_avail": [
+    "L"
+   ],
+   "mine": [
+    "L"
+   ],
    "need_size": true,
    "comp": "Outer Shell: 100% pig leather; Lining: 65% polyester, 35% cotton, 100% polyester",
    "img": "assets/moodi/c-suede.webp",
@@ -2472,8 +2476,7 @@
     "40",
     "41",
     "42",
-    "43",
-    "44"
+    "43"
    ],
    "mine": [
     "42",
@@ -3028,9 +3031,12 @@
     "XL"
    ],
    "sizes_avail": [
+    "S",
     "XL"
    ],
-   "mine": [],
+   "mine": [
+    "S"
+   ],
    "need_size": true,
    "comp": "Outer Shell: 70% wool, 30% polyamide; Lining: 100% viscose",
    "img": "assets/moodi/c-coat.webp",
@@ -3123,9 +3129,15 @@
     "45"
    ],
    "sizes_avail": [
+    "40",
+    "42",
+    "43",
     "44"
    ],
-   "mine": [],
+   "mine": [
+    "42",
+    "43"
+   ],
    "need_size": true,
    "comp": "Upper: 100% cow leather; Lining: 100% polyester; Sole: 100% sbs; Insole: 86% polyamide, 14% elastane",
    "img": "assets/moodi/c-boots.webp",
@@ -3231,8 +3243,12 @@
     "L",
     "XL"
    ],
-   "sizes_avail": [],
-   "mine": [],
+   "sizes_avail": [
+    "M"
+   ],
+   "mine": [
+    "M"
+   ],
    "need_size": true,
    "comp": "Outer Shell: 100% wool",
    "img": "assets/moodi/d-merino.webp",
@@ -3423,12 +3439,8 @@
     "L",
     "XL"
    ],
-   "sizes_avail": [
-    "M"
-   ],
-   "mine": [
-    "M"
-   ],
+   "sizes_avail": [],
+   "mine": [],
    "need_size": true,
    "comp": "Outer Shell: 90% wool, 10% cashmere; Lining: 52% viscose, 48% polyester",
    "img": "assets/cat/cz-manteco-jacket.webp",
@@ -4024,12 +4036,8 @@
     "L",
     "XL"
    ],
-   "sizes_avail": [
-    "M"
-   ],
-   "mine": [
-    "M"
-   ],
+   "sizes_avail": [],
+   "mine": [],
    "need_size": true,
    "comp": "100% polyester; 100% polyamide; 80% grey duck down, 20% feather",
    "img": "assets/cat/md-parka.webp",
@@ -4442,7 +4450,9 @@
     "L",
     "XL"
    ],
-   "sizes_avail": [],
+   "sizes_avail": [
+    "XL"
+   ],
    "mine": [],
    "need_size": true,
    "comp": "100% wool",
@@ -4478,8 +4488,12 @@
     "L",
     "XL"
    ],
-   "sizes_avail": [],
-   "mine": [],
+   "sizes_avail": [
+    "M"
+   ],
+   "mine": [
+    "M"
+   ],
    "need_size": true,
    "comp": "Outer Shell: 100% wool",
    "img": "assets/cat/cz-knit-polo.webp",
@@ -4719,10 +4733,15 @@
     "XXL"
    ],
    "sizes_avail": [
-    "S"
+    "S",
+    "L",
+    "L",
+    "XL"
    ],
    "mine": [
-    "S"
+    "S",
+    "L",
+    "L"
    ],
    "need_size": true,
    "comp": "100% cotton",
@@ -4884,10 +4903,12 @@
    ],
    "sizes_avail": [
     "M",
+    "L",
     "XL"
    ],
    "mine": [
-    "M"
+    "M",
+    "L"
    ],
    "need_size": true,
    "comp": "Outer Shell: 100% cotton",
@@ -5052,10 +5073,10 @@
    "size": "top",
    "group": "site",
    "ok": true,
-   "price_foreign": 140.0,
+   "price_foreign": 139.0,
    "old_foreign": null,
    "cur": "USD",
-   "price": 466,
+   "price": 463,
    "old": null,
    "sizes_all": [
     "XS",
@@ -5160,10 +5181,12 @@
     "XL"
    ],
    "sizes_avail": [
-    "S"
+    "M",
+    "L"
    ],
    "mine": [
-    "S"
+    "M",
+    "L"
    ],
    "need_size": true,
    "comp": "100% cotton",
@@ -5642,6 +5665,7 @@
     "36           "
    ],
    "sizes_avail": [
+    "34           ",
     "36           "
    ],
    "mine": [],
@@ -6229,8 +6253,12 @@
     "45",
     "46"
    ],
-   "sizes_avail": [],
-   "mine": [],
+   "sizes_avail": [
+    "43"
+   ],
+   "mine": [
+    "43"
+   ],
    "need_size": true,
    "comp": "80% cow leather, 10% elastodiene, 10% polyester; 90% cow leather, 10% polyester; 100% polyurethane thermoplastic; 100% cow leather",
    "img": "assets/cat/md-chelsea.webp",
@@ -6613,8 +6641,12 @@
    "sizes_all": [
     "ONE SIZE ONLY"
    ],
-   "sizes_avail": [],
-   "mine": [],
+   "sizes_avail": [
+    "ONE SIZE ONLY"
+   ],
+   "mine": [
+    "ONE SIZE ONLY"
+   ],
    "need_size": false,
    "comp": "Outer Shell: 100% pig leather; Lining: 100% polyester",
    "img": "assets/cat/cz-laptop.webp",
@@ -6634,8 +6666,12 @@
    "sizes_all": [
     "01"
    ],
-   "sizes_avail": [],
-   "mine": [],
+   "sizes_avail": [
+    "01"
+   ],
+   "mine": [
+    "01"
+   ],
    "need_size": false,
    "comp": "100% cow leather",
    "img": "assets/cat/md-tote.webp",
@@ -9091,7 +9127,8 @@
    ],
    "sizes_avail": [
     "30",
-    "33"
+    "33",
+    "36"
    ],
    "mine": [],
    "need_size": true,
@@ -9544,8 +9581,16 @@
     "44",
     "45"
    ],
-   "sizes_avail": [],
-   "mine": [],
+   "sizes_avail": [
+    "40",
+    "41",
+    "42",
+    "43"
+   ],
+   "mine": [
+    "42",
+    "43"
+   ],
    "need_size": true,
    "comp": "Upper: 52% polyurethane, 48% polyester; Lining: 100% polyester; Sole: 100% sbs; Insole: 100% polyester; Tongue: 67% polyester, 33% polyurethane",
    "img": "assets/sport/735bed7d1945.webp",
@@ -10508,47 +10553,6 @@
  ],
  "markdowns": [
   {
-   "pid": "555354850",
-   "name": "COTTON-CASHMERE REGULAR FIT JUMPER",
-   "url": "https://www.zara.com/ge/en/regular-fit-cotton-cashmere-jumper-p02893319.html?v1=555354850",
-   "price": 99.0,
-   "old": 179.0,
-   "disc": 45,
-   "cat": "COLLECTION / VIEW ALL / SWEATERS | CARDIGANS",
-   "family": "SWEATER",
-   "comp": "Outer Shell: 80% cotton, 20% cashmere",
-   "natural": 100.0,
-   "img": "https://static.zara.net/assets/public/ded6/ea88/a492437092d7/7f5eeded9b6f/02893319719-e1/02893319719-e1.jpg?ts=1788343152351&w=750",
-   "color": "brown vigore",
-   "mine": [
-    "L"
-   ],
-   "size_class": "top",
-   "verdict": "ok",
-   "reason": "",
-   "store": "Zara",
-   "colors": [
-    {
-     "color": "brown vigore",
-     "url": "https://www.zara.com/ge/en/regular-fit-cotton-cashmere-jumper-p02893319.html?v1=555354850",
-     "img": "https://static.zara.net/assets/public/ded6/ea88/a492437092d7/7f5eeded9b6f/02893319719-e1/02893319719-e1.jpg?ts=1788343152351&w=750",
-     "mine": [
-      "L"
-     ],
-     "price": 99.0
-    },
-    {
-     "color": "Black",
-     "url": "https://www.zara.com/ge/en/regular-fit-cotton-cashmere-jumper-p02893319.html?v1=555354849",
-     "img": "https://static.zara.net/assets/public/a3ad/599c/424d42b08c43/41d19a8123b7/02893319800-e1/02893319800-e1.jpg?ts=1788343153201&w=750",
-     "mine": [
-      "L"
-     ],
-     "price": 99.0
-    }
-   ]
-  },
-  {
    "pid": "575689539",
    "name": "LOOSE-FIT JEANS",
    "url": "https://www.zara.com/ge/en/loose-fit-jeans-p03409307.html?v1=575689539",
@@ -10593,6 +10597,38 @@
    ]
   },
   {
+   "pid": "555354849",
+   "name": "REGULAR FIT COTTON-CASHMERE JUMPER",
+   "url": "https://www.zara.com/ge/en/regular-fit-cotton-cashmere-jumper-p02893319.html?v1=555354849",
+   "price": 99.0,
+   "old": 179.0,
+   "disc": 45,
+   "cat": "COLLECTION / VIEW ALL / SWEATERS | CARDIGANS",
+   "family": "SWEATER",
+   "comp": "Outer Shell: 80% cotton, 20% cashmere",
+   "natural": 100.0,
+   "img": "https://static.zara.net/assets/public/a3ad/599c/424d42b08c43/41d19a8123b7/02893319800-e1/02893319800-e1.jpg?ts=1788343153201&w=750",
+   "color": "Black",
+   "mine": [
+    "L"
+   ],
+   "size_class": "top",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Black",
+     "url": "https://www.zara.com/ge/en/regular-fit-cotton-cashmere-jumper-p02893319.html?v1=555354849",
+     "img": "https://static.zara.net/assets/public/a3ad/599c/424d42b08c43/41d19a8123b7/02893319800-e1/02893319800-e1.jpg?ts=1788343153201&w=750",
+     "mine": [
+      "L"
+     ],
+     "price": 99.0
+    }
+   ]
+  },
+  {
    "pid": "549169924",
    "name": "RELAXED FIT JACKET WITH METAL FIREMAN CLASPS",
    "url": "https://www.zara.com/ge/en/relaxed-fit-jacket-with-metal-fireman-clasps-p04302370.html?v1=549169924",
@@ -10625,9 +10661,59 @@
    ]
   },
   {
-   "pid": "545422943",
+   "pid": "547145160",
+   "name": "COTTON REGULAR FIT JUMPER",
+   "url": "https://www.zara.com/ge/en/cotton-regular-fit-jumper-p09598454.html?v1=547145160",
+   "price": 99.0,
+   "old": 159.0,
+   "disc": 38,
+   "cat": "COLLECTION / VIEW ALL / SWEATERS | CARDIGANS",
+   "family": "SWEATER",
+   "comp": "Outer Shell: 100% cotton",
+   "natural": 100.0,
+   "img": "https://static.zara.net/assets/public/61a7/924d/d72f4d31a4e2/3c389ec654b6/09598454818-e1/09598454818-e1.jpg?ts=1786958125498&w=750",
+   "color": "Charcoal grey",
+   "mine": [
+    "M"
+   ],
+   "size_class": "top",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Charcoal grey",
+     "url": "https://www.zara.com/ge/en/cotton-regular-fit-jumper-p09598454.html?v1=547145160",
+     "img": "https://static.zara.net/assets/public/61a7/924d/d72f4d31a4e2/3c389ec654b6/09598454818-e1/09598454818-e1.jpg?ts=1786958125498&w=750",
+     "mine": [
+      "M"
+     ],
+     "price": 99.0
+    },
+    {
+     "color": "Navy blue",
+     "url": "https://www.zara.com/ge/en/cotton-regular-fit-jumper-p09598454.html?v1=545465619",
+     "img": "https://static.zara.net/assets/public/ff92/1022/f9444af9b809/74fde7a81e8d/09598454401-e1/09598454401-e1.jpg?ts=1786958125150&w=750",
+     "mine": [
+      "M"
+     ],
+     "price": 99.0
+    },
+    {
+     "color": "Charcoal grey",
+     "url": "https://www.zara.com/ge/en/cotton-regular-fit-jumper-p09598454.html?v1=585541385",
+     "img": "https://static.zara.net/assets/public/61a7/924d/d72f4d31a4e2/3c389ec654b6/09598454818-e1/09598454818-e1.jpg?ts=1786958125498&w=750",
+     "mine": [
+      "M"
+     ],
+     "price": 99.0
+    }
+   ]
+  },
+  {
+   "pid": "545422945",
    "name": "COTTON-LINEN REGULAR FIT KNIT POLO SHIRT",
-   "url": "https://www.zara.com/ge/en/cotton-linen-regular-fit-knit-polo-shirt-p03920398.html?v1=545422943",
+   "url": "https://www.zara.com/ge/en/cotton-linen-regular-fit-knit-polo-shirt-p03920398.html?v1=545422945",
    "price": 99.0,
    "old": 159.0,
    "disc": 38,
@@ -10635,8 +10721,8 @@
    "family": "SWEATER",
    "comp": "Outer Shell: 70% cotton, 30% linen",
    "natural": 100.0,
-   "img": "https://static.zara.net/assets/public/e6f6/48d6/98554c5f8d9c/56c002c00687/03920398401-e1/03920398401-e1.jpg?ts=1785755549013&w=750",
-   "color": "Navy blue",
+   "img": "https://static.zara.net/assets/public/5482/8709/b41e4a718f9a/329cf011e31d/03920398712-e1/03920398712-e1.jpg?ts=1785755553899&w=750",
+   "color": "Ecru",
    "mine": [
     "L",
     "M"
@@ -10647,11 +10733,11 @@
    "store": "Zara",
    "colors": [
     {
-     "color": "Navy blue",
-     "url": "https://www.zara.com/ge/en/cotton-linen-regular-fit-knit-polo-shirt-p03920398.html?v1=545422943",
-     "img": "https://static.zara.net/assets/public/e6f6/48d6/98554c5f8d9c/56c002c00687/03920398401-e1/03920398401-e1.jpg?ts=1785755549013&w=750",
+     "color": "Ecru",
+     "url": "https://www.zara.com/ge/en/cotton-linen-regular-fit-knit-polo-shirt-p03920398.html?v1=545422945",
+     "img": "https://static.zara.net/assets/public/5482/8709/b41e4a718f9a/329cf011e31d/03920398712-e1/03920398712-e1.jpg?ts=1785755553899&w=750",
      "mine": [
-      "L"
+      "M"
      ],
      "price": 99.0
     },
@@ -10665,71 +10751,12 @@
      "price": 99.0
     },
     {
-     "color": "Ecru",
-     "url": "https://www.zara.com/ge/en/cotton-linen-regular-fit-knit-polo-shirt-p03920398.html?v1=545422945",
-     "img": "https://static.zara.net/assets/public/5482/8709/b41e4a718f9a/329cf011e31d/03920398712-e1/03920398712-e1.jpg?ts=1785755553899&w=750",
-     "mine": [
-      "M"
-     ],
-     "price": 99.0
-    },
-    {
      "color": "Yellow",
      "url": "https://www.zara.com/ge/en/cotton-linen-regular-fit-knit-polo-shirt-p03920398.html?v1=545422942",
      "img": "https://static.zara.net/assets/public/e66a/3a5a/20af4e8293e0/7ebd7349aa6b/03920398300-e1/03920398300-e1.jpg?ts=1785755554240&w=750",
      "mine": [
       "M",
       "L"
-     ],
-     "price": 99.0
-    }
-   ]
-  },
-  {
-   "pid": "545465619",
-   "name": "COTTON REGULAR FIT JUMPER",
-   "url": "https://www.zara.com/ge/en/cotton-regular-fit-jumper-p09598454.html?v1=545465619",
-   "price": 99.0,
-   "old": 159.0,
-   "disc": 38,
-   "cat": "COLLECTION / SWEATERS | CARDIGANS / SWEATERS",
-   "family": "SWEATER",
-   "comp": "Outer Shell: 100% cotton",
-   "natural": 100.0,
-   "img": "https://static.zara.net/assets/public/ff92/1022/f9444af9b809/74fde7a81e8d/09598454401-e1/09598454401-e1.jpg?ts=1786958125150&w=750",
-   "color": "Navy blue",
-   "mine": [
-    "M"
-   ],
-   "size_class": "top",
-   "verdict": "ok",
-   "reason": "",
-   "store": "Zara",
-   "colors": [
-    {
-     "color": "Navy blue",
-     "url": "https://www.zara.com/ge/en/cotton-regular-fit-jumper-p09598454.html?v1=545465619",
-     "img": "https://static.zara.net/assets/public/ff92/1022/f9444af9b809/74fde7a81e8d/09598454401-e1/09598454401-e1.jpg?ts=1786958125150&w=750",
-     "mine": [
-      "M"
-     ],
-     "price": 99.0
-    },
-    {
-     "color": "Charcoal grey",
-     "url": "https://www.zara.com/ge/en/cotton-regular-fit-jumper-p09598454.html?v1=547145160",
-     "img": "https://static.zara.net/assets/public/61a7/924d/d72f4d31a4e2/3c389ec654b6/09598454818-e1/09598454818-e1.jpg?ts=1786958125498&w=750",
-     "mine": [
-      "M"
-     ],
-     "price": 99.0
-    },
-    {
-     "color": "Charcoal grey",
-     "url": "https://www.zara.com/ge/en/cotton-regular-fit-jumper-p09598454.html?v1=585541385",
-     "img": "https://static.zara.net/assets/public/61a7/924d/d72f4d31a4e2/3c389ec654b6/09598454818-e1/09598454818-e1.jpg?ts=1786958125498&w=750",
-     "mine": [
-      "M"
      ],
      "price": 99.0
     }
@@ -10768,127 +10795,16 @@
    ]
   }
  ],
- "markdowns_nosize": [
-  {
-   "pid": "545465620",
-   "name": "COTTON REGULAR FIT JUMPER",
-   "url": "https://www.zara.com/ge/en/cotton-regular-fit-jumper-p09598454.html?v1=545465620",
-   "price": 99.0,
-   "old": 159.0,
-   "disc": 38,
-   "cat": "COLLECTION / SWEATERS | CARDIGANS / SWEATERS",
-   "family": "SWEATER",
-   "comp": "Outer Shell: 100% cotton",
-   "natural": 100.0,
-   "img": "https://static.zara.net/assets/public/56e5/dc96/a4994c70b0a3/38091f962c9a/09598454916-e1/09598454916-e1.jpg?ts=1786958124234&w=750",
-   "color": "Grey green",
-   "mine": [],
-   "size_class": "top",
-   "verdict": "nosize",
-   "reason": "твоего размера нет",
-   "store": "Zara",
-   "colors": [
-    {
-     "color": "Grey green",
-     "url": "https://www.zara.com/ge/en/cotton-regular-fit-jumper-p09598454.html?v1=545465620",
-     "img": "https://static.zara.net/assets/public/56e5/dc96/a4994c70b0a3/38091f962c9a/09598454916-e1/09598454916-e1.jpg?ts=1786958124234&w=750",
-     "mine": [],
-     "price": 99.0
-    }
-   ]
-  },
-  {
-   "pid": "558231297",
-   "name": "LOOSE-FIT JEANS",
-   "url": "https://www.zara.com/ge/en/loose-fit-jeans-p03409307.html?v1=558231297",
-   "price": 99.0,
-   "old": 179.0,
-   "disc": 45,
-   "cat": "COLLECTION / JEANS / VIEW ALL",
-   "family": "TROUSERS",
-   "comp": "Outer Shell: 82% cotton, 9% viscose, 9% lyocell",
-   "natural": 82.0,
-   "img": "https://static.zara.net/assets/public/b325/a353/999c46aaa7f1/54c34f3f3c7d/05359307822-e1/05359307822-e1.jpg?ts=1788429702077&w=750",
-   "color": "Charcoal",
-   "mine": [],
-   "size_class": "bottom",
-   "verdict": "nosize",
-   "reason": "твоего размера нет",
-   "store": "Zara",
-   "colors": [
-    {
-     "color": "Charcoal",
-     "url": "https://www.zara.com/ge/en/loose-fit-jeans-p03409307.html?v1=558231297",
-     "img": "https://static.zara.net/assets/public/b325/a353/999c46aaa7f1/54c34f3f3c7d/05359307822-e1/05359307822-e1.jpg?ts=1788429702077&w=750",
-     "mine": [],
-     "price": 99.0
-    }
-   ]
-  }
- ],
+ "markdowns_nosize": [],
  "markdowns_rejected": [
   {
-   "name": "100% LYOCELL RELAXED FIT TROUSERS",
-   "url": "https://www.zara.com/ge/en/100-lyocell-relaxed-fit-trousers-p08574310.html?v1=555071597",
-   "price": 79.0,
-   "old": 159.0,
-   "disc": 50,
-   "comp": "Outer Shell: 100% lyocell",
-   "reason": "натуральных волокон 0% — меньше 80%"
-  },
-  {
-   "name": "RUBBERISED CROSSBODY BAG WITH BUCKLE",
-   "url": "https://www.zara.com/ge/en/rubberised-crossbody-bag-with-buckle-p13519820.html?v1=545474831",
-   "price": 55.0,
-   "old": 99.0,
-   "disc": 44,
-   "comp": "Outer Shell: 100% polyester, 100% polyurethane; Lining: 100% polyester",
-   "reason": "натуральных волокон 0% — меньше 80%"
-  },
-  {
-   "name": "LEATHER DRESS SHOES",
-   "url": "https://www.zara.com/ge/en/leather-dress-shoes-p12429820.html?v1=545437123",
-   "price": 119.0,
-   "old": 219.0,
-   "disc": 46,
-   "comp": "Upper: 100% cow leather; Lining: 84% polyester, 16% polyurethane; Sole: 100% sbs; Insole: 100% polyurethane; Tongue: 100% cow leather",
-   "reason": "подкладка синтетическая"
-  },
-  {
-   "name": "REGULAR FIT WOOL BLEND SUIT TROUSERS",
-   "url": "https://www.zara.com/ge/en/wool-blend-regular-fit-suit-trousers-p06407191.html?v1=569460886",
-   "price": 79.0,
-   "old": 179.0,
-   "disc": 56,
-   "comp": "Outer Shell: 59% polyester, 41% wool",
-   "reason": "натуральных волокон 41% — меньше 80%"
-  },
-  {
-   "name": "RUBBERISED CROSSBODY BAG",
-   "url": "https://www.zara.com/ge/en/rubberised-crossbody-bag-p13524820.html?v1=545474832",
-   "price": 39.0,
-   "old": 79.0,
-   "disc": 51,
-   "comp": "Outer Shell: 100% polyester, 100% polyurethane; Lining: 100% polyester",
-   "reason": "натуральных волокон 0% — меньше 80%"
-  },
-  {
    "name": "MONOCHROME CHUNKY TRAINERS",
-   "url": "https://www.zara.com/ge/en/monochrome-chunky-trainers-p12201820.html?v1=545422215",
+   "url": "https://www.zara.com/ge/en/monochrome-chunky-trainers-p12201820.html?v1=545422214",
    "price": 69.0,
    "old": 119.0,
    "disc": 42,
    "comp": "Upper: 100% polyurethane; Lining: 100% polyester; Sole: 100% polyurethane; Insole: 100% polyester; Tongue: 100% polyurethane",
    "reason": "натуральных волокон 0% — меньше 80%"
-  },
-  {
-   "name": "LEATHER CHELSEA BOOTS",
-   "url": "https://www.zara.com/ge/en/leather-chelsea-boots-p12007820.html?v1=545437163",
-   "price": 119.0,
-   "old": 219.0,
-   "disc": 46,
-   "comp": "Upper: 80% cow leather, 15% polyester, 5% elastodiene; Lining: 100% polyester; Sole: 100% sbs; Insole: 86% polyamide, 14% elastane",
-   "reason": "подкладка синтетическая"
   },
   {
    "name": "SLIM FIT SUIT TROUSERS",
@@ -10954,6 +10870,15 @@
    "reason": "натуральных волокон 62% — меньше 80%"
   },
   {
+   "name": "REGULAR FIT WOOL BLEND SUIT TROUSERS",
+   "url": "https://www.zara.com/ge/en/wool-blend-regular-fit-suit-trousers-p06407191.html?v1=569460886",
+   "price": 79.0,
+   "old": 179.0,
+   "disc": 56,
+   "comp": "Outer Shell: 59% polyester, 41% wool",
+   "reason": "натуральных волокон 41% — меньше 80%"
+  },
+  {
    "name": "COMFORT SUIT BLAZER",
    "url": "https://www.zara.com/ge/en/comfort-suit-blazer-p04456999.html?v1=565424841",
    "price": 179.0,
@@ -11008,6 +10933,24 @@
    "reason": "натуральных волокон 0% — меньше 80%"
   },
   {
+   "name": "RUBBERISED CROSSBODY BAG",
+   "url": "https://www.zara.com/ge/en/rubberised-crossbody-bag-p13524820.html?v1=545474832",
+   "price": 39.0,
+   "old": 79.0,
+   "disc": 51,
+   "comp": "Outer Shell: 100% polyester, 100% polyurethane; Lining: 100% polyester",
+   "reason": "натуральных волокон 0% — меньше 80%"
+  },
+  {
+   "name": "RUBBERISED CROSSBODY BAG WITH BUCKLE",
+   "url": "https://www.zara.com/ge/en/rubberised-crossbody-bag-with-buckle-p13519820.html?v1=545474831",
+   "price": 55.0,
+   "old": 99.0,
+   "disc": 44,
+   "comp": "Outer Shell: 100% polyester, 100% polyurethane; Lining: 100% polyester",
+   "reason": "натуральных волокон 0% — меньше 80%"
+  },
+  {
    "name": "CASUAL LEATHER TRAINERS",
    "url": "https://www.zara.com/ge/en/casual-leather-trainers-p12349720.html?v1=545456761",
    "price": 119.0,
@@ -11026,6 +10969,24 @@
    "reason": "подкладка синтетическая"
   },
   {
+   "name": "LEATHER CHELSEA BOOTS",
+   "url": "https://www.zara.com/ge/en/leather-chelsea-boots-p12007820.html?v1=545437163",
+   "price": 119.0,
+   "old": 219.0,
+   "disc": 46,
+   "comp": "Upper: 80% cow leather, 15% polyester, 5% elastodiene; Lining: 100% polyester; Sole: 100% sbs; Insole: 86% polyamide, 14% elastane",
+   "reason": "подкладка синтетическая"
+  },
+  {
+   "name": "LEATHER DRESS SHOES",
+   "url": "https://www.zara.com/ge/en/leather-dress-shoes-p12429820.html?v1=545437123",
+   "price": 119.0,
+   "old": 219.0,
+   "disc": 46,
+   "comp": "Upper: 100% cow leather; Lining: 84% polyester, 16% polyurethane; Sole: 100% sbs; Insole: 100% polyurethane; Tongue: 100% cow leather",
+   "reason": "подкладка синтетическая"
+  },
+  {
    "name": "LEATHER DECK SHOES",
    "url": "https://www.zara.com/ge/en/leather-deck-shoes-p12456720.html?v1=545422634",
    "price": 119.0,
@@ -11033,6 +10994,15 @@
    "disc": 40,
    "comp": "Upper: 100% cow leather; Lining: 100% polyester; Sole: 100% sbs; Insole: 100% polyester; Tongue: 100% cow leather",
    "reason": "подкладка синтетическая"
+  },
+  {
+   "name": "MONOCHROME CHUNKY TRAINERS",
+   "url": "https://www.zara.com/ge/en/monochrome-chunky-trainers-p12201820.html?v1=545422215",
+   "price": 69.0,
+   "old": 119.0,
+   "disc": 42,
+   "comp": "Upper: 100% polyurethane; Lining: 100% polyester; Sole: 100% polyurethane; Insole: 100% polyester; Tongue: 100% polyurethane",
+   "reason": "натуральных волокон 0% — меньше 80%"
   },
   {
    "name": "CASUAL LEATHER LOAFERS WITH TASSELS",
@@ -11081,7 +11051,7 @@
   "· cos-derby None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
   "✓ paraboot-chambord 1122 2222 размер: ",
   "· churchs-shannon None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
-  "✓ md-chelsea 690.0  размер: ",
+  "✓ md-chelsea 690.0  размер: 43",
   "· cos-chelsea None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
   "· sl-wyatt None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
   "✓ md-suede-boot 600.0  размер: ",
@@ -11099,8 +11069,8 @@
   "· asics-k14 None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
   "· birk-boston None  birkenstock.com: цены в разметке страницы нет",
   "✓ sebago-dock 546  размер: 9 908,9.5 908,10 908,10 908",
-  "✓ cz-laptop 259.0  размер: ",
-  "✓ md-tote 900.0  размер: ",
+  "✓ cz-laptop 259.0  размер: ONE SIZE ONLY",
+  "✓ md-tote 900.0  размер: 01",
   "✓ cc-isar 1151  размер: Default Title",
   "· porter-tanker None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
   "· bv-arco None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
@@ -11162,7 +11132,7 @@
   "✓ z-retro 179.0  размер: 42,43",
   "✓ z-knit-blue 159.0  размер: M",
   "✓ z-track 179.0  размер: S,M,L",
-  "✓ z-cap 69.0  размер: ",
+  "✓ z-cap 69.0  размер: M",
   "✓ w1-jeans~alt 369  размер: ",
   "✓ w5-merino~alt 299  размер: ",
   "✓ z-retro~alt 279  размер: ",
@@ -11214,7 +11184,7 @@
   "· sp44 None  Магазин не отдаёт цены скриптам (защита от ботов): проверять вручную",
   "· sp45 None  Магазин не отдаёт цены скриптам (защита от ботов): проверять вручную",
   "· sp46 None  Zara: не JSON (вероятно, защита от ботов)",
-  "✓ sp47 149.0  размер: ",
+  "✓ sp47 149.0  размер: 42,43",
   "✓ sp48 69.0  размер: M",
   "✓ sp49 130  размер: O S",
   "✓ sp50 159  размер: ",
@@ -11253,6 +11223,445 @@
   "✓ sp86 159.0  размер: ",
   "✓ sp87 359  размер: ",
   "Zara: категорий для уценок — 64",
-  "Zara: уценок от 30% — 40"
- ]
+  "Zara: уценок от 30% — 36"
+ ],
+ "weather": {
+  "today": {
+   "date": "2026-12-02",
+   "weekday": "среда",
+   "wd": 2,
+   "tmax": 3.8,
+   "tmin": 2.0,
+   "feel_max": 0.5,
+   "feel_min": -0.8,
+   "eve": 2.3,
+   "eve_feel": -0.6,
+   "precip": 3.6,
+   "pop": 100,
+   "code": 61,
+   "sky": "дождь",
+   "wind": 10.8,
+   "eff": 2.1,
+   "season": "win"
+  },
+  "tomorrow": {
+   "date": "2026-12-03",
+   "weekday": "четверг",
+   "wd": 3,
+   "tmax": 2.6,
+   "tmin": 1.0,
+   "feel_max": -0.5,
+   "feel_min": -2.1,
+   "eve": 1.2,
+   "eve_feel": -1.5,
+   "precip": 0.6,
+   "pop": 23,
+   "code": 61,
+   "sky": "дождь",
+   "wind": 8.4,
+   "eff": 1.1,
+   "season": "win"
+  },
+  "recent": [
+   {
+    "date": "2026-11-10",
+    "weekday": "вторник",
+    "wd": 1,
+    "tmax": 8.9,
+    "tmin": 2.0,
+    "feel_max": 4.9,
+    "feel_min": -1.2,
+    "eve": 5.4,
+    "eve_feel": 2.7,
+    "precip": 0.0,
+    "pop": 5,
+    "code": 3,
+    "sky": "пасмурно",
+    "wind": 18.7,
+    "eff": 6.9,
+    "season": "win",
+    "at": "17:16"
+   },
+   {
+    "date": "2026-11-11",
+    "weekday": "среда",
+    "wd": 2,
+    "tmax": 8.5,
+    "tmin": 0.1,
+    "feel_max": 4.9,
+    "feel_min": -1.9,
+    "eve": 2.1,
+    "eve_feel": -0.1,
+    "precip": 0.0,
+    "pop": 0,
+    "code": 3,
+    "sky": "пасмурно",
+    "wind": 10.0,
+    "eff": 6.7,
+    "season": "win",
+    "at": "16:27"
+   },
+   {
+    "date": "2026-11-12",
+    "weekday": "четверг",
+    "wd": 3,
+    "tmax": 14.0,
+    "tmin": -1.1,
+    "feel_max": 10.5,
+    "feel_min": -4.3,
+    "eve": 7.4,
+    "eve_feel": 5.4,
+    "precip": 0.0,
+    "pop": 3,
+    "code": 3,
+    "sky": "пасмурно",
+    "wind": 12.6,
+    "eff": 12.2,
+    "season": "cm",
+    "at": "17:32"
+   },
+   {
+    "date": "2026-11-14",
+    "weekday": "суббота",
+    "wd": 5,
+    "tmax": 20.7,
+    "tmin": 5.4,
+    "feel_max": 16.8,
+    "feel_min": 3.5,
+    "eve": 15.6,
+    "eve_feel": 12.1,
+    "precip": 0.0,
+    "pop": 58,
+    "code": 3,
+    "sky": "пасмурно",
+    "wind": 30.6,
+    "eff": 18.8,
+    "season": "wm",
+    "at": "15:56"
+   },
+   {
+    "date": "2026-11-15",
+    "weekday": "воскресенье",
+    "wd": 6,
+    "tmax": 17.4,
+    "tmin": 7.4,
+    "feel_max": 11.9,
+    "feel_min": 0.4,
+    "eve": 8.5,
+    "eve_feel": 0.6,
+    "precip": 0.0,
+    "pop": 38,
+    "code": 3,
+    "sky": "пасмурно",
+    "wind": 50.0,
+    "eff": 14.6,
+    "season": "cm",
+    "at": "16:30"
+   },
+   {
+    "date": "2026-11-16",
+    "weekday": "понедельник",
+    "wd": 0,
+    "tmax": 11.9,
+    "tmin": 5.7,
+    "feel_max": 9.0,
+    "feel_min": 0.5,
+    "eve": 7.0,
+    "eve_feel": 4.0,
+    "precip": 0.0,
+    "pop": 35,
+    "code": 3,
+    "sky": "пасмурно",
+    "wind": 34.3,
+    "eff": 10.4,
+    "season": "cm",
+    "at": "17:22"
+   },
+   {
+    "date": "2026-11-17",
+    "weekday": "вторник",
+    "wd": 1,
+    "tmax": 7.4,
+    "tmin": 2.9,
+    "feel_max": 4.5,
+    "feel_min": 1.5,
+    "eve": 4.3,
+    "eve_feel": 2.5,
+    "precip": 0.0,
+    "pop": 13,
+    "code": 3,
+    "sky": "пасмурно",
+    "wind": 8.7,
+    "eff": 6.0,
+    "season": "win",
+    "at": "18:07"
+   },
+   {
+    "date": "2026-11-18",
+    "weekday": "среда",
+    "wd": 2,
+    "tmax": 13.0,
+    "tmin": 0.9,
+    "feel_max": 9.4,
+    "feel_min": -1.8,
+    "eve": 6.5,
+    "eve_feel": 4.5,
+    "precip": 0.0,
+    "pop": 3,
+    "code": 45,
+    "sky": "туман",
+    "wind": 20.1,
+    "eff": 11.2,
+    "season": "cm",
+    "at": "17:40"
+   },
+   {
+    "date": "2026-11-19",
+    "weekday": "четверг",
+    "wd": 3,
+    "tmax": 13.4,
+    "tmin": 4.3,
+    "feel_max": 12.0,
+    "feel_min": 2.5,
+    "eve": 9.3,
+    "eve_feel": 7.8,
+    "precip": 0.7,
+    "pop": 83,
+    "code": 61,
+    "sky": "дождь",
+    "wind": 13.9,
+    "eff": 12.7,
+    "season": "cm",
+    "at": "18:08"
+   },
+   {
+    "date": "2026-11-20",
+    "weekday": "пятница",
+    "wd": 4,
+    "tmax": 15.4,
+    "tmin": 8.8,
+    "feel_max": 12.1,
+    "feel_min": 5.0,
+    "eve": 11.2,
+    "eve_feel": 10.2,
+    "precip": 0.1,
+    "pop": 43,
+    "code": 61,
+    "sky": "дождь",
+    "wind": 19.0,
+    "eff": 13.8,
+    "season": "cm",
+    "at": "17:50"
+   },
+   {
+    "date": "2026-11-21",
+    "weekday": "суббота",
+    "wd": 5,
+    "tmax": 13.3,
+    "tmin": 6.3,
+    "feel_max": 10.0,
+    "feel_min": 4.4,
+    "eve": 10.6,
+    "eve_feel": 7.3,
+    "precip": 1.9,
+    "pop": 90,
+    "code": 80,
+    "sky": "ливень",
+    "wind": 24.2,
+    "eff": 11.7,
+    "season": "cm",
+    "at": "21:54"
+   },
+   {
+    "date": "2026-11-22",
+    "weekday": "воскресенье",
+    "wd": 6,
+    "tmax": 13.4,
+    "tmin": 7.3,
+    "feel_max": 7.6,
+    "feel_min": 3.2,
+    "eve": 8.2,
+    "eve_feel": 4.4,
+    "precip": 0.0,
+    "pop": 25,
+    "code": 3,
+    "sky": "пасмурно",
+    "wind": 32.3,
+    "eff": 10.5,
+    "season": "cm",
+    "at": "22:19"
+   },
+   {
+    "date": "2026-11-23",
+    "weekday": "понедельник",
+    "wd": 0,
+    "tmax": 12.6,
+    "tmin": 4.3,
+    "feel_max": 10.0,
+    "feel_min": 1.9,
+    "eve": 6.1,
+    "eve_feel": 4.2,
+    "precip": 0.0,
+    "pop": 0,
+    "code": 3,
+    "sky": "пасмурно",
+    "wind": 21.3,
+    "eff": 11.3,
+    "season": "cm",
+    "at": "19:41"
+   },
+   {
+    "date": "2026-11-24",
+    "weekday": "вторник",
+    "wd": 1,
+    "tmax": 14.9,
+    "tmin": 2.5,
+    "feel_max": 12.3,
+    "feel_min": 0.4,
+    "eve": 6.8,
+    "eve_feel": 4.8,
+    "precip": 0.0,
+    "pop": 10,
+    "code": 45,
+    "sky": "туман",
+    "wind": 7.7,
+    "eff": 13.6,
+    "season": "cm",
+    "at": "19:32"
+   },
+   {
+    "date": "2026-11-25",
+    "weekday": "среда",
+    "wd": 2,
+    "tmax": 8.5,
+    "tmin": 2.8,
+    "feel_max": 4.5,
+    "feel_min": -3.4,
+    "eve": 3.5,
+    "eve_feel": -2.9,
+    "precip": 5.7,
+    "pop": 100,
+    "code": 80,
+    "sky": "ливень",
+    "wind": 39.3,
+    "eff": 6.5,
+    "season": "win",
+    "at": "19:18"
+   },
+   {
+    "date": "2026-11-26",
+    "weekday": "четверг",
+    "wd": 3,
+    "tmax": 7.4,
+    "tmin": 1.1,
+    "feel_max": 1.1,
+    "feel_min": -2.7,
+    "eve": 3.5,
+    "eve_feel": -0.5,
+    "precip": 0.4,
+    "pop": 45,
+    "code": 61,
+    "sky": "дождь",
+    "wind": 33.3,
+    "eff": 4.2,
+    "season": "win",
+    "at": "18:43"
+   },
+   {
+    "date": "2026-11-27",
+    "weekday": "пятница",
+    "wd": 4,
+    "tmax": 10.1,
+    "tmin": -2.2,
+    "feel_max": 7.2,
+    "feel_min": -4.9,
+    "eve": 3.3,
+    "eve_feel": 1.0,
+    "precip": 0.0,
+    "pop": 0,
+    "code": 45,
+    "sky": "туман",
+    "wind": 8.1,
+    "eff": 8.7,
+    "season": "win",
+    "at": "18:42"
+   },
+   {
+    "date": "2026-11-28",
+    "weekday": "суббота",
+    "wd": 5,
+    "tmax": 12.4,
+    "tmin": -0.4,
+    "feel_max": 9.3,
+    "feel_min": -3.9,
+    "eve": 5.1,
+    "eve_feel": 2.8,
+    "precip": 0.0,
+    "pop": 0,
+    "code": 3,
+    "sky": "пасмурно",
+    "wind": 8.4,
+    "eff": 10.9,
+    "season": "cm",
+    "at": "22:43"
+   },
+   {
+    "date": "2026-11-29",
+    "weekday": "воскресенье",
+    "wd": 6,
+    "tmax": 8.3,
+    "tmin": 1.4,
+    "feel_max": 4.3,
+    "feel_min": -1.1,
+    "eve": 4.8,
+    "eve_feel": 2.7,
+    "precip": 0.0,
+    "pop": 13,
+    "code": 3,
+    "sky": "пасмурно",
+    "wind": 12.9,
+    "eff": 6.3,
+    "season": "win",
+    "at": "23:03"
+   },
+   {
+    "date": "2026-11-30",
+    "weekday": "понедельник",
+    "wd": 0,
+    "tmax": 7.3,
+    "tmin": 4.4,
+    "feel_max": 4.6,
+    "feel_min": 2.1,
+    "eve": 5.6,
+    "eve_feel": 3.3,
+    "precip": 9.5,
+    "pop": 100,
+    "code": 61,
+    "sky": "дождь",
+    "wind": 8.7,
+    "eff": 5.9,
+    "season": "win",
+    "at": "20:35"
+   },
+   {
+    "date": "2026-12-02",
+    "weekday": "среда",
+    "wd": 2,
+    "tmax": 3.8,
+    "tmin": 2.0,
+    "feel_max": 0.5,
+    "feel_min": -0.8,
+    "eve": 2.3,
+    "eve_feel": -0.6,
+    "precip": 3.6,
+    "pop": 100,
+    "code": 61,
+    "sky": "дождь",
+    "wind": 10.8,
+    "eff": 2.1,
+    "season": "win",
+    "at": "03:28"
+   }
+  ]
+ }
 }
