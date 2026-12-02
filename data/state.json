@@ -3,7 +3,8 @@
   "w1-jeans": {
    "price": 129.0,
    "mine": [
-    "38"
+    "38",
+    "40"
    ]
   },
   "w1-oxford": {
@@ -40,6 +41,7 @@
   "w4-cashmere": {
    "price": 429.0,
    "mine": [
+    "S",
     "M",
     "L"
    ]
@@ -629,7 +631,7 @@
    "old": null
   },
   "allsaints-cora-suede": {
-   "price": 457,
+   "price": 644,
    "old": null
   },
   "alpha-m65": {
@@ -645,19 +647,19 @@
    "old": null
   },
   "og-benoit": {
-   "price": 724,
-   "old": 1026
+   "price": 1026,
+   "old": null
   },
   "drakes-chambray": {
    "price": 1172,
    "old": null
   },
   "og-dungaree": {
-   "price": 391,
-   "old": 550
+   "price": 550,
+   "old": null
   },
   "loopwheeler": {
-   "price": 1071,
+   "price": 1055,
    "old": null
   },
   "paraboot-chambord": {
@@ -718,7 +720,8 @@
   "w5-sandals~2": {
    "price": 330.0,
    "mine": [
-    "42"
+    "42",
+    "43"
    ]
   },
   "w5-sandals~3": {
@@ -922,9 +925,7 @@
   },
   "z-cap": {
    "price": 69.0,
-   "mine": [
-    "M"
-   ]
+   "mine": []
   },
   "w1-jeans~alt": {
    "price": 369,
@@ -1290,7 +1291,7 @@
    "checked": "2026-12-02"
   },
   "555071602": {
-   "checked": "2026-12-01"
+   "checked": "2026-12-02"
   },
   "555071601": {
    "checked": "2026-12-02"
@@ -1302,7 +1303,7 @@
    "checked": "2026-11-29"
   },
   "549169926": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-02",
    "told": "2026-11-05",
    "told_price": 159.0
   },
@@ -1438,7 +1439,7 @@
    "told_price": 99.0
   },
   "558231297": {
-   "checked": "2026-12-01",
+   "checked": "2026-12-02",
    "told": "2026-11-28",
    "told_price": 99.0
   },

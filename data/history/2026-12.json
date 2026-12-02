@@ -389,7 +389,7 @@
   "cz-leather": 529.0,
   "schott-618": 3270,
   "md-suede-bomber": 1300.0,
-  "allsaints-cora-suede": 457,
+  "allsaints-cora-suede": 644,
   "md-wool-bomber": 700.0,
   "md-wool-overshirt": 470.0,
   "alpha-m65": 816,
@@ -416,9 +416,9 @@
   "md-cotton-cash": 390.0,
   "cz-flannel": 129.0,
   "md-wool-shirt": 470.0,
-  "og-benoit": 724,
+  "og-benoit": 1026,
   "drakes-chambray": 1172,
-  "og-dungaree": 391,
+  "og-dungaree": 550,
   "pf-camp": 463,
   "cz-pima-polo": 129.0,
   "cz-pique-navy": 179.0,
@@ -426,7 +426,7 @@
   "sunspel-riviera": 606,
   "rc-terry": 265,
   "sunspel-loopback": 627,
-  "loopwheeler": 1071,
+  "loopwheeler": 1055,
   "ald-hoodie": 641,
   "cz-suit-trousers": 219.0,
   "md-darts-black": 400.0,
@@ -601,6 +601,9 @@
   "z545422215": 69.0,
   "z545409746": 119.0,
   "z585541385": 99.0,
-  "z555080411": 179.0
+  "z555080411": 179.0,
+  "z549169926": 159.0,
+  "z558231297": 99.0,
+  "z555071602": 79.0
  }
 }

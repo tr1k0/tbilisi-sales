@@ -479,18 +479,18 @@
   "weekday": "среда",
   "wd": 2,
   "tmax": 3.8,
-  "tmin": 2.0,
-  "feel_max": 0.5,
-  "feel_min": -0.8,
-  "eve": 2.3,
-  "eve_feel": -0.6,
-  "precip": 3.6,
+  "tmin": 2.4,
+  "feel_max": 0.6,
+  "feel_min": -0.5,
+  "eve": 2.8,
+  "eve_feel": -0.2,
+  "precip": 3.7,
   "pop": 100,
   "code": 61,
   "sky": "дождь",
-  "wind": 10.8,
-  "eff": 2.1,
+  "wind": 10.6,
+  "eff": 2.2,
   "season": "win",
-  "at": "03:28"
+  "at": "18:14"
  }
 }
