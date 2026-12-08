@@ -244,7 +244,7 @@
    "old": null
   },
   "b-samba": {
-   "price": 173,
+   "price": 216,
    "old": null
   },
   "c-coat": {
@@ -791,7 +791,9 @@
   },
   "p-watch": {
    "price": 7666,
-   "mine": []
+   "mine": [
+    "Default Title"
+   ]
   },
   "p-watch-bb58": {
    "price": 16667,

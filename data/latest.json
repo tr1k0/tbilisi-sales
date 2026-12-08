@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T20:40+04:00",
+ "updated": "2026-12-08T20:14+04:00",
  "sizes": "Размеры по портрету: верх S (свободный) / M (трикотаж) / L (slim, рубашки); Zara-этикетки 38–42 для брюк; пиджак EU 50–52 (плечи 48,5); низ M или 38/40, длину проверять; обувь EU 42–43 (стопа 25,5, широкая)",
  "plan": [
   {
@@ -529,8 +529,12 @@
    "sizes_all": [
     "Default Title"
    ],
-   "sizes_avail": [],
-   "mine": [],
+   "sizes_avail": [
+    "Default Title"
+   ],
+   "mine": [
+    "Default Title"
+   ],
    "need_size": false,
    "comp": "",
    "img": "assets/prem/p-conquest.webp",
@@ -1154,9 +1158,15 @@
    "group": "plan",
    "alt_of": "z-knit-blue~alt",
    "alt_label": "Синий свитер-акцент — вариант из пула",
-   "ok": false,
-   "err": "dressup.ge: цены в разметке страницы нет",
-   "img": "assets/pool/6d8a4ad75204.webp"
+   "ok": true,
+   "price": 249,
+   "price_foreign": 249.0,
+   "cur": "GEL",
+   "old": null,
+   "need_size": false,
+   "in_stock": true,
+   "img": "assets/pool/6d8a4ad75204.webp",
+   "note": ""
   },
   {
    "id": "w5-polo-white~alt",
@@ -1800,14 +1810,14 @@
    "size": "shoes",
    "group": "site",
    "ok": true,
-   "price": 173,
-   "price_foreign": 64.0,
+   "price": 216,
+   "price_foreign": 80.0,
    "cur": "USD",
    "old": null,
    "need_size": false,
    "in_stock": true,
    "img": "assets/moodi/b-samba.webp",
-   "note": "Цена 64 USD пересчитана в ₾ с НДС 18% и сбором, без доставки"
+   "note": "Цена 80 USD пересчитана в ₾ с НДС 18% и сбором, без доставки"
   },
   {
    "id": "b-loafer",
@@ -2614,15 +2624,9 @@
    "plan_price": 1082,
    "size": "tailoring",
    "group": "site",
-   "ok": true,
-   "price": 1589,
-   "price_foreign": 429.0,
-   "cur": "EUR",
-   "old": null,
-   "need_size": false,
-   "in_stock": false,
-   "img": "assets/cat/ss-havana.webp",
-   "note": "Цена 429 EUR пересчитана в ₾ с НДС 18% и сбором, без доставки · нет в наличии"
+   "ok": false,
+   "err": "suitsupply.com: 403",
+   "img": "assets/cat/ss-havana.webp"
   },
   {
    "id": "reiss-hope",
@@ -2705,7 +2709,7 @@
    "size": "top",
    "group": "site",
    "ok": false,
-   "err": "suitsupply.com: цены в разметке страницы нет",
+   "err": "suitsupply.com: 403",
    "img": null
   },
   {
@@ -3960,7 +3964,6 @@
     "8",
     "8.5",
     "9.5",
-    "10",
     "11",
     "12"
    ],
@@ -5247,10 +5250,12 @@
     "L7-AURUM DARJEELING CR39"
    ],
    "sizes_avail": [
-    "K39-AXEL JET CR39"
+    "K39-AXEL JET CR39",
+    "L7-AURUM DARJEELING CR39"
    ],
    "mine": [
-    "K39-AXEL JET CR39"
+    "K39-AXEL JET CR39",
+    "L7-AURUM DARJEELING CR39"
    ],
    "need_size": false,
    "comp": "",
@@ -5707,6 +5712,7 @@
     "S",
     "M",
     "L",
+    "XL",
     "XXL / Black",
     "XXXL / Black"
    ],
@@ -5715,6 +5721,7 @@
     "S",
     "M",
     "L",
+    "XL",
     "XXL / Black",
     "XXXL / Black"
    ],
@@ -7099,14 +7106,12 @@
    ],
    "sizes_avail": [
     "M",
-    "L",
     "XL",
     "XXL",
     "XXXL"
    ],
    "mine": [
-    "M",
-    "L"
+    "M"
    ],
    "need_size": true,
    "comp": "",
@@ -7273,9 +7278,15 @@
    "plan_price": 399.0,
    "size": "top",
    "group": "sp",
-   "ok": false,
-   "err": "dressup.ge: цены в разметке страницы нет",
-   "img": "assets/sport/f65c77562c1e.webp"
+   "ok": true,
+   "price": 399,
+   "price_foreign": 399.0,
+   "cur": "GEL",
+   "old": null,
+   "need_size": false,
+   "in_stock": true,
+   "img": "assets/sport/f65c77562c1e.webp",
+   "note": ""
   },
   {
    "id": "sp66",
@@ -7795,7 +7806,7 @@
   "✓ op-gregory 1339  размер: 47-23,45-23,50-23,47-23RX,50-23RX,45-23RX",
   "✓ moscot-lemtosh 1103  размер: 44,46,49,52,44,46,49,52,44,46,49,52,44,46,49,52,44,46,49,52,44,46,49,44,46,49,44,46,49,52,44,46,49,52,44,46,49,44,46,49,44,46,49,44,46,49,44,46,49,44,46,49,52,44,46,49,52,44,46,49,44,46,49,44,46,49,52,44,46,49,44,46,49,52,44,46,49,44,46,49,52,44,46,49,44,46,49,44,46,49,44,46,49,44,46,49,44,46,49,44,46,49,44,46,49,44,46,49,44,44,46",
   "· gm-lang None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
-  "✓ jmm-torino 4433  размер: K39-AXEL JET CR39",
+  "✓ jmm-torino 4433  размер: K39-AXEL JET CR39,L7-AURUM DARJEELING CR39",
   "✓ vitaly-integer 254 450 размер: 6.5in,7in,7.5in,8.5in",
   "· miansai-2mm None  www.toddsnyder.com: 403",
   "✓ miansai-4mm 641  размер: M,L",
@@ -7820,7 +7831,7 @@
   "· hermes-calvi None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
   "· sl-wallet None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
   "· uq-boxers None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
-  "✓ cdlp-boxer 450  размер: XS,S,M,L,XXL / Black,XXXL / Black",
+  "✓ cdlp-boxer 450  размер: XS,S,M,L,XL,XXL / Black,XXXL / Black",
   "✓ sunspel-boxer 544  размер: XS,S,M,L,XL,XXL",
   "· falke-airport None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
   "· pantherella None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
@@ -7842,7 +7853,7 @@
   "✓ w5-merino~alt 299  размер: ",
   "✓ z-retro~alt 279  размер: ",
   "· w4-trousers~alt None  Zara: 403",
-  "· z-knit-blue~alt None  dressup.ge: цены в разметке страницы нет",
+  "✓ z-knit-blue~alt 249  размер: ",
   "✓ w5-polo-white~alt 299  размер: ",
   "✓ w5-sandals~alt 544  размер: ",
   "· sp00 None  reigningchamp.com: 404",
@@ -7899,14 +7910,14 @@
   "✓ sp54 539  размер: ",
   "✓ sp55 589  размер: ",
   "· sp56 None  Zara: 403",
-  "✓ sp57 606  размер: M,L",
+  "✓ sp57 606  размер: M",
   "✓ sp58 565  размер: S,M",
   "✓ sp59 1004  размер: S,M,L",
   "· sp60 None  reigningchamp.com: 404",
   "· sp61 None  reigningchamp.com: 404",
   "✓ sp62 492  размер: Large / Heather Oatmeal / Standard",
   "✓ sp63 359  размер: ",
-  "· sp64 None  dressup.ge: цены в разметке страницы нет",
+  "✓ sp64 399  размер: ",
   "✓ sp66 249  размер: ",
   "✓ sp67 579  размер: ",
   "✓ sp68 229  размер: ",
@@ -7933,61 +7944,42 @@
  ],
  "weather": {
   "today": {
-   "date": "2026-12-07",
-   "weekday": "понедельник",
-   "wd": 0,
-   "tmax": 2.8,
-   "tmin": 0.0,
-   "feel_max": -0.4,
-   "feel_min": -3.1,
-   "eve": 0.5,
-   "eve_feel": -2.5,
-   "precip": 22.8,
-   "pop": 100,
-   "code": 73,
-   "sky": "снег",
-   "wind": 21.0,
-   "eff": 1.2,
-   "season": "win"
-  },
-  "tomorrow": {
    "date": "2026-12-08",
    "weekday": "вторник",
    "wd": 1,
-   "tmax": 2.1,
-   "tmin": 0.6,
+   "tmax": 2.8,
+   "tmin": 0.9,
    "feel_max": -3.2,
    "feel_min": -8.3,
-   "eve": 0.8,
-   "eve_feel": -8.2,
-   "precip": 1.3,
-   "pop": 98,
-   "code": 71,
-   "sky": "снег",
-   "wind": 44.1,
-   "eff": -0.6,
+   "eve": 1.2,
+   "eve_feel": -8.0,
+   "precip": 0.8,
+   "pop": 93,
+   "code": 61,
+   "sky": "дождь",
+   "wind": 44.5,
+   "eff": -0.2,
+   "season": "win"
+  },
+  "tomorrow": {
+   "date": "2026-12-09",
+   "weekday": "среда",
+   "wd": 2,
+   "tmax": 2.8,
+   "tmin": -0.8,
+   "feel_max": -3.2,
+   "feel_min": -8.5,
+   "eve": -0.0,
+   "eve_feel": -3.6,
+   "precip": 0.0,
+   "pop": 0,
+   "code": 3,
+   "sky": "пасмурно",
+   "wind": 44.3,
+   "eff": -0.2,
    "season": "win"
   },
   "recent": [
-   {
-    "date": "2026-11-16",
-    "weekday": "понедельник",
-    "wd": 0,
-    "tmax": 11.9,
-    "tmin": 5.7,
-    "feel_max": 9.0,
-    "feel_min": 0.5,
-    "eve": 7.0,
-    "eve_feel": 4.0,
-    "precip": 0.0,
-    "pop": 35,
-    "code": 3,
-    "sky": "пасмурно",
-    "wind": 34.3,
-    "eff": 10.4,
-    "season": "cm",
-    "at": "17:22"
-   },
    {
     "date": "2026-11-17",
     "weekday": "вторник",
@@ -8367,6 +8359,25 @@
     "eff": 1.2,
     "season": "win",
     "at": "20:40"
+   },
+   {
+    "date": "2026-12-08",
+    "weekday": "вторник",
+    "wd": 1,
+    "tmax": 2.8,
+    "tmin": 0.9,
+    "feel_max": -3.2,
+    "feel_min": -8.3,
+    "eve": 1.2,
+    "eve_feel": -8.0,
+    "precip": 0.8,
+    "pop": 93,
+    "code": 61,
+    "sky": "дождь",
+    "wind": 44.5,
+    "eff": -0.2,
+    "season": "win",
+    "at": "20:14"
    }
   ]
  }
