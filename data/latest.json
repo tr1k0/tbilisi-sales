@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T22:41+04:00",
+ "updated": "2026-12-11T00:35+04:00",
  "sizes": "Размеры по портрету: верх S (свободный) / M (трикотаж) / L (slim, рубашки); Zara-этикетки 38–42 для брюк; пиджак EU 50–52 (плечи 48,5); низ M или 38/40, длину проверять; обувь EU 42–43 (стопа 25,5, широкая)",
  "plan": [
   {
@@ -1027,8 +1027,7 @@
     "105"
    ],
    "sizes_avail": [
-    "100",
-    "105"
+    "100"
    ],
    "mine": [],
    "need_size": true,
@@ -1557,8 +1556,7 @@
     "8.5",
     "9.5",
     "10",
-    "10.5",
-    "11"
+    "10.5"
    ],
    "mine": [
     "8",
@@ -1616,7 +1614,7 @@
    ],
    "need_size": true,
    "comp": "",
-   "img": "https://cdn.shopify.com/s/files/1/1002/1104/files/New_WhiteProfile_d10fb62c-a4e9-4f6a-a4b5-0009c3b40275.jpg?v=1796141265",
+   "img": "https://cdn.shopify.com/s/files/1/1002/1104/files/White_profiletest.jpg?v=1796931060",
    "note": "Цена в USD пересчитана в ₾ с НДС 18% и сбором, без доставки"
   },
   {
@@ -1800,8 +1798,7 @@
    ],
    "sizes_avail": [
     "M",
-    "L",
-    "XL"
+    "L"
    ],
    "mine": [
     "M",
@@ -1959,7 +1956,6 @@
    ],
    "sizes_avail": [
     "38",
-    "42",
     "44"
    ],
    "mine": [
@@ -2241,7 +2237,8 @@
    ],
    "sizes_avail": [
     "M",
-    "L"
+    "L",
+    "XL"
    ],
    "mine": [
     "M",
@@ -2346,7 +2343,8 @@
     "43",
     "44",
     "45",
-    "46"
+    "46",
+    "47"
    ],
    "mine": [
     "42",
@@ -2375,8 +2373,15 @@
     "L",
     "XL"
    ],
-   "sizes_avail": [],
-   "mine": [],
+   "sizes_avail": [
+    "S",
+    "M",
+    "XL"
+   ],
+   "mine": [
+    "S",
+    "M"
+   ],
    "need_size": true,
    "comp": "Outer Shell: 100% pig leather; Lining: 65% polyester, 35% cotton, 100% polyester",
    "img": "assets/moodi/c-suede.webp",
@@ -2964,12 +2969,8 @@
     "L",
     "XL"
    ],
-   "sizes_avail": [
-    "L"
-   ],
-   "mine": [
-    "L"
-   ],
+   "sizes_avail": [],
+   "mine": [],
    "need_size": true,
    "comp": "Outer Shell: 70% wool, 30% polyamide; Lining: 100% viscose",
    "img": "assets/moodi/c-coat.webp",
@@ -2994,10 +2995,12 @@
    ],
    "sizes_avail": [
     "M",
+    "L",
     "XL"
    ],
    "mine": [
-    "M"
+    "M",
+    "L"
    ],
    "need_size": true,
    "comp": "Outer Shell: 70% cotton, 30% wool",
@@ -3582,8 +3585,12 @@
     "L",
     "XL"
    ],
-   "sizes_avail": [],
-   "mine": [],
+   "sizes_avail": [
+    "S"
+   ],
+   "mine": [
+    "S"
+   ],
    "need_size": true,
    "comp": "Outer Shell: 100% sheep leather; Lining: 100% polyester",
    "img": "assets/cat/cz-leather.webp",
@@ -3731,12 +3738,10 @@
    ],
    "sizes_avail": [
     "M",
-    "L",
     "XL"
    ],
    "mine": [
-    "M",
-    "L"
+    "M"
    ],
    "need_size": true,
    "comp": "100% wool; 100% viscose",
@@ -3774,13 +3779,11 @@
     "XL"
    ],
    "sizes_avail": [
-    "S",
     "M",
     "L",
     "XL"
    ],
    "mine": [
-    "S",
     "M",
     "L"
    ],
@@ -3969,12 +3972,9 @@
     "XL"
    ],
    "sizes_avail": [
-    "L",
     "XL"
    ],
-   "mine": [
-    "L"
-   ],
+   "mine": [],
    "need_size": true,
    "comp": "100% polyester; 100% polyamide; 80% grey duck down, 20% feather",
    "img": "assets/cat/md-parka.webp",
@@ -4220,6 +4220,7 @@
     "54"
    ],
    "sizes_avail": [
+    "46",
     "48",
     "50",
     "52",
@@ -4389,10 +4390,12 @@
     "XL"
    ],
    "sizes_avail": [
+    "S",
     "M",
     "XL"
    ],
    "mine": [
+    "S",
     "M"
    ],
    "need_size": true,
@@ -4430,12 +4433,10 @@
     "XL"
    ],
    "sizes_avail": [
-    "M",
     "L",
     "XL"
    ],
    "mine": [
-    "M",
     "L"
    ],
    "need_size": true,
@@ -4607,7 +4608,8 @@
    ],
    "sizes_avail": [
     "M",
-    "L"
+    "L",
+    "XL"
    ],
    "mine": [
     "M",
@@ -4798,14 +4800,12 @@
     "XXL"
    ],
    "sizes_avail": [
-    "S",
     "M",
     "L",
     "XL",
     "XXL"
    ],
    "mine": [
-    "S",
     "M",
     "L"
    ],
@@ -4866,11 +4866,13 @@
    ],
    "sizes_avail": [
     "S",
+    "M",
     "L",
     "XL"
    ],
    "mine": [
     "S",
+    "M",
     "L"
    ],
    "need_size": true,
@@ -4920,29 +4922,9 @@
    "plan_price": 1121,
    "size": "top",
    "group": "site",
-   "ok": true,
-   "price_foreign": 275.0,
-   "old_foreign": null,
-   "cur": "EUR",
-   "price": 1026,
-   "old": null,
-   "sizes_all": [
-    "XS",
-    "S",
-    "M",
-    "L",
-    "XL",
-    "XXL"
-   ],
-   "sizes_avail": [
-    "XL",
-    "XXL"
-   ],
-   "mine": [],
-   "need_size": true,
-   "comp": "",
-   "img": "https://cdn.shopify.com/s/files/1/0670/4925/9294/files/W26MSHI006PRE.jpg?v=1774281601",
-   "note": "Цена в EUR пересчитана в ₾ с НДС 18% и сбором, без доставки"
+   "ok": false,
+   "err": "www.officinegenerale.com: 404",
+   "img": null
   },
   {
    "id": "drakes-chambray",
@@ -5036,10 +5018,10 @@
    "size": "top",
    "group": "site",
    "ok": true,
-   "price_foreign": 139.0,
+   "price_foreign": 138.0,
    "old_foreign": null,
    "cur": "USD",
-   "price": 463,
+   "price": 460,
    "old": null,
    "sizes_all": [
     "XS",
@@ -5115,10 +5097,12 @@
     "XL"
    ],
    "sizes_avail": [
+    "M",
     "L",
     "XL"
    ],
    "mine": [
+    "M",
     "L"
    ],
    "need_size": true,
@@ -5146,11 +5130,13 @@
    ],
    "sizes_avail": [
     "S",
+    "M",
     "L",
     "XL"
    ],
    "mine": [
     "S",
+    "M",
     "L"
    ],
    "need_size": true,
@@ -5352,7 +5338,6 @@
     "S",
     "M",
     "L",
-    "XL",
     "2XL"
    ],
    "mine": [
@@ -5437,12 +5422,14 @@
    ],
    "sizes_avail": [
     "38",
+    "40",
     "42",
     "44",
     "46"
    ],
    "mine": [
-    "38"
+    "38",
+    "40"
    ],
    "need_size": true,
    "comp": "Outer Shell: 100% wool",
@@ -5469,9 +5456,11 @@
     "44"
    ],
    "sizes_avail": [
-    "44"
+    "38"
    ],
-   "mine": [],
+   "mine": [
+    "38"
+   ],
    "need_size": true,
    "comp": "100% wool",
    "img": "assets/cat/md-darts-black.webp",
@@ -5521,7 +5510,9 @@
     "46",
     "48"
    ],
-   "sizes_avail": [],
+   "sizes_avail": [
+    "44"
+   ],
    "mine": [],
    "need_size": true,
    "comp": "98% cotton, 2% elastane; 100% cotton",
@@ -5596,7 +5587,8 @@
    ],
    "sizes_avail": [
     "38",
-    "40"
+    "40",
+    "42"
    ],
    "mine": [
     "38",
@@ -6017,6 +6009,7 @@
     "8.5",
     "9",
     "9.5",
+    "10.5",
     "11",
     "12"
    ],
@@ -6172,9 +6165,14 @@
     "46"
    ],
    "sizes_avail": [
-    "43"
+    "41",
+    "42",
+    "43",
+    "44",
+    "45"
    ],
    "mine": [
+    "42",
     "43"
    ],
    "need_size": true,
@@ -7511,11 +7509,13 @@
    ],
    "sizes_avail": [
     "17",
-    "18"
+    "18",
+    "19"
    ],
    "mine": [
     "17",
-    "18"
+    "18",
+    "19"
    ],
    "need_size": false,
    "comp": "",
@@ -7605,8 +7605,12 @@
    "sizes_all": [
     "M"
    ],
-   "sizes_avail": [],
-   "mine": [],
+   "sizes_avail": [
+    "M"
+   ],
+   "mine": [
+    "M"
+   ],
    "need_size": false,
    "comp": "Outer Shell: 100% wool",
    "img": "assets/cat/cz-wool-scarf.webp",
@@ -8106,9 +8110,7 @@
     "44",
     "45"
    ],
-   "sizes_avail": [
-    "45"
-   ],
+   "sizes_avail": [],
    "mine": [],
    "need_size": true,
    "comp": "Upper: 70% polyurethane thermoplastic, 30% polyester; Lining: 85% polyester, 15% elastane; Sole: 100% rubber; Insole: 80% polyester, 20% ethylene vinyl acetate; Tongue: 100% polyurethane",
@@ -8292,8 +8294,8 @@
    "size": "top",
    "group": "sp",
    "ok": true,
-   "price": 649,
-   "price_foreign": 649.0,
+   "price": 449,
+   "price_foreign": 449.0,
    "cur": "GEL",
    "old": null,
    "need_size": false,
@@ -8344,8 +8346,7 @@
    ],
    "sizes_avail": [
     "M",
-    "L",
-    "XL"
+    "L"
    ],
    "mine": [
     "M",
@@ -8465,13 +8466,11 @@
     "XL"
    ],
    "sizes_avail": [
-    "S",
     "M",
     "L",
     "XL"
    ],
    "mine": [
-    "S",
     "M",
     "L"
    ],
@@ -8538,12 +8537,18 @@
     "XX Large / Stone / Standard"
    ],
    "sizes_avail": [
+    "Small / Stone / Standard",
     "Medium / Stone / Standard",
-    "Large / Stone / Standard"
+    "Large / Stone / Standard",
+    "Extra Large / Stone / Standard",
+    "XX Large / Stone / Standard"
    ],
    "mine": [
+    "Small / Stone / Standard",
     "Medium / Stone / Standard",
-    "Large / Stone / Standard"
+    "Large / Stone / Standard",
+    "Extra Large / Stone / Standard",
+    "XX Large / Stone / Standard"
    ],
    "need_size": true,
    "comp": "",
@@ -8734,8 +8739,7 @@
    "sizes_avail": [
     "S",
     "M",
-    "L",
-    "XL"
+    "L"
    ],
    "mine": [
     "S",
@@ -8768,8 +8772,8 @@
    "size": "top",
    "group": "sp",
    "ok": true,
-   "price": 499,
-   "price_foreign": 499.0,
+   "price": 399,
+   "price_foreign": 399.0,
    "cur": "GEL",
    "old": null,
    "need_size": false,
@@ -9239,14 +9243,10 @@
     "XL"
    ],
    "sizes_avail": [
-    "S",
-    "M",
     "L",
     "XL"
    ],
-   "mine": [
-    "M"
-   ],
+   "mine": [],
    "need_size": true,
    "comp": "Outer Shell: 83% cotton, 17% polyester",
    "img": "assets/sport/79f5a78bd32a.webp",
@@ -9376,9 +9376,7 @@
     "46",
     "47"
    ],
-   "sizes_avail": [
-    "40"
-   ],
+   "sizes_avail": [],
    "mine": [],
    "need_size": true,
    "comp": "Upper: 100% cow leather; Lining: 64% polyester, 36% cotton; Sole: 100% sbs; Insole: 65% cotton, 35% polyester; Tongue: 100% cow leather",
@@ -9394,8 +9392,8 @@
    "size": "shoes",
    "group": "sp",
    "ok": true,
-   "price": 249,
-   "price_foreign": 249.0,
+   "price": 219,
+   "price_foreign": 219.0,
    "cur": "GEL",
    "old": null,
    "need_size": false,
@@ -9618,8 +9616,8 @@
    "plan_price": 539.0,
    "group": "sp",
    "ok": true,
-   "price": 539,
-   "price_foreign": 539.0,
+   "price": 429,
+   "price_foreign": 429.0,
    "cur": "GEL",
    "old": null,
    "need_size": false,
@@ -9635,8 +9633,8 @@
    "plan_price": 589.0,
    "group": "sp",
    "ok": true,
-   "price": 589,
-   "price_foreign": 589.0,
+   "price": 412,
+   "price_foreign": 412.0,
    "cur": "GEL",
    "old": null,
    "need_size": false,
@@ -9845,8 +9843,8 @@
    "size": "top",
    "group": "sp",
    "ok": true,
-   "price": 359,
-   "price_foreign": 359.0,
+   "price": 269,
+   "price_foreign": 269.0,
    "cur": "GEL",
    "old": null,
    "need_size": false,
@@ -9899,8 +9897,8 @@
    "size": "top",
    "group": "sp",
    "ok": true,
-   "price": 579,
-   "price_foreign": 579.0,
+   "price": 419,
+   "price_foreign": 419.0,
    "cur": "GEL",
    "old": null,
    "need_size": false,
@@ -9953,8 +9951,8 @@
    "size": "shoes",
    "group": "sp",
    "ok": true,
-   "price": 249,
-   "price_foreign": 249.0,
+   "price": 174,
+   "price_foreign": 174.0,
    "cur": "GEL",
    "old": null,
    "need_size": false,
@@ -10113,14 +10111,12 @@
     "XX Large / Navy / Relaxed"
    ],
    "sizes_avail": [
-    "Small / Navy / Relaxed",
     "Medium / Navy / Relaxed",
     "Large / Navy / Relaxed",
     "Extra Large / Navy / Relaxed",
     "XX Large / Navy / Relaxed"
    ],
    "mine": [
-    "Small / Navy / Relaxed",
     "Medium / Navy / Relaxed",
     "Large / Navy / Relaxed",
     "Extra Large / Navy / Relaxed",
@@ -10350,12 +10346,10 @@
     "XL"
    ],
    "sizes_avail": [
-    "M",
     "L",
     "XL"
    ],
    "mine": [
-    "M",
     "L"
    ],
    "need_size": true,
@@ -10410,8 +10404,7 @@
      "url": "https://www.zara.com/ge/en/loose-fit-jeans-p03409307.html?v1=555861857",
      "img": "https://static.zara.net/assets/public/5eb9/4068/04df41e284be/df3e0b12bf46/03409307809-e1/03409307809-e1.jpg?ts=1788429704078&w=750",
      "mine": [
-      "38",
-      "40"
+      "38"
      ],
      "price": 99.0
     },
@@ -10428,9 +10421,9 @@
    ]
   },
   {
-   "pid": "549169926",
+   "pid": "549169925",
    "name": "RELAXED FIT JACKET WITH METAL FIREMAN CLASPS",
-   "url": "https://www.zara.com/ge/en/relaxed-fit-jacket-with-metal-fireman-clasps-p04302370.html?v1=549169926",
+   "url": "https://www.zara.com/ge/en/relaxed-fit-jacket-with-metal-fireman-clasps-p04302370.html?v1=549169925",
    "price": 159.0,
    "old": 259.0,
    "disc": 39,
@@ -10438,8 +10431,8 @@
    "family": "WIND-JACKET",
    "comp": "Outer Shell: 100% cotton; Lining: 65% polyester, 35% cotton, 100% polyester; Filling: 100% polyester",
    "natural": 100.0,
-   "img": "https://static.zara.net/assets/public/6cae/e76d/3ad3474bb30c/1de86681c752/04302370800-e1/04302370800-e1.jpg?ts=1787126916703&w=750",
-   "color": "Black",
+   "img": "https://static.zara.net/assets/public/6889/e7be/6d704042a472/330686b283b9/04302370600-e1/04302370600-e1.jpg?ts=1787126917606&w=750",
+   "color": "Red",
    "mine": [
     "M",
     "S"
@@ -10450,10 +10443,11 @@
    "store": "Zara",
    "colors": [
     {
-     "color": "Black",
-     "url": "https://www.zara.com/ge/en/relaxed-fit-jacket-with-metal-fireman-clasps-p04302370.html?v1=549169926",
-     "img": "https://static.zara.net/assets/public/6cae/e76d/3ad3474bb30c/1de86681c752/04302370800-e1/04302370800-e1.jpg?ts=1787126916703&w=750",
+     "color": "Red",
+     "url": "https://www.zara.com/ge/en/relaxed-fit-jacket-with-metal-fireman-clasps-p04302370.html?v1=549169925",
+     "img": "https://static.zara.net/assets/public/6889/e7be/6d704042a472/330686b283b9/04302370600-e1/04302370600-e1.jpg?ts=1787126917606&w=750",
      "mine": [
+      "S",
       "M"
      ],
      "price": 159.0
@@ -10463,7 +10457,6 @@
      "url": "https://www.zara.com/ge/en/relaxed-fit-jacket-with-metal-fireman-clasps-p04302370.html?v1=549169924",
      "img": "https://static.zara.net/assets/public/b3a4/747c/092a4aa8a5da/f54e183e04b3/04302370401-e1/04302370401-e1.jpg?ts=1788425811688&w=750",
      "mine": [
-      "S",
       "M"
      ],
      "price": 159.0
@@ -10505,84 +10498,28 @@
  ],
  "markdowns_nosize": [
   {
-   "pid": "545422945",
-   "name": "COTTON-LINEN REGULAR FIT KNIT POLO SHIRT",
-   "url": "https://www.zara.com/ge/en/cotton-linen-regular-fit-knit-polo-shirt-p03920398.html?v1=545422945",
-   "price": 99.0,
-   "old": 159.0,
-   "disc": 38,
-   "cat": "COLLECTION / SPECIAL PRICES / VIEW ALL",
-   "family": "SWEATER",
-   "comp": "Outer Shell: 70% cotton, 30% linen",
-   "natural": 100.0,
-   "img": "https://static.zara.net/assets/public/5482/8709/b41e4a718f9a/329cf011e31d/03920398712-e1/03920398712-e1.jpg?ts=1785755553899&w=750",
-   "color": "Ecru",
-   "mine": [],
-   "size_class": "top",
-   "verdict": "nosize",
-   "reason": "твоего размера нет",
-   "store": "Zara",
-   "colors": [
-    {
-     "color": "Ecru",
-     "url": "https://www.zara.com/ge/en/cotton-linen-regular-fit-knit-polo-shirt-p03920398.html?v1=545422945",
-     "img": "https://static.zara.net/assets/public/5482/8709/b41e4a718f9a/329cf011e31d/03920398712-e1/03920398712-e1.jpg?ts=1785755553899&w=750",
-     "mine": [],
-     "price": 99.0
-    }
-   ]
-  },
-  {
-   "pid": "555354850",
-   "name": "COTTON-CASHMERE REGULAR FIT JUMPER",
-   "url": "https://www.zara.com/ge/en/regular-fit-cotton-cashmere-jumper-p02893319.html?v1=555354850",
+   "pid": "558231297",
+   "name": "LOOSE-FIT JEANS",
+   "url": "https://www.zara.com/ge/en/loose-fit-jeans-p03409307.html?v1=558231297",
    "price": 99.0,
    "old": 179.0,
    "disc": 45,
    "cat": "COLLECTION / SPECIAL PRICES / VIEW ALL",
-   "family": "SWEATER",
-   "comp": "Outer Shell: 80% cotton, 20% cashmere",
-   "natural": 100.0,
-   "img": "https://static.zara.net/assets/public/ded6/ea88/a492437092d7/7f5eeded9b6f/02893319719-e1/02893319719-e1.jpg?ts=1788343152351&w=750",
-   "color": "brown vigore",
+   "family": "TROUSERS",
+   "comp": "Outer Shell: 82% cotton, 9% viscose, 9% lyocell",
+   "natural": 82.0,
+   "img": "https://static.zara.net/assets/public/b325/a353/999c46aaa7f1/54c34f3f3c7d/05359307822-e1/05359307822-e1.jpg?ts=1788429702077&w=750",
+   "color": "Charcoal",
    "mine": [],
-   "size_class": "top",
+   "size_class": "bottom",
    "verdict": "nosize",
    "reason": "твоего размера нет",
    "store": "Zara",
    "colors": [
     {
-     "color": "brown vigore",
-     "url": "https://www.zara.com/ge/en/regular-fit-cotton-cashmere-jumper-p02893319.html?v1=555354850",
-     "img": "https://static.zara.net/assets/public/ded6/ea88/a492437092d7/7f5eeded9b6f/02893319719-e1/02893319719-e1.jpg?ts=1788343152351&w=750",
-     "mine": [],
-     "price": 99.0
-    }
-   ]
-  },
-  {
-   "pid": "545465620",
-   "name": "COTTON REGULAR FIT JUMPER",
-   "url": "https://www.zara.com/ge/en/cotton-regular-fit-jumper-p09598454.html?v1=545465620",
-   "price": 99.0,
-   "old": 159.0,
-   "disc": 38,
-   "cat": "COLLECTION / SPECIAL PRICES / VIEW ALL",
-   "family": "SWEATER",
-   "comp": "Outer Shell: 100% cotton",
-   "natural": 100.0,
-   "img": "https://static.zara.net/assets/public/56e5/dc96/a4994c70b0a3/38091f962c9a/09598454916-e1/09598454916-e1.jpg?ts=1786958124234&w=750",
-   "color": "Grey green",
-   "mine": [],
-   "size_class": "top",
-   "verdict": "nosize",
-   "reason": "твоего размера нет",
-   "store": "Zara",
-   "colors": [
-    {
-     "color": "Grey green",
-     "url": "https://www.zara.com/ge/en/cotton-regular-fit-jumper-p09598454.html?v1=545465620",
-     "img": "https://static.zara.net/assets/public/56e5/dc96/a4994c70b0a3/38091f962c9a/09598454916-e1/09598454916-e1.jpg?ts=1786958124234&w=750",
+     "color": "Charcoal",
+     "url": "https://www.zara.com/ge/en/loose-fit-jeans-p03409307.html?v1=558231297",
+     "img": "https://static.zara.net/assets/public/b325/a353/999c46aaa7f1/54c34f3f3c7d/05359307822-e1/05359307822-e1.jpg?ts=1788429702077&w=750",
      "mine": [],
      "price": 99.0
     }
@@ -10591,8 +10528,26 @@
  ],
  "markdowns_rejected": [
   {
+   "name": "COMFORT SUIT TROUSERS",
+   "url": "https://www.zara.com/ge/en/comfort-suit-trousers-p04404232.html?v1=549809130",
+   "price": 79.0,
+   "old": 159.0,
+   "disc": 50,
+   "comp": "Outer Shell: 54% polyester, 39% viscose, 7% elastane",
+   "reason": "натуральных волокон 0% — меньше 80%"
+  },
+  {
    "name": "100% LYOCELL RELAXED FIT TROUSERS",
-   "url": "https://www.zara.com/ge/en/100-lyocell-relaxed-fit-trousers-p08574310.html?v1=555071601",
+   "url": "https://www.zara.com/ge/en/100-lyocell-relaxed-fit-trousers-p08574310.html?v1=555071597",
+   "price": 79.0,
+   "old": 159.0,
+   "disc": 50,
+   "comp": "Outer Shell: 100% lyocell",
+   "reason": "натуральных волокон 0% — меньше 80%"
+  },
+  {
+   "name": "100% LYOCELL RELAXED FIT TROUSERS",
+   "url": "https://www.zara.com/ge/en/100-lyocell-relaxed-fit-trousers-p08574310.html?v1=555071598",
    "price": 79.0,
    "old": 159.0,
    "disc": 50,
@@ -10637,16 +10592,7 @@
   },
   {
    "name": "100% LYOCELL RELAXED FIT TROUSERS",
-   "url": "https://www.zara.com/ge/en/100-lyocell-relaxed-fit-trousers-p08574310.html?v1=555071602",
-   "price": 79.0,
-   "old": 159.0,
-   "disc": 50,
-   "comp": "Outer Shell: 100% lyocell",
-   "reason": "натуральных волокон 0% — меньше 80%"
-  },
-  {
-   "name": "RELAXED FIT 100% LYOCELL TROUSERS",
-   "url": "https://www.zara.com/ge/en/100-lyocell-relaxed-fit-trousers-p08574310.html?v1=555071600",
+   "url": "https://www.zara.com/ge/en/100-lyocell-relaxed-fit-trousers-p08574310.html?v1=555071601",
    "price": 79.0,
    "old": 159.0,
    "disc": 50,
@@ -10665,15 +10611,6 @@
   {
    "name": "COMFORT SUIT DOUBLE-BREASTED BLAZER",
    "url": "https://www.zara.com/ge/en/comfort-suit-double-breasted-blazer-p04457232.html?v1=555080411",
-   "price": 179.0,
-   "old": 299.0,
-   "disc": 40,
-   "comp": "Outer Shell: 54% polyester, 39% viscose, 7% elastane; Lining: 100% polyester, 95% polyester, 5% elastane",
-   "reason": "натуральных волокон 0% — меньше 80%"
-  },
-  {
-   "name": "COMFORT SUIT BLAZER",
-   "url": "https://www.zara.com/ge/en/comfort-suit-blazer-p04456999.html?v1=583773004",
    "price": 179.0,
    "old": 299.0,
    "disc": 40,
@@ -10724,15 +10661,6 @@
    "disc": 51,
    "comp": "Outer Shell: 100% polyester, 100% polyurethane; Lining: 100% polyester",
    "reason": "натуральных волокон 0% — меньше 80%"
-  },
-  {
-   "name": "CASUAL LEATHER TRAINERS",
-   "url": "https://www.zara.com/ge/en/casual-leather-trainers-p12349720.html?v1=545456761",
-   "price": 119.0,
-   "old": 219.0,
-   "disc": 46,
-   "comp": "Upper: 100% cow leather; Lining: 64% polyester, 36% cotton; Sole: 100% sbs; Insole: 65% cotton, 35% polyester; Tongue: 100% cow leather",
-   "reason": "подкладка синтетическая"
   },
   {
    "name": "LEATHER CHELSEA BOOTS",
@@ -10805,6 +10733,15 @@
    "disc": 40,
    "comp": "Outer Shell: 54% polyester, 39% viscose, 7% elastane; Lining: 100% polyester, 95% polyester, 5% elastane",
    "reason": "натуральных волокон 0% — меньше 80%"
+  },
+  {
+   "name": "COMFORT SUIT BLAZER",
+   "url": "https://www.zara.com/ge/en/comfort-suit-blazer-p04456999.html?v1=583773004",
+   "price": 179.0,
+   "old": 299.0,
+   "disc": 40,
+   "comp": "Outer Shell: 54% polyester, 39% viscose, 7% elastane; Lining: 100% polyester, 95% polyester, 5% elastane",
+   "reason": "натуральных волокон 0% — меньше 80%"
   }
  ],
  "log": [
@@ -10835,7 +10772,7 @@
   "· cos-derby None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
   "· paraboot-chambord None  kith.com: 404",
   "· churchs-shannon None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
-  "✓ md-chelsea 690.0  размер: 43",
+  "✓ md-chelsea 690.0  размер: 42,43",
   "· cos-chelsea None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
   "· sl-wyatt None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
   "✓ md-suede-boot 600.0  размер: ",
@@ -10879,13 +10816,13 @@
   "· miansai-2mm None  www.toddsnyder.com: 403",
   "✓ miansai-4mm 641  размер: M,L",
   "· tomwood-cushion None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
-  "✓ legramme-7g 1666  размер: 17,18",
+  "✓ legramme-7g 1666  размер: 17,18,19",
   "· hermes-ancre None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
   "✓ ald-cap 189  размер: Pine Grove / One Size",
   "· acne-face-beanie None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
   "· carhartt-watch-hat None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
   "· rl-cap None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
-  "✓ cz-wool-scarf 129.0  размер: ",
+  "✓ cz-wool-scarf 129.0  размер: M",
   "✓ md-fringe-scarf 290.0  размер: 01",
   "✓ md-cash-scarf 690.0  размер: 01",
   "· cos-cash-scarf None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
@@ -10928,15 +10865,15 @@
   "· sp01 None  reigningchamp.com: 404",
   "✓ sp02 219.0  размер: ",
   "✓ sp03 179.0  размер: S,M,L",
-  "✓ sp04 649  размер: ",
+  "✓ sp04 449  размер: ",
   "✓ sp05 179.0  размер: ",
   "✓ sp06 179.0  размер: M,L",
   "✓ sp07 810  размер: Small / Navy / Standard,Medium / Navy / Standard,Large / Navy / Standard,Extra Large / Navy / Standard",
   "✓ sp08 428  размер: Small / Black / Standard,Medium / Black / Standard,Large / Black / Standard,Extra Large / Black / Standard",
   "· sp09 None  Zara: не JSON (вероятно, защита от ботов)",
-  "✓ sp10 159.0  размер: S,M,L",
+  "✓ sp10 159.0  размер: M,L",
   "✓ sp11 578  размер: Medium / Black / Standard,Large / Black / Standard",
-  "✓ sp12 864  размер: Medium / Stone / Standard,Large / Stone / Standard",
+  "✓ sp12 864  размер: Small / Stone / Standard,Medium / Stone / Standard,Large / Stone / Standard,Extra Large / Stone / Standard,XX Large / Stone / Standard",
   "✓ sp14 969  размер: Small / Navy / Standard,Medium / Navy / Standard,Large / Navy / Standard,Extra Large / Navy / Standard",
   "✓ sp15 969  размер: Small / Black / Standard,Medium / Black / Standard,Large / Black / Standard,Extra Large / Black / Standard",
   "✓ sp16 129.0  размер: S,M,L",
@@ -10944,7 +10881,7 @@
   "✓ sp18 129.0  размер: M,L",
   "✓ sp19 109.0  размер: S,M,L",
   "· sp20 None  reigningchamp.com: 404",
-  "✓ sp21 499  размер: ",
+  "✓ sp21 399  размер: ",
   "✓ sp22 109.0  размер: S,M,L",
   "✓ sp23 265  размер: Medium / Heather Natural / Standard,Extra Large / Heather Natural / Standard,XX Large / Heather Natural / Standard",
   "✓ sp24 428  размер: Small / Coffee / Standard,Medium / Coffee / Standard,Large / Coffee / Standard,Extra Large / Coffee / Standard",
@@ -10958,13 +10895,13 @@
   "✓ sp32 109.0  размер: M",
   "✓ sp33 460  размер: Small / Black / Slim,Medium / Black / Slim,Large / Black / Slim,Extra Large / Black / Slim,XX Large / Black / Slim",
   "✓ sp34 396  размер: Small / Heather Natural / Slim,Medium / Heather Natural / Slim,Large / Heather Natural / Slim,Extra Large / Heather Natural / Slim,XX Large / Heather Natural / Slim",
-  "✓ sp35 179.0  размер: M",
+  "✓ sp35 179.0  размер: ",
   "✓ sp37 297  размер: ",
   "✓ sp38 109.0  размер: M",
   "✓ sp39 244  размер: ",
   "✓ sp40 333  размер: ",
   "✓ sp42 119.0 219.0 размер: ",
-  "✓ sp43 249  размер: ",
+  "✓ sp43 219  размер: ",
   "· sp44 None  Магазин не отдаёт цены скриптам (защита от ботов): проверять вручную",
   "· sp45 None  Магазин не отдаёт цены скриптам (защита от ботов): проверять вручную",
   "· sp46 None  Zara: не JSON (вероятно, защита от ботов)",
@@ -10975,8 +10912,8 @@
   "✓ sp51 99.0  размер: ONE SIZE ONLY",
   "✓ sp52 99.0  размер: ",
   "✓ sp53 549  размер: ",
-  "✓ sp54 539  размер: ",
-  "✓ sp55 589  размер: ",
+  "✓ sp54 429  размер: ",
+  "✓ sp55 412  размер: ",
   "✓ sp56 219.0  размер: ",
   "✓ sp57 606  размер: M",
   "✓ sp58 565  размер: S,M",
@@ -10984,19 +10921,19 @@
   "· sp60 None  reigningchamp.com: 404",
   "· sp61 None  reigningchamp.com: 404",
   "✓ sp62 492  размер: Large / Heather Oatmeal / Standard",
-  "✓ sp63 359  размер: ",
+  "✓ sp63 269  размер: ",
   "✓ sp64 399  размер: ",
   "✓ sp66 249  размер: ",
-  "✓ sp67 579  размер: ",
+  "✓ sp67 419  размер: ",
   "✓ sp68 229  размер: ",
   "✓ sp69 399  размер: ",
-  "✓ sp70 249  размер: ",
+  "✓ sp70 174  размер: ",
   "✓ sp71 99.0  размер: S,M,L",
   "✓ sp72 129.0  размер: M,L",
   "· sp73 None  reigningchamp.com: 404",
   "· sp74 None  reigningchamp.com: 404",
   "✓ sp75 492  размер: Small / Atlantic / Slim,Medium / Atlantic / Slim,Large / Atlantic / Slim,Extra Large / Atlantic / Slim",
-  "✓ sp76 969  размер: Small / Navy / Relaxed,Medium / Navy / Relaxed,Large / Navy / Relaxed,Extra Large / Navy / Relaxed,XX Large / Navy / Relaxed",
+  "✓ sp76 969  размер: Medium / Navy / Relaxed,Large / Navy / Relaxed,Extra Large / Navy / Relaxed,XX Large / Navy / Relaxed",
   "✓ sp77 587  размер: Extra Small / Navy/Championship White / Standard,Small / Navy/Championship White / Standard,Medium / Navy/Championship White / Standard,Large / Navy/Championship White / Standard",
   "· sp78 None  Не читается сборщиком: проверять вручную",
   "✓ sp79 627  размер: S,M,L",
@@ -11004,68 +10941,49 @@
   "· sp83 None  reigningchamp.com: 404",
   "✓ sp84 265  размер: Small / Black / Standard,Medium / Black / Standard,Large / Black / Standard,Extra Large / Black / Standard",
   "✓ sp85 523  размер: S,M,L",
-  "✓ sp86 159.0  размер: M,L",
+  "✓ sp86 159.0  размер: L",
   "✓ sp87 359  размер: ",
   "Zara: категорий для уценок — 64",
-  "Zara: уценок от 30% — 32"
+  "Zara: уценок от 30% — 30"
  ],
  "weather": {
   "today": {
-   "date": "2026-12-09",
-   "weekday": "среда",
-   "wd": 2,
-   "tmax": 3.0,
-   "tmin": -0.9,
-   "feel_max": -3.3,
-   "feel_min": -8.8,
-   "eve": -0.2,
-   "eve_feel": -4.0,
+   "date": "2026-12-11",
+   "weekday": "пятница",
+   "wd": 4,
+   "tmax": 2.6,
+   "tmin": -3.4,
+   "feel_max": -1.1,
+   "feel_min": -6.9,
+   "eve": -0.5,
+   "eve_feel": -3.5,
    "precip": 0.0,
    "pop": 0,
    "code": 3,
    "sky": "пасмурно",
-   "wind": 46.8,
-   "eff": -0.1,
+   "wind": 9.6,
+   "eff": 0.8,
    "season": "win"
   },
   "tomorrow": {
-   "date": "2026-12-10",
-   "weekday": "четверг",
-   "wd": 3,
-   "tmax": 2.4,
-   "tmin": -2.4,
-   "feel_max": -1.8,
-   "feel_min": -6.3,
-   "eve": -0.8,
-   "eve_feel": -3.8,
+   "date": "2026-12-12",
+   "weekday": "суббота",
+   "wd": 5,
+   "tmax": 5.0,
+   "tmin": -1.1,
+   "feel_max": 2.2,
+   "feel_min": -4.9,
+   "eve": 0.9,
+   "eve_feel": -1.5,
    "precip": 0.0,
-   "pop": 3,
+   "pop": 0,
    "code": 3,
    "sky": "пасмурно",
-   "wind": 10.9,
-   "eff": 0.3,
+   "wind": 8.7,
+   "eff": 3.6,
    "season": "win"
   },
   "recent": [
-   {
-    "date": "2026-11-18",
-    "weekday": "среда",
-    "wd": 2,
-    "tmax": 13.0,
-    "tmin": 0.9,
-    "feel_max": 9.4,
-    "feel_min": -1.8,
-    "eve": 6.5,
-    "eve_feel": 4.5,
-    "precip": 0.0,
-    "pop": 3,
-    "code": 45,
-    "sky": "туман",
-    "wind": 20.1,
-    "eff": 11.2,
-    "season": "cm",
-    "at": "17:40"
-   },
    {
     "date": "2026-11-19",
     "weekday": "четверг",
@@ -11445,6 +11363,25 @@
     "eff": -0.1,
     "season": "win",
     "at": "22:41"
+   },
+   {
+    "date": "2026-12-11",
+    "weekday": "пятница",
+    "wd": 4,
+    "tmax": 2.6,
+    "tmin": -3.4,
+    "feel_max": -1.1,
+    "feel_min": -6.9,
+    "eve": -0.5,
+    "eve_feel": -3.5,
+    "precip": 0.0,
+    "pop": 0,
+    "code": 3,
+    "sky": "пасмурно",
+    "wind": 9.6,
+    "eff": 0.8,
+    "season": "win",
+    "at": "00:35"
    }
   ]
  }
