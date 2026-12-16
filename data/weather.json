@@ -706,19 +706,19 @@
   "date": "2026-12-16",
   "weekday": "среда",
   "wd": 2,
-  "tmax": 5.7,
+  "tmax": 6.6,
   "tmin": 0.3,
-  "feel_max": 3.1,
+  "feel_max": 3.2,
   "feel_min": -2.6,
-  "eve": 4.7,
-  "eve_feel": -0.4,
+  "eve": 4.8,
+  "eve_feel": -0.9,
   "precip": 0.0,
-  "pop": 10,
+  "pop": 20,
   "code": 45,
   "sky": "туман",
-  "wind": 26.9,
-  "eff": 4.4,
+  "wind": 27.1,
+  "eff": 4.9,
   "season": "win",
-  "at": "04:56"
+  "at": "19:48"
  }
 }

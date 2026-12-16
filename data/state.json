@@ -10,7 +10,7 @@
   "w1-oxford": {
    "price": 109.0,
    "mine": [
-    "S",
+    "M",
     "L"
    ]
   },
@@ -18,7 +18,6 @@
    "price": 109.0,
    "mine": [
     "S",
-    "M",
     "L"
    ]
   },
@@ -84,7 +83,8 @@
   "w5-linen-blue": {
    "price": 129.0,
    "mine": [
-    "S"
+    "S",
+    "M"
    ]
   },
   "w5-linen-navy": {
@@ -415,7 +415,7 @@
    "old": null
   },
   "pf-camp": {
-   "price": 460,
+   "price": 456,
    "old": null
   },
   "cz-pima-polo": {
@@ -736,9 +736,7 @@
   },
   "w5-sandals~5": {
    "price": 149.0,
-   "mine": [
-    "43"
-   ]
+   "mine": []
   },
   "w5-swim~1": {
    "price": 190.0,
@@ -751,7 +749,8 @@
   "w5-swim~2": {
    "price": 109.0,
    "mine": [
-    "M"
+    "M",
+    "L"
    ]
   },
   "w5-belt-woven~1": {
@@ -772,9 +771,7 @@
   },
   "w5-belt-woven~4": {
    "price": 109.0,
-   "mine": [
-    "S-M"
-   ]
+   "mine": []
   },
   "p-coat": {
    "price": 2219,
