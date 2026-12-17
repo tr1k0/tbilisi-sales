@@ -1,28 +1,24 @@
 {
  "plan": {
   "w1-jeans": {
-   "price": 129.0,
-   "mine": [
-    "38",
-    "40"
-   ]
+   "price": 99.0,
+   "mine": []
   },
   "w1-oxford": {
-   "price": 109.0,
+   "price": 79.0,
    "mine": [
-    "M",
-    "L"
+    "S",
+    "M"
    ]
   },
   "w4-oxford": {
-   "price": 109.0,
+   "price": 79.0,
    "mine": [
-    "S",
     "L"
    ]
   },
   "w5-merino": {
-   "price": 230.0,
+   "price": 160.0,
    "mine": [
     "S",
     "M",
@@ -44,28 +40,27 @@
    ]
   },
   "w4-blazer": {
-   "price": 429.0,
+   "price": 259.0,
    "mine": [
     "50",
     "52"
    ]
   },
   "w4-trousers": {
-   "price": 400.0,
+   "price": 220.0,
    "mine": [
     "38",
     "40"
    ]
   },
   "w5-chino-navy": {
-   "price": 179.0,
+   "price": 119.0,
    "mine": [
-    "38",
     "40"
    ]
   },
   "w3-overshirt": {
-   "price": 219.0,
+   "price": 159.0,
    "mine": [
     "S",
     "M",
@@ -73,7 +68,7 @@
    ]
   },
   "w5-linen-white": {
-   "price": 129.0,
+   "price": 79.0,
    "mine": [
     "S",
     "M",
@@ -81,14 +76,13 @@
    ]
   },
   "w5-linen-blue": {
-   "price": 129.0,
+   "price": 79.0,
    "mine": [
-    "S",
-    "M"
+    "S"
    ]
   },
   "w5-linen-navy": {
-   "price": 219.0,
+   "price": 159.0,
    "mine": [
     "S",
     "M",
@@ -96,19 +90,19 @@
    ]
   },
   "w5-linen-tr-navy": {
-   "price": 219.0,
+   "price": 119.0,
    "mine": [
     "M"
    ]
   },
   "w5-linen-tr-white": {
-   "price": 390.0,
+   "price": 260.0,
    "mine": [
     "40"
    ]
   },
   "w5-bermuda-navy": {
-   "price": 129.0,
+   "price": 79.0,
    "mine": [
     "M"
    ]
@@ -122,7 +116,7 @@
    ]
   },
   "w5-tee-navy": {
-   "price": 180.0,
+   "price": 90.0,
    "mine": [
     "S",
     "M",
@@ -163,56 +157,56 @@
    ]
   },
   "w1-chelsea": {
-   "price": 219.0,
-   "old": null
+   "price": 149.0,
+   "old": 219.0
   },
   "w1-belt": {
-   "price": 129.0,
-   "old": null
+   "price": 89.0,
+   "old": 129.0
   },
   "w4-scarf": {
-   "price": 179.0,
-   "old": null
+   "price": 129.0,
+   "old": 179.0
   },
   "w4-penny": {
-   "price": 219.0,
-   "old": null
+   "price": 149.0,
+   "old": 219.0
   },
   "w1-trainers": {
    "price": 219.0,
    "old": null
   },
   "w1-halfzip": {
-   "price": 179.0,
-   "old": null
+   "price": 129.0,
+   "old": 179.0
   },
   "w3-jumper": {
-   "price": 219.0,
-   "old": null
+   "price": 159.0,
+   "old": 219.0
   },
   "w4-rollneck": {
-   "price": 199.0,
-   "old": null
+   "price": 129.0,
+   "old": 199.0
   },
   "w4-polo": {
-   "price": 290.0,
-   "old": null
+   "price": 200.0,
+   "old": 290.0
   },
   "w4-derby": {
    "price": 299.0,
    "old": null
   },
   "w4-suede": {
-   "price": 529.0,
-   "old": null
+   "price": 399.0,
+   "old": 529.0
   },
   "w4-suede-loafer": {
-   "price": 179.0,
-   "old": null
+   "price": 129.0,
+   "old": 179.0
   },
   "w5-bermuda-khaki": {
-   "price": 159.0,
-   "old": null
+   "price": 99.0,
+   "old": 159.0
   },
   "p-watch2": {
    "price": 2887,
@@ -231,15 +225,15 @@
    "old": null
   },
   "m-z-white-shirt": {
-   "price": 179.0,
-   "old": null
+   "price": 129.0,
+   "old": 179.0
   },
   "m-z-black-shirt": {
-   "price": 179.0,
-   "old": null
+   "price": 129.0,
+   "old": 179.0
   },
   "b-dunk": {
-   "price": 232,
+   "price": 281,
    "old": null
   },
   "b-samba": {
@@ -247,56 +241,56 @@
    "old": null
   },
   "c-coat": {
-   "price": 559.0,
-   "old": null
+   "price": 399.0,
+   "old": 559.0
   },
   "c-cable": {
-   "price": 179.0,
-   "old": null
+   "price": 129.0,
+   "old": 179.0
   },
   "c-jeans": {
-   "price": 179.0,
-   "old": null
+   "price": 119.0,
+   "old": 179.0
   },
   "c-boots": {
-   "price": 259.0,
-   "old": null
+   "price": 169.0,
+   "old": 259.0
   },
   "c-bag": {
-   "price": 179.0,
-   "old": null
+   "price": 119.0,
+   "old": 179.0
   },
   "d-coat": {
-   "price": 529.0,
-   "old": null
+   "price": 299.0,
+   "old": 529.0
   },
   "d-rollneck": {
    "price": 129.0,
    "old": null
   },
   "d-merino": {
-   "price": 179.0,
-   "old": null
+   "price": 129.0,
+   "old": 179.0
   },
   "d-pleated": {
-   "price": 299.0,
-   "old": null
+   "price": 199.0,
+   "old": 299.0
   },
   "d-trainers": {
    "price": 219.0,
    "old": null
   },
   "d-belt": {
-   "price": 179.0,
-   "old": null
+   "price": 129.0,
+   "old": 179.0
   },
   "p-bb54": {
    "price": 15074,
    "old": null
   },
   "md-wool-coat": {
-   "price": 1200.0,
-   "old": null
+   "price": 900.0,
+   "old": 1200.0
   },
   "mack-dunkeld": {
    "price": 3350,
@@ -311,8 +305,8 @@
    "old": null
   },
   "cz-leather": {
-   "price": 529.0,
-   "old": null
+   "price": 399.0,
+   "old": 529.0
   },
   "md-nappa-bomber": {
    "price": 1400.0,
@@ -323,108 +317,108 @@
    "old": null
   },
   "md-suede-bomber": {
-   "price": 1300.0,
-   "old": null
+   "price": 900.0,
+   "old": 1300.0
   },
   "md-wool-overshirt": {
-   "price": 470.0,
-   "old": null
+   "price": 330.0,
+   "old": 470.0
   },
   "cz-down": {
    "price": 429.0,
    "old": null
   },
   "md-parka": {
-   "price": 690.0,
-   "old": null
+   "price": 500.0,
+   "old": 690.0
   },
   "md-cold-blazer": {
-   "price": 800.0,
-   "old": null
+   "price": 430.0,
+   "old": 800.0
   },
   "md-hound-blazer": {
-   "price": 900.0,
-   "old": null
+   "price": 500.0,
+   "old": 900.0
   },
   "ss-havana": {
    "price": 1589,
    "old": null
   },
   "cz-suit-anth": {
-   "price": 429.0,
-   "old": null
+   "price": 259.0,
+   "old": 429.0
   },
   "cz-suit-black": {
-   "price": 499.0,
-   "old": null
+   "price": 299.0,
+   "old": 499.0
   },
   "md-suit-navy": {
-   "price": 1400.0,
-   "old": null
+   "price": 800.0,
+   "old": 1400.0
   },
   "md-cash-bottle": {
-   "price": 690.0,
-   "old": null
+   "price": 480.0,
+   "old": 690.0
   },
   "joe-cash": {
    "price": 2094,
    "old": null
   },
   "md-cable": {
-   "price": 400.0,
-   "old": null
+   "price": 310.0,
+   "old": 400.0
   },
   "cz-knit-polo": {
-   "price": 179.0,
-   "old": null
+   "price": 129.0,
+   "old": 179.0
   },
   "md-cash-polo": {
-   "price": 750.0,
-   "old": null
+   "price": 600.0,
+   "old": 750.0
   },
   "npeal-temple": {
    "price": 1800,
    "old": null
   },
   "cz-cardigan": {
-   "price": 179.0,
-   "old": null
+   "price": 129.0,
+   "old": 179.0
   },
   "md-oxford": {
-   "price": 290.0,
-   "old": null
+   "price": 160.0,
+   "old": 290.0
   },
   "cz-poplin": {
-   "price": 179.0,
-   "old": null
+   "price": 119.0,
+   "old": 179.0
   },
   "md-twill": {
-   "price": 290.0,
-   "old": null
+   "price": 160.0,
+   "old": 290.0
   },
   "md-cotton-cash": {
-   "price": 390.0,
-   "old": null
+   "price": 210.0,
+   "old": 390.0
   },
   "cz-flannel": {
-   "price": 129.0,
-   "old": null
+   "price": 79.0,
+   "old": 129.0
   },
   "md-wool-shirt": {
-   "price": 470.0,
-   "old": null
+   "price": 330.0,
+   "old": 470.0
   },
   "pf-camp": {
    "price": 456,
    "old": null
   },
   "cz-pima-polo": {
-   "price": 129.0,
-   "old": null
+   "price": 89.0,
+   "old": 129.0
   },
   "cz-pique-navy": {
-   "price": 179.0,
-   "old": null
+   "price": 119.0,
+   "old": 179.0
   },
   "sunspel-riviera": {
    "price": 606,
@@ -443,28 +437,28 @@
    "old": null
   },
   "cz-suit-trousers": {
-   "price": 219.0,
-   "old": null
+   "price": 149.0,
+   "old": 219.0
   },
   "md-darts-black": {
-   "price": 400.0,
-   "old": null
+   "price": 280.0,
+   "old": 400.0
   },
   "md-cord": {
-   "price": 290.0,
-   "old": null
+   "price": 200.0,
+   "old": 290.0
   },
   "cz-selvedge": {
-   "price": 259.0,
-   "old": null
+   "price": 149.0,
+   "old": 259.0
   },
   "md-relaxed-jeans": {
-   "price": 290.0,
-   "old": null
+   "price": 200.0,
+   "old": 290.0
   },
   "md-selvedge": {
-   "price": 470.0,
-   "old": null
+   "price": 280.0,
+   "old": 470.0
   },
   "apc-pns": {
    "price": 609,
@@ -475,36 +469,36 @@
    "old": null
   },
   "md-linen-bermuda": {
-   "price": 290.0,
-   "old": null
+   "price": 160.0,
+   "old": 290.0
   },
   "ob-bulldog": {
    "price": 963,
    "old": null
   },
   "md-suede-loafer": {
-   "price": 400.0,
-   "old": null
+   "price": 290.0,
+   "old": 400.0
   },
   "md-leather-loafer": {
-   "price": 600.0,
-   "old": null
+   "price": 330.0,
+   "old": 600.0
   },
   "cj-boston": {
    "price": 2596,
    "old": null
   },
   "md-blucher": {
-   "price": 690.0,
-   "old": null
+   "price": 400.0,
+   "old": 690.0
   },
   "md-chelsea": {
-   "price": 690.0,
-   "old": null
+   "price": 470.0,
+   "old": 690.0
   },
   "md-suede-boot": {
-   "price": 600.0,
-   "old": null
+   "price": 330.0,
+   "old": 600.0
   },
   "nike-killshot": {
    "price": 270,
@@ -527,20 +521,20 @@
    "old": null
   },
   "cz-laptop": {
-   "price": 259.0,
-   "old": null
+   "price": 159.0,
+   "old": 259.0
   },
   "md-tote": {
-   "price": 900.0,
-   "old": null
+   "price": 600.0,
+   "old": 900.0
   },
   "cc-isar": {
    "price": 1151,
    "old": null
   },
   "md-belt": {
-   "price": 230.0,
-   "old": null
+   "price": 170.0,
+   "old": 230.0
   },
   "seiko-srpd55": {
    "price": 1135,
@@ -579,16 +573,16 @@
    "old": null
   },
   "cz-wool-scarf": {
-   "price": 129.0,
-   "old": null
+   "price": 89.0,
+   "old": 129.0
   },
   "md-fringe-scarf": {
-   "price": 290.0,
-   "old": null
+   "price": 160.0,
+   "old": 290.0
   },
   "md-cash-scarf": {
-   "price": 690.0,
-   "old": null
+   "price": 370.0,
+   "old": 690.0
   },
   "begg-arran": {
    "price": 1215,
@@ -627,7 +621,7 @@
    "old": null
   },
   "allsaints-cora-suede": {
-   "price": 644,
+   "price": 519,
    "old": null
   },
   "alpha-m65": {
@@ -667,8 +661,8 @@
    "old": null
   },
   "timex-marlin": {
-   "price": 973,
-   "old": null
+   "price": 692,
+   "old": 973
   },
   "vitaly-integer": {
    "price": 254,
@@ -683,7 +677,7 @@
    "mine": []
   },
   "w5-polo-white~1": {
-   "price": 109.0,
+   "price": 65.0,
    "mine": [
     "S",
     "M",
@@ -691,7 +685,7 @@
    ]
   },
   "w5-polo-white~2": {
-   "price": 109.0,
+   "price": 65.0,
    "mine": [
     "S",
     "M",
@@ -699,11 +693,9 @@
    ]
   },
   "w5-polo-white~3": {
-   "price": 99.0,
+   "price": 65.0,
    "mine": [
-    "S",
-    "M",
-    "L"
+    "S"
    ]
   },
   "w5-sandals~1": {
@@ -721,25 +713,25 @@
    ]
   },
   "w5-sandals~3": {
-   "price": 470.0,
+   "price": 230.0,
    "mine": [
     "42",
     "43"
    ]
   },
   "w5-sandals~4": {
-   "price": 199.0,
+   "price": 129.0,
    "mine": [
     "42",
     "43"
    ]
   },
   "w5-sandals~5": {
-   "price": 149.0,
+   "price": 89.0,
    "mine": []
   },
   "w5-swim~1": {
-   "price": 190.0,
+   "price": 110.0,
    "mine": [
     "S",
     "M",
@@ -747,30 +739,29 @@
    ]
   },
   "w5-swim~2": {
-   "price": 109.0,
+   "price": 79.0,
    "mine": [
-    "M",
     "L"
    ]
   },
   "w5-belt-woven~1": {
-   "price": 190.0,
+   "price": 110.0,
    "mine": [
     "90"
    ]
   },
   "w5-belt-woven~2": {
-   "price": 290.0,
+   "price": 220.0,
    "mine": []
   },
   "w5-belt-woven~3": {
-   "price": 179.0,
+   "price": 129.0,
    "mine": [
     "S-M"
    ]
   },
   "w5-belt-woven~4": {
-   "price": 109.0,
+   "price": 79.0,
    "mine": []
   },
   "p-coat": {
@@ -778,7 +769,7 @@
    "mine": []
   },
   "p-allsaints": {
-   "price": 1400.0,
+   "price": 950.0,
    "mine": [
     "S",
     "M",
@@ -833,11 +824,11 @@
    ]
   },
   "m-belt~1": {
-   "price": 230.0,
+   "price": 170.0,
    "mine": []
   },
   "m-belt~2": {
-   "price": 230.0,
+   "price": 170.0,
    "mine": [
     "85",
     "90"
@@ -851,16 +842,16 @@
    ]
   },
   "md-wool-bomber": {
-   "price": 700.0,
-   "old": null
+   "price": 380.0,
+   "old": 700.0
   },
   "md-ls-polo": {
-   "price": 190.0,
-   "old": null
+   "price": 110.0,
+   "old": 190.0
   },
   "run-zara": {
-   "price": 259.0,
-   "old": null
+   "price": 199.0,
+   "old": 259.0
   },
   "run-peg40": {
    "price": 195,
@@ -887,7 +878,7 @@
    "old": null
   },
   "z-trench": {
-   "price": 379.0,
+   "price": 259.0,
    "mine": [
     "S",
     "M",
@@ -895,21 +886,21 @@
    ]
   },
   "z-retro": {
-   "price": 179.0,
+   "price": 119.0,
    "mine": [
     "42",
     "43"
    ]
   },
   "z-knit-blue": {
-   "price": 159.0,
+   "price": 119.0,
    "mine": [
     "M",
     "L"
    ]
   },
   "z-track": {
-   "price": 179.0,
+   "price": 129.0,
    "mine": [
     "S",
     "M",
@@ -917,7 +908,7 @@
    ]
   },
   "z-cap": {
-   "price": 69.0,
+   "price": 49.0,
    "mine": [
     "M"
    ]
@@ -935,7 +926,7 @@
    "mine": []
   },
   "w4-trousers~alt": {
-   "price": 299.0,
+   "price": 199.0,
    "mine": []
   },
   "z-knit-blue~alt": {
@@ -959,24 +950,24 @@
    "old": 769
   },
   "sp02": {
-   "price": 219.0,
-   "old": null
+   "price": 159.0,
+   "old": 219.0
   },
   "sp03": {
-   "price": 179.0,
-   "old": null
+   "price": 129.0,
+   "old": 179.0
   },
   "sp04": {
    "price": 449,
    "old": null
   },
   "sp05": {
-   "price": 179.0,
-   "old": null
+   "price": 129.0,
+   "old": 179.0
   },
   "sp06": {
-   "price": 179.0,
-   "old": null
+   "price": 129.0,
+   "old": 179.0
   },
   "sp07": {
    "price": 810,
@@ -991,8 +982,8 @@
    "old": null
   },
   "sp10": {
-   "price": 159.0,
-   "old": null
+   "price": 99.0,
+   "old": 159.0
   },
   "sp11": {
    "price": 578,
@@ -1011,20 +1002,20 @@
    "old": null
   },
   "sp16": {
-   "price": 129.0,
-   "old": null
+   "price": 99.0,
+   "old": 129.0
   },
   "sp17": {
    "price": 849,
    "old": null
   },
   "sp18": {
-   "price": 129.0,
-   "old": null
+   "price": 89.0,
+   "old": 129.0
   },
   "sp19": {
-   "price": 109.0,
-   "old": null
+   "price": 65.0,
+   "old": 109.0
   },
   "sp20": {
    "price": 159,
@@ -1035,8 +1026,8 @@
    "old": null
   },
   "sp22": {
-   "price": 109.0,
-   "old": null
+   "price": 65.0,
+   "old": 109.0
   },
   "sp23": {
    "price": 265,
@@ -1051,8 +1042,8 @@
    "old": null
   },
   "sp26": {
-   "price": 129.0,
-   "old": null
+   "price": 99.0,
+   "old": 129.0
   },
   "sp27": {
    "price": 1055,
@@ -1063,12 +1054,12 @@
    "old": null
   },
   "sp29": {
-   "price": 129.0,
-   "old": null
+   "price": 99.0,
+   "old": 129.0
   },
   "sp30": {
-   "price": 129.0,
-   "old": null
+   "price": 99.0,
+   "old": 129.0
   },
   "sp31": {
    "price": 428,
@@ -1087,16 +1078,16 @@
    "old": null
   },
   "sp35": {
-   "price": 179.0,
-   "old": null
+   "price": 129.0,
+   "old": 179.0
   },
   "sp37": {
    "price": 297,
    "old": null
   },
   "sp38": {
-   "price": 109.0,
-   "old": null
+   "price": 79.0,
+   "old": 109.0
   },
   "sp39": {
    "price": 244,
@@ -1107,8 +1098,8 @@
    "old": null
   },
   "sp42": {
-   "price": 119.0,
-   "old": 219.0
+   "price": 99.0,
+   "old": 119.0
   },
   "sp43": {
    "price": 219,
@@ -1119,12 +1110,12 @@
    "old": null
   },
   "sp47": {
-   "price": 149.0,
-   "old": null
+   "price": 89.0,
+   "old": 149.0
   },
   "sp48": {
-   "price": 69.0,
-   "old": null
+   "price": 49.0,
+   "old": 69.0
   },
   "sp49": {
    "price": 130,
@@ -1135,12 +1126,12 @@
    "old": null
   },
   "sp51": {
-   "price": 99.0,
-   "old": null
+   "price": 79.0,
+   "old": 99.0
   },
   "sp52": {
-   "price": 99.0,
-   "old": null
+   "price": 65.0,
+   "old": 99.0
   },
   "sp53": {
    "price": 549,
@@ -1155,8 +1146,8 @@
    "old": null
   },
   "sp56": {
-   "price": 219.0,
-   "old": null
+   "price": 129.0,
+   "old": 219.0
   },
   "sp57": {
    "price": 606,
@@ -1211,12 +1202,12 @@
    "old": null
   },
   "sp71": {
-   "price": 99.0,
-   "old": null
+   "price": 65.0,
+   "old": 99.0
   },
   "sp72": {
-   "price": 129.0,
-   "old": null
+   "price": 89.0,
+   "old": 129.0
   },
   "sp73": {
    "price": 394,
@@ -1259,8 +1250,8 @@
    "old": null
   },
   "sp86": {
-   "price": 159.0,
-   "old": null
+   "price": 99.0,
+   "old": 159.0
   },
   "sp87": {
    "price": 359,
@@ -2446,6 +2437,330 @@
    "checked": "2026-12-16",
    "told": "2026-12-01",
    "told_price": 99.0
+  },
+  "557829871": {
+   "checked": "2026-12-17",
+   "told": "2026-12-17",
+   "told_price": 259.0
+  },
+  "597160772": {
+   "checked": "2026-12-17"
+  },
+  "582469363": {
+   "checked": "2026-12-17",
+   "told": "2026-12-17",
+   "told_price": 299.0
+  },
+  "606359535": {
+   "checked": "2026-12-17",
+   "told": "2026-12-17",
+   "told_price": 299.0
+  },
+  "575659862": {
+   "checked": "2026-12-17"
+  },
+  "584032527": {
+   "checked": "2026-12-17"
+  },
+  "604057479": {
+   "checked": "2026-12-17",
+   "told": "2026-12-17",
+   "told_price": 259.0
+  },
+  "549569918": {
+   "checked": "2026-12-17"
+  },
+  "609459846": {
+   "checked": "2026-12-17",
+   "told": "2026-12-17",
+   "told_price": 259.0
+  },
+  "549572479": {
+   "checked": "2026-12-17"
+  },
+  "549572480": {
+   "checked": "2026-12-17"
+  },
+  "557788511": {
+   "checked": "2026-12-17",
+   "told": "2026-12-17",
+   "told_price": 79.0
+  },
+  "563637642": {
+   "checked": "2026-12-17"
+  },
+  "568485486": {
+   "checked": "2026-12-17"
+  },
+  "560830089": {
+   "checked": "2026-12-17"
+  },
+  "545851076": {
+   "checked": "2026-12-17",
+   "told": "2026-12-17",
+   "told_price": 65.0
+  },
+  "575609495": {
+   "checked": "2026-12-17"
+  },
+  "582312402": {
+   "checked": "2026-12-17"
+  },
+  "577698328": {
+   "checked": "2026-12-17"
+  },
+  "547044509": {
+   "checked": "2026-12-17",
+   "told": "2026-12-17",
+   "told_price": 89.0
+  },
+  "545404794": {
+   "checked": "2026-12-17",
+   "told": "2026-12-17",
+   "told_price": 59.0
+  },
+  "595363196": {
+   "checked": "2026-12-17",
+   "told": "2026-12-17",
+   "told_price": 79.0
+  },
+  "596634029": {
+   "checked": "2026-12-17"
+  },
+  "595363195": {
+   "checked": "2026-12-17",
+   "told": "2026-12-17",
+   "told_price": 79.0
+  },
+  "604057480": {
+   "checked": "2026-12-17",
+   "told": "2026-12-17",
+   "told_price": 149.0
+  },
+  "587000342": {
+   "checked": "2026-12-17",
+   "told": "2026-12-17",
+   "told_price": 149.0
+  },
+  "586032961": {
+   "checked": "2026-12-17"
+  },
+  "564157170": {
+   "checked": "2026-12-17"
+  },
+  "594387500": {
+   "checked": "2026-12-17",
+   "told": "2026-12-17",
+   "told_price": 149.0
+  },
+  "595733782": {
+   "checked": "2026-12-17",
+   "told": "2026-12-17",
+   "told_price": 149.0
+  },
+  "609427919": {
+   "checked": "2026-12-17",
+   "told": "2026-12-17",
+   "told_price": 149.0
+  },
+  "609455524": {
+   "checked": "2026-12-17",
+   "told": "2026-12-17",
+   "told_price": 149.0
+  },
+  "561611171": {
+   "checked": "2026-12-17"
+  },
+  "545851075": {
+   "checked": "2026-12-17",
+   "told": "2026-12-17",
+   "told_price": 65.0
+  },
+  "595078971": {
+   "checked": "2026-12-17"
+  },
+  "576958482": {
+   "checked": "2026-12-17"
+  },
+  "545465814": {
+   "checked": "2026-12-17"
+  },
+  "545447343": {
+   "checked": "2026-12-17"
+  },
+  "568335752": {
+   "checked": "2026-12-17"
+  },
+  "545422197": {
+   "checked": "2026-12-17"
+  },
+  "545461435": {
+   "checked": "2026-12-17"
+  },
+  "586978196": {
+   "checked": "2026-12-17",
+   "told": "2026-12-17",
+   "told_price": 119.0
+  },
+  "549823890": {
+   "checked": "2026-12-17"
+  },
+  "545426133": {
+   "checked": "2026-12-17"
+  },
+  "550292798": {
+   "checked": "2026-12-17",
+   "told": "2026-12-17",
+   "told_price": 99.0
+  },
+  "545413344": {
+   "checked": "2026-12-17",
+   "told": "2026-12-17",
+   "told_price": 89.0
+  },
+  "545479700": {
+   "checked": "2026-12-17"
+  },
+  "545454296": {
+   "checked": "2026-12-17",
+   "told": "2026-12-17",
+   "told_price": 89.0
+  },
+  "545461022": {
+   "checked": "2026-12-17",
+   "told": "2026-12-17",
+   "told_price": 79.0
+  },
+  "596634028": {
+   "checked": "2026-12-17"
+  },
+  "554762842": {
+   "checked": "2026-12-17",
+   "told": "2026-12-17",
+   "told_price": 79.0
+  },
+  "548237559": {
+   "checked": "2026-12-17"
+  },
+  "577216152": {
+   "checked": "2026-12-17",
+   "told": "2026-12-17",
+   "told_price": 65.0
+  },
+  "564526070": {
+   "checked": "2026-12-17",
+   "told": "2026-12-17",
+   "told_price": 65.0
+  },
+  "545400943": {
+   "checked": "2026-12-17",
+   "told": "2026-12-17",
+   "told_price": 65.0
+  },
+  "596536060": {
+   "checked": "2026-12-17",
+   "told": "2026-12-17",
+   "told_price": 65.0
+  },
+  "579727291": {
+   "checked": "2026-12-17"
+  },
+  "596634024": {
+   "checked": "2026-12-17",
+   "told": "2026-12-17",
+   "told_price": 65.0
+  },
+  "596629069": {
+   "checked": "2026-12-17",
+   "told": "2026-12-17",
+   "told_price": 65.0
+  },
+  "545437281": {
+   "checked": "2026-12-17",
+   "told": "2026-12-17",
+   "told_price": 65.0
+  },
+  "545437108": {
+   "checked": "2026-12-17",
+   "told": "2026-12-17",
+   "told_price": 65.0
+  },
+  "596629070": {
+   "checked": "2026-12-17",
+   "told": "2026-12-17",
+   "told_price": 65.0
+  },
+  "545404793": {
+   "checked": "2026-12-17",
+   "told": "2026-12-17",
+   "told_price": 59.0
+  },
+  "545404795": {
+   "checked": "2026-12-17",
+   "told": "2026-12-17",
+   "told_price": 59.0
+  },
+  "555071458": {
+   "checked": "2026-12-17",
+   "told": "2026-12-17",
+   "told_price": 49.0
+  },
+  "553031685": {
+   "checked": "2026-12-17",
+   "told": "2026-12-17",
+   "told_price": 49.0
+  },
+  "545442538": {
+   "checked": "2026-12-17",
+   "told": "2026-12-17",
+   "told_price": 49.0
+  },
+  "565079435": {
+   "checked": "2026-12-17"
+  },
+  "545425958": {
+   "checked": "2026-12-17",
+   "told": "2026-12-17",
+   "told_price": 29.0
+  },
+  "565703962": {
+   "checked": "2026-12-17"
+  },
+  "577121680": {
+   "checked": "2026-12-17"
+  },
+  "567530970": {
+   "checked": "2026-12-17"
+  },
+  "584109720": {
+   "checked": "2026-12-17",
+   "told": "2026-12-17",
+   "told_price": 179.0
+  },
+  "552249418": {
+   "checked": "2026-12-17"
+  },
+  "578125229": {
+   "checked": "2026-12-17"
+  },
+  "549025140": {
+   "checked": "2026-12-17",
+   "told": "2026-12-17",
+   "told_price": 99.0
+  },
+  "545486288": {
+   "checked": "2026-12-17"
+  },
+  "549035865": {
+   "checked": "2026-12-17"
+  },
+  "569309054": {
+   "checked": "2026-12-17",
+   "told": "2026-12-17",
+   "told_price": 179.0
+  },
+  "549768724": {
+   "checked": "2026-12-17"
   }
  },
  "first": false

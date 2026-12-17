@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T19:48+04:00",
+ "updated": "2026-12-17T15:27+04:00",
  "sizes": "Размеры по портрету: верх S (свободный) / M (трикотаж) / L (slim, рубашки); Zara-этикетки 38–42 для брюк; пиджак EU 50–52 (плечи 48,5); низ M или 38/40, длину проверять; обувь EU 42–43 (стопа 25,5, широкая)",
  "plan": [
   {
@@ -12,8 +12,8 @@
    "size": "bottom",
    "group": "plan",
    "ok": true,
-   "price": 129.0,
-   "old": null,
+   "price": 99.0,
+   "old": 129.0,
    "color": "Navy blue",
    "sizes_all": [
     "36",
@@ -25,17 +25,9 @@
     "48"
    ],
    "sizes_avail": [
-    "36",
-    "38",
-    "40",
-    "42",
-    "46",
     "48"
    ],
-   "mine": [
-    "38",
-    "40"
-   ],
+   "mine": [],
    "need_size": true,
    "comp": "Outer Shell: 100% cotton",
    "img": "assets/items/jeans.webp",
@@ -51,8 +43,8 @@
    "size": "top",
    "group": "plan",
    "ok": true,
-   "price": 109.0,
-   "old": null,
+   "price": 79.0,
+   "old": 109.0,
    "color": "Sky blue",
    "sizes_all": [
     "S",
@@ -62,14 +54,14 @@
     "XXL"
    ],
    "sizes_avail": [
+    "S",
     "M",
-    "L",
     "XL",
     "XXL"
    ],
    "mine": [
-    "M",
-    "L"
+    "S",
+    "M"
    ],
    "need_size": true,
    "comp": "Outer Shell: 100% cotton",
@@ -86,8 +78,8 @@
    "size": "top",
    "group": "plan",
    "ok": true,
-   "price": 109.0,
-   "old": null,
+   "price": 79.0,
+   "old": 109.0,
    "color": "White",
    "sizes_all": [
     "S",
@@ -97,13 +89,11 @@
     "XXL"
    ],
    "sizes_avail": [
-    "S",
     "L",
     "XL",
     "XXL"
    ],
    "mine": [
-    "S",
     "L"
    ],
    "need_size": true,
@@ -121,8 +111,8 @@
    "size": "top",
    "group": "plan",
    "ok": true,
-   "price": 230.0,
-   "old": null,
+   "price": 160.0,
+   "old": 230.0,
    "color": "NAVY BLUE",
    "sizes_all": [
     "S",
@@ -135,7 +125,6 @@
     "S",
     "M",
     "L",
-    "XL",
     "XXL"
    ],
    "mine": [
@@ -204,8 +193,8 @@
    "size": "tailoring",
    "group": "plan",
    "ok": true,
-   "price": 429.0,
-   "old": null,
+   "price": 259.0,
+   "old": 429.0,
    "color": "Dark navy",
    "sizes_all": [
     "48",
@@ -238,8 +227,8 @@
    "size": "bottom",
    "group": "plan",
    "ok": true,
-   "price": 400.0,
-   "old": null,
+   "price": 220.0,
+   "old": 400.0,
    "color": "NAVY BLUE",
    "sizes_all": [
     "36",
@@ -249,7 +238,6 @@
     "44"
    ],
    "sizes_avail": [
-    "36",
     "38",
     "40",
     "42",
@@ -274,8 +262,8 @@
    "size": "bottom",
    "group": "plan",
    "ok": true,
-   "price": 179.0,
-   "old": null,
+   "price": 119.0,
+   "old": 179.0,
    "color": "Navy blue",
    "sizes_all": [
     "36",
@@ -286,13 +274,11 @@
    ],
    "sizes_avail": [
     "36",
-    "38",
     "40",
     "42",
     "44"
    ],
    "mine": [
-    "38",
     "40"
    ],
    "need_size": true,
@@ -310,8 +296,8 @@
    "size": "top",
    "group": "plan",
    "ok": true,
-   "price": 219.0,
-   "old": null,
+   "price": 159.0,
+   "old": 219.0,
    "color": "Navy blue",
    "sizes_all": [
     "S",
@@ -358,8 +344,8 @@
    "size": "top",
    "group": "plan",
    "ok": true,
-   "price": 129.0,
-   "old": null,
+   "price": 79.0,
+   "old": 129.0,
    "color": "White",
    "sizes_all": [
     "S",
@@ -394,8 +380,8 @@
    "size": "top",
    "group": "plan",
    "ok": true,
-   "price": 129.0,
-   "old": null,
+   "price": 79.0,
+   "old": 129.0,
    "color": "Sky blue",
    "sizes_all": [
     "S",
@@ -405,12 +391,10 @@
     "XXL"
    ],
    "sizes_avail": [
-    "S",
-    "M"
+    "S"
    ],
    "mine": [
-    "S",
-    "M"
+    "S"
    ],
    "need_size": true,
    "comp": "Outer Shell: 55% linen, 45% cotton",
@@ -427,8 +411,8 @@
    "size": "top",
    "group": "plan",
    "ok": true,
-   "price": 219.0,
-   "old": null,
+   "price": 159.0,
+   "old": 219.0,
    "color": "Navy blue",
    "sizes_all": [
     "S",
@@ -461,8 +445,8 @@
    "size": "bottom",
    "group": "plan",
    "ok": true,
-   "price": 219.0,
-   "old": null,
+   "price": 119.0,
+   "old": 219.0,
    "color": "Navy blue",
    "sizes_all": [
     "S",
@@ -471,7 +455,6 @@
     "XL"
    ],
    "sizes_avail": [
-    "S",
     "M",
     "L",
     "XL"
@@ -494,8 +477,8 @@
    "size": "bottom",
    "group": "plan",
    "ok": true,
-   "price": 390.0,
-   "old": null,
+   "price": 260.0,
+   "old": 390.0,
    "color": "WHITE",
    "sizes_all": [
     "36",
@@ -531,8 +514,8 @@
    "size": "bottom",
    "group": "plan",
    "ok": true,
-   "price": 129.0,
-   "old": null,
+   "price": 79.0,
+   "old": 129.0,
    "color": "Navy blue",
    "sizes_all": [
     "S",
@@ -566,8 +549,8 @@
    "alt_of": "w5-polo-white",
    "alt_label": "Поло-пике, белое или голубое",
    "ok": true,
-   "price": 109.0,
-   "old": null,
+   "price": 65.0,
+   "old": 109.0,
    "color": "Faded blue",
    "sizes_all": [
     "S",
@@ -603,8 +586,8 @@
    "alt_of": "w5-polo-white",
    "alt_label": "Поло-пике, белое или голубое",
    "ok": true,
-   "price": 109.0,
-   "old": null,
+   "price": 65.0,
+   "old": 109.0,
    "color": "Oyster-white",
    "sizes_all": [
     "S",
@@ -640,8 +623,8 @@
    "alt_of": "w5-polo-white",
    "alt_label": "Поло-пике, белое или голубое",
    "ok": true,
-   "price": 99.0,
-   "old": null,
+   "price": 65.0,
+   "old": 99.0,
    "color": "Oyster-white",
    "sizes_all": [
     "S",
@@ -651,15 +634,10 @@
     "XXL"
    ],
    "sizes_avail": [
-    "S",
-    "M",
-    "L",
-    "XXL"
+    "S"
    ],
    "mine": [
-    "S",
-    "M",
-    "L"
+    "S"
    ],
    "need_size": true,
    "comp": "Outer Shell: 100% cotton, 98% cotton, 2% elastane",
@@ -713,8 +691,8 @@
    "size": "top",
    "group": "plan",
    "ok": true,
-   "price": 180.0,
-   "old": null,
+   "price": 90.0,
+   "old": 180.0,
    "color": "NAVY BLUE",
    "sizes_all": [
     "S",
@@ -782,8 +760,8 @@
    "alt_of": "w5-sandals",
    "alt_label": "Кожаные сандалии или эспадрильи",
    "ok": true,
-   "price": 470.0,
-   "old": null,
+   "price": 230.0,
+   "old": 470.0,
    "color": "OCHRE",
    "sizes_all": [
     "40",
@@ -823,8 +801,8 @@
    "alt_of": "w5-sandals",
    "alt_label": "Кожаные сандалии или эспадрильи",
    "ok": true,
-   "price": 199.0,
-   "old": null,
+   "price": 129.0,
+   "old": 199.0,
    "color": "Sand Brown",
    "sizes_all": [
     "39",
@@ -864,8 +842,8 @@
    "alt_of": "w5-sandals",
    "alt_label": "Кожаные сандалии или эспадрильи",
    "ok": true,
-   "price": 149.0,
-   "old": null,
+   "price": 89.0,
+   "old": 149.0,
    "color": "Chocolate",
    "sizes_all": [
     "39",
@@ -901,8 +879,8 @@
    "alt_of": "w5-swim",
    "alt_label": "Однотонные плавки, тёмно-синие",
    "ok": true,
-   "price": 190.0,
-   "old": null,
+   "price": 110.0,
+   "old": 190.0,
    "color": "NAVY BLUE",
    "sizes_all": [
     "S",
@@ -938,8 +916,8 @@
    "alt_of": "w5-swim",
    "alt_label": "Однотонные плавки, тёмно-синие",
    "ok": true,
-   "price": 109.0,
-   "old": null,
+   "price": 79.0,
+   "old": 109.0,
    "color": "Navy blue",
    "sizes_all": [
     "M",
@@ -947,12 +925,9 @@
     "XL"
    ],
    "sizes_avail": [
-    "M",
-    "L",
-    "XL"
+    "L"
    ],
    "mine": [
-    "M",
     "L"
    ],
    "need_size": true,
@@ -972,8 +947,8 @@
    "alt_of": "w5-belt-woven",
    "alt_label": "Плетёный летний ремень",
    "ok": true,
-   "price": 190.0,
-   "old": null,
+   "price": 110.0,
+   "old": 190.0,
    "color": "BROWN",
    "sizes_all": [
     "90",
@@ -1007,8 +982,8 @@
    "alt_of": "w5-belt-woven",
    "alt_label": "Плетёный летний ремень",
    "ok": true,
-   "price": 290.0,
-   "old": null,
+   "price": 220.0,
+   "old": 290.0,
    "color": "BLACK",
    "sizes_all": [
     "90",
@@ -1037,8 +1012,8 @@
    "alt_of": "w5-belt-woven",
    "alt_label": "Плетёный летний ремень",
    "ok": true,
-   "price": 179.0,
-   "old": null,
+   "price": 129.0,
+   "old": 179.0,
    "color": "Brown",
    "sizes_all": [
     "S-M",
@@ -1068,8 +1043,8 @@
    "alt_of": "w5-belt-woven",
    "alt_label": "Плетёный летний ремень",
    "ok": true,
-   "price": 109.0,
-   "old": null,
+   "price": 79.0,
+   "old": 109.0,
    "color": "Sand",
    "sizes_all": [
     "S-M",
@@ -1112,8 +1087,8 @@
    "size": "top",
    "group": "plan",
    "ok": true,
-   "price": 1400.0,
-   "old": null,
+   "price": 950.0,
+   "old": 1400.0,
    "color": "BLACK",
    "sizes_all": [
     "S",
@@ -1617,8 +1592,8 @@
    "alt_of": "m-belt",
    "alt_label": "Ремень Massimo Dutti из гладкой кожи",
    "ok": true,
-   "price": 230.0,
-   "old": null,
+   "price": 170.0,
+   "old": 230.0,
    "color": "BLACK",
    "sizes_all": [
     "85",
@@ -1650,8 +1625,8 @@
    "alt_of": "m-belt",
    "alt_label": "Ремень Massimo Dutti из гладкой кожи",
    "ok": true,
-   "price": 230.0,
-   "old": null,
+   "price": 170.0,
+   "old": 230.0,
    "color": "BLACK",
    "sizes_all": [
     "85",
@@ -1701,8 +1676,8 @@
    "size": "top",
    "group": "plan",
    "ok": true,
-   "price": 379.0,
-   "old": null,
+   "price": 259.0,
+   "old": 379.0,
    "color": "Anthracite grey",
    "sizes_all": [
     "S",
@@ -1736,8 +1711,8 @@
    "size": "shoes",
    "group": "plan",
    "ok": true,
-   "price": 179.0,
-   "old": null,
+   "price": 119.0,
+   "old": 179.0,
    "color": "Grey",
    "sizes_all": [
     "39",
@@ -1774,8 +1749,8 @@
    "size": "top",
    "group": "plan",
    "ok": true,
-   "price": 159.0,
-   "old": null,
+   "price": 119.0,
+   "old": 159.0,
    "color": "Blue",
    "sizes_all": [
     "M",
@@ -1806,8 +1781,8 @@
    "size": "top",
    "group": "plan",
    "ok": true,
-   "price": 179.0,
-   "old": null,
+   "price": 129.0,
+   "old": 179.0,
    "color": "Blue / Steel",
    "sizes_all": [
     "S",
@@ -1818,8 +1793,7 @@
    "sizes_avail": [
     "S",
     "M",
-    "L",
-    "XL"
+    "L"
    ],
    "mine": [
     "S",
@@ -1840,8 +1814,8 @@
    "plan_price": 69,
    "group": "plan",
    "ok": true,
-   "price": 69.0,
-   "old": null,
+   "price": 49.0,
+   "old": 69.0,
    "color": "Navy blue",
    "sizes_all": [
     "M"
@@ -1932,8 +1906,8 @@
    "alt_of": "w4-trousers~alt",
    "alt_label": "Шерстяные брюки — вариант из пула",
    "ok": true,
-   "price": 299.0,
-   "old": null,
+   "price": 199.0,
+   "old": 299.0,
    "color": "Anthracite grey",
    "sizes_all": [
     "38",
@@ -2047,8 +2021,8 @@
    "size": "shoes",
    "group": "list",
    "ok": true,
-   "price": 219.0,
-   "old": null,
+   "price": 149.0,
+   "old": 219.0,
    "color": "Brown",
    "sizes_all": [
     "39",
@@ -2063,16 +2037,10 @@
    ],
    "sizes_avail": [
     "40",
-    "41",
-    "42",
-    "43",
     "44",
     "45"
    ],
-   "mine": [
-    "42",
-    "43"
-   ],
+   "mine": [],
    "need_size": true,
    "comp": "Upper: 80% cow leather, 15% polyester, 5% elastodiene; Lining: 100% polyester; Sole: 100% sbs; Insole: 86% polyamide, 14% elastane",
    "img": "assets/prem/x-meermin-chelsea.webp",
@@ -2087,8 +2055,8 @@
    "size": "belt",
    "group": "list",
    "ok": true,
-   "price": 129.0,
-   "old": null,
+   "price": 89.0,
+   "old": 129.0,
    "color": "Black",
    "sizes_all": [
     "85 (S)",
@@ -2111,8 +2079,8 @@
    "plan_price": 179,
    "group": "optional",
    "ok": true,
-   "price": 179.0,
-   "old": null,
+   "price": 129.0,
+   "old": 179.0,
    "color": "Dark navy",
    "sizes_all": [
     "M"
@@ -2133,8 +2101,8 @@
    "size": "shoes",
    "group": "list",
    "ok": true,
-   "price": 219.0,
-   "old": null,
+   "price": 149.0,
+   "old": 219.0,
    "color": "Burgundy Red",
    "sizes_all": [
     "39",
@@ -2175,8 +2143,8 @@
    "size": "top",
    "group": "optional",
    "ok": true,
-   "price": 179.0,
-   "old": null,
+   "price": 129.0,
+   "old": 179.0,
    "color": "Grey marl",
    "sizes_all": [
     "M",
@@ -2185,8 +2153,7 @@
    ],
    "sizes_avail": [
     "M",
-    "L",
-    "XL"
+    "L"
    ],
    "mine": [
     "M",
@@ -2206,16 +2173,20 @@
    "size": "top",
    "group": "optional",
    "ok": true,
-   "price": 219.0,
-   "old": null,
+   "price": 159.0,
+   "old": 219.0,
    "color": "Grey green",
    "sizes_all": [
     "M",
     "L",
     "XL"
    ],
-   "sizes_avail": [],
-   "mine": [],
+   "sizes_avail": [
+    "M"
+   ],
+   "mine": [
+    "M"
+   ],
    "need_size": true,
    "comp": "Outer Shell: 100% wool",
    "img": "assets/items/jumper-green.webp",
@@ -2230,8 +2201,8 @@
    "size": "top",
    "group": "optional",
    "ok": true,
-   "price": 199.0,
-   "old": null,
+   "price": 129.0,
+   "old": 199.0,
    "color": "Oyster-white",
    "sizes_all": [
     "M",
@@ -2260,8 +2231,8 @@
    "size": "top",
    "group": "optional",
    "ok": true,
-   "price": 290.0,
-   "old": null,
+   "price": 200.0,
+   "old": 290.0,
    "color": "MOLE BROWN",
    "sizes_all": [
     "XS",
@@ -2331,8 +2302,8 @@
    "size": "top",
    "group": "optional",
    "ok": true,
-   "price": 529.0,
-   "old": null,
+   "price": 399.0,
+   "old": 529.0,
    "color": "Dark navy",
    "sizes_all": [
     "S",
@@ -2340,12 +2311,8 @@
     "L",
     "XL"
    ],
-   "sizes_avail": [
-    "L"
-   ],
-   "mine": [
-    "L"
-   ],
+   "sizes_avail": [],
+   "mine": [],
    "need_size": true,
    "comp": "Outer Shell: 100% pig leather; Lining: 65% polyester, 35% cotton, 100% polyester",
    "img": "assets/moodi/c-suede.webp",
@@ -2360,8 +2327,8 @@
    "size": "shoes",
    "group": "list",
    "ok": true,
-   "price": 179.0,
-   "old": null,
+   "price": 129.0,
+   "old": 179.0,
    "color": "GREENISH",
    "sizes_all": [
     "39",
@@ -2400,8 +2367,8 @@
    "size": "bottom",
    "group": "optional",
    "ok": true,
-   "price": 159.0,
-   "old": null,
+   "price": 99.0,
+   "old": 159.0,
    "color": "Light khaki",
    "sizes_all": [
     "36",
@@ -2652,8 +2619,8 @@
    "size": "top",
    "group": "site",
    "ok": true,
-   "price": 179.0,
-   "old": null,
+   "price": 129.0,
+   "old": 179.0,
    "color": "White",
    "sizes_all": [
     "S",
@@ -2734,8 +2701,8 @@
    "size": "top",
    "group": "site",
    "ok": true,
-   "price": 179.0,
-   "old": null,
+   "price": 129.0,
+   "old": 179.0,
    "color": "Black",
    "sizes_all": [
     "S",
@@ -2870,9 +2837,15 @@
    "plan_price": 310,
    "size": "shoes",
    "group": "site",
-   "ok": false,
-   "err": "ssense.com: 404",
-   "img": "assets/moodi/b-dunk.webp"
+   "ok": true,
+   "price": 281,
+   "price_foreign": 104.0,
+   "cur": "USD",
+   "old": null,
+   "need_size": false,
+   "in_stock": true,
+   "img": "assets/moodi/b-dunk.webp",
+   "note": "Цена 104 USD пересчитана в ₾ с НДС 18% и сбором, без доставки"
   },
   {
    "id": "b-samba",
@@ -2924,8 +2897,8 @@
    "size": "top",
    "group": "site",
    "ok": true,
-   "price": 559.0,
-   "old": null,
+   "price": 399.0,
+   "old": 559.0,
    "color": "Dark navy",
    "sizes_all": [
     "S",
@@ -2949,8 +2922,8 @@
    "size": "top",
    "group": "site",
    "ok": true,
-   "price": 179.0,
-   "old": null,
+   "price": 129.0,
+   "old": 179.0,
    "color": "Navy blue",
    "sizes_all": [
     "M",
@@ -2958,12 +2931,10 @@
     "XL"
    ],
    "sizes_avail": [
-    "M",
-    "L"
+    "M"
    ],
    "mine": [
-    "M",
-    "L"
+    "M"
    ],
    "need_size": true,
    "comp": "Outer Shell: 70% cotton, 30% wool",
@@ -2979,8 +2950,8 @@
    "size": "bottom",
    "group": "site",
    "ok": true,
-   "price": 179.0,
-   "old": null,
+   "price": 119.0,
+   "old": 179.0,
    "color": "Charcoal",
    "sizes_all": [
     "36",
@@ -3016,8 +2987,8 @@
    "size": "shoes",
    "group": "site",
    "ok": true,
-   "price": 259.0,
-   "old": null,
+   "price": 169.0,
+   "old": 259.0,
    "color": "Black",
    "sizes_all": [
     "39",
@@ -3031,12 +3002,10 @@
    "sizes_avail": [
     "41",
     "42",
-    "43",
     "44"
    ],
    "mine": [
-    "42",
-    "43"
+    "42"
    ],
    "need_size": true,
    "comp": "Upper: 100% cow leather; Lining: 100% polyester; Sole: 100% sbs; Insole: 86% polyamide, 14% elastane",
@@ -3051,18 +3020,14 @@
    "plan_price": 179,
    "group": "site",
    "ok": true,
-   "price": 179.0,
-   "old": null,
+   "price": 119.0,
+   "old": 179.0,
    "color": "Black",
    "sizes_all": [
     "ONE SIZE ONLY"
    ],
-   "sizes_avail": [
-    "ONE SIZE ONLY"
-   ],
-   "mine": [
-    "ONE SIZE ONLY"
-   ],
+   "sizes_avail": [],
+   "mine": [],
    "need_size": false,
    "comp": "Outer Shell: 100% cow leather; Lining: 100% polyester",
    "img": "assets/moodi/c-bag.webp",
@@ -3077,8 +3042,8 @@
    "size": "top",
    "group": "site",
    "ok": true,
-   "price": 529.0,
-   "old": null,
+   "price": 299.0,
+   "old": 529.0,
    "color": "Grey",
    "sizes_all": [
     "S",
@@ -3086,9 +3051,7 @@
     "L",
     "XL"
    ],
-   "sizes_avail": [
-    "XL"
-   ],
+   "sizes_avail": [],
    "mine": [],
    "need_size": true,
    "comp": "Outer Shell: 100% wool; Lining: 100% polyester",
@@ -3138,8 +3101,8 @@
    "size": "top",
    "group": "site",
    "ok": true,
-   "price": 179.0,
-   "old": null,
+   "price": 129.0,
+   "old": 179.0,
    "color": "Navy blue",
    "sizes_all": [
     "M",
@@ -3148,7 +3111,8 @@
    ],
    "sizes_avail": [
     "M",
-    "L"
+    "L",
+    "XL"
    ],
    "mine": [
     "M",
@@ -3168,8 +3132,8 @@
    "size": "bottom",
    "group": "site",
    "ok": true,
-   "price": 299.0,
-   "old": null,
+   "price": 199.0,
+   "old": 299.0,
    "color": "Black / Brown",
    "sizes_all": [
     "38",
@@ -3206,6 +3170,7 @@
     "45"
    ],
    "sizes_avail": [
+    "39",
     "40",
     "41",
     "42",
@@ -3231,17 +3196,15 @@
    "size": "belt",
    "group": "site",
    "ok": true,
-   "price": 179.0,
-   "old": null,
+   "price": 129.0,
+   "old": 179.0,
    "color": "Black",
    "sizes_all": [
     "85 (S)",
     "90 (M)",
     "95 (L)"
    ],
-   "sizes_avail": [
-    "95 (L)"
-   ],
+   "sizes_avail": [],
    "mine": [],
    "need_size": true,
    "comp": "Outer Shell: 100% cow leather",
@@ -3291,8 +3254,8 @@
    "size": "top",
    "group": "site",
    "ok": true,
-   "price": 1200.0,
-   "old": null,
+   "price": 900.0,
+   "old": 1200.0,
    "color": "NAVY BLUE",
    "sizes_all": [
     "S",
@@ -3540,8 +3503,8 @@
    "size": "top",
    "group": "site",
    "ok": true,
-   "price": 529.0,
-   "old": null,
+   "price": 399.0,
+   "old": 529.0,
    "color": "Black",
    "sizes_all": [
     "S",
@@ -3549,8 +3512,12 @@
     "L",
     "XL"
    ],
-   "sizes_avail": [],
-   "mine": [],
+   "sizes_avail": [
+    "M"
+   ],
+   "mine": [
+    "M"
+   ],
    "need_size": true,
    "comp": "Outer Shell: 100% sheep leather; Lining: 100% polyester",
    "img": "assets/cat/cz-leather.webp",
@@ -3637,8 +3604,8 @@
    "size": "top",
    "group": "site",
    "ok": true,
-   "price": 1300.0,
-   "old": null,
+   "price": 900.0,
+   "old": 1300.0,
    "color": "NAVY BLUE",
    "sizes_all": [
     "S",
@@ -3669,14 +3636,14 @@
    "size": "top",
    "group": "site",
    "ok": true,
-   "price": 644,
-   "price_foreign": 149.0,
+   "price": 519,
+   "price_foreign": 119.2,
    "cur": "GBP",
    "old": null,
    "need_size": false,
    "in_stock": true,
    "img": "assets/cat/allsaints-cora-suede.webp",
-   "note": "Цена 149 GBP пересчитана в ₾ с НДС 18% и сбором, без доставки"
+   "note": "Цена 119.2 GBP пересчитана в ₾ с НДС 18% и сбором, без доставки"
   },
   {
    "id": "md-wool-bomber",
@@ -3687,8 +3654,8 @@
    "size": "top",
    "group": "site",
    "ok": true,
-   "price": 700.0,
-   "old": null,
+   "price": 380.0,
+   "old": 700.0,
    "color": "DEEP BLUE",
    "sizes_all": [
     "S",
@@ -3733,8 +3700,8 @@
    "size": "top",
    "group": "site",
    "ok": true,
-   "price": 470.0,
-   "old": null,
+   "price": 330.0,
+   "old": 470.0,
    "color": "NAVY BLUE",
    "sizes_all": [
     "S",
@@ -3926,8 +3893,8 @@
    "size": "top",
    "group": "site",
    "ok": true,
-   "price": 690.0,
-   "old": null,
+   "price": 500.0,
+   "old": 690.0,
    "color": "NAVY BLUE",
    "sizes_all": [
     "S",
@@ -3935,13 +3902,8 @@
     "L",
     "XL"
    ],
-   "sizes_avail": [
-    "L",
-    "XL"
-   ],
-   "mine": [
-    "L"
-   ],
+   "sizes_avail": [],
+   "mine": [],
    "need_size": true,
    "comp": "100% polyester; 100% polyamide; 80% grey duck down, 20% feather",
    "img": "assets/cat/md-parka.webp",
@@ -4004,8 +3966,8 @@
    "size": "tailoring",
    "group": "site",
    "ok": true,
-   "price": 800.0,
-   "old": null,
+   "price": 430.0,
+   "old": 800.0,
    "color": "DEEP BLUE",
    "sizes_all": [
     "46",
@@ -4030,6 +3992,7 @@
     "52",
     "52",
     "54",
+    "54",
     "56",
     "58"
    ],
@@ -4053,8 +4016,8 @@
    "size": "tailoring",
    "group": "site",
    "ok": true,
-   "price": 900.0,
-   "old": null,
+   "price": 500.0,
+   "old": 900.0,
    "color": "GREEN",
    "sizes_all": [
     "46",
@@ -4150,8 +4113,8 @@
    "size": "top",
    "group": "site",
    "ok": true,
-   "price": 429.0,
-   "old": null,
+   "price": 259.0,
+   "old": 429.0,
    "color": "Anthracite Grey",
    "sizes_all": [
     "46",
@@ -4181,8 +4144,8 @@
    "size": "top",
    "group": "site",
    "ok": true,
-   "price": 499.0,
-   "old": null,
+   "price": 299.0,
+   "old": 499.0,
    "color": "Black",
    "sizes_all": [
     "46",
@@ -4211,8 +4174,8 @@
    "size": "top",
    "group": "site",
    "ok": true,
-   "price": 1400.0,
-   "old": null,
+   "price": 800.0,
+   "old": 1400.0,
    "color": "NAVY BLUE",
    "sizes_all": [
     "46",
@@ -4264,8 +4227,8 @@
    "size": "top",
    "group": "site",
    "ok": true,
-   "price": 690.0,
-   "old": null,
+   "price": 480.0,
+   "old": 690.0,
    "color": "BOTTLE",
    "sizes_all": [
     "S",
@@ -4351,8 +4314,8 @@
    "size": "top",
    "group": "site",
    "ok": true,
-   "price": 400.0,
-   "old": null,
+   "price": 310.0,
+   "old": 400.0,
    "color": "ANTHRACITE GREY",
    "sizes_all": [
     "S",
@@ -4361,10 +4324,13 @@
     "XL"
    ],
    "sizes_avail": [
+    "S",
     "M",
-    "L"
+    "L",
+    "XL"
    ],
    "mine": [
+    "S",
     "M",
     "L"
    ],
@@ -4394,20 +4360,16 @@
    "size": "top",
    "group": "site",
    "ok": true,
-   "price": 179.0,
-   "old": null,
+   "price": 129.0,
+   "old": 179.0,
    "color": "Moss green",
    "sizes_all": [
     "M",
     "L",
     "XL"
    ],
-   "sizes_avail": [
-    "M"
-   ],
-   "mine": [
-    "M"
-   ],
+   "sizes_avail": [],
+   "mine": [],
    "need_size": true,
    "comp": "Outer Shell: 100% wool",
    "img": "assets/cat/cz-knit-polo.webp",
@@ -4422,8 +4384,8 @@
    "size": "top",
    "group": "site",
    "ok": true,
-   "price": 750.0,
-   "old": null,
+   "price": 600.0,
+   "old": 750.0,
    "color": "CREAM",
    "sizes_all": [
     "S",
@@ -4529,7 +4491,6 @@
     "XXL"
    ],
    "sizes_avail": [
-    "XS",
     "S",
     "M",
     "L",
@@ -4567,8 +4528,8 @@
    "size": "top",
    "group": "site",
    "ok": true,
-   "price": 179.0,
-   "old": null,
+   "price": 129.0,
+   "old": 179.0,
    "color": "Black",
    "sizes_all": [
     "M",
@@ -4636,8 +4597,8 @@
    "size": "top",
    "group": "site",
    "ok": true,
-   "price": 290.0,
-   "old": null,
+   "price": 160.0,
+   "old": 290.0,
    "color": "SKY BLUE",
    "sizes_all": [
     "S",
@@ -4725,8 +4686,8 @@
    "size": "top",
    "group": "site",
    "ok": true,
-   "price": 179.0,
-   "old": null,
+   "price": 119.0,
+   "old": 179.0,
    "color": "White",
    "sizes_all": [
     "S",
@@ -4736,13 +4697,10 @@
    ],
    "sizes_avail": [
     "S",
-    "M",
-    "L",
-    "XL"
+    "L"
    ],
    "mine": [
     "S",
-    "M",
     "L"
    ],
    "need_size": true,
@@ -4759,8 +4717,8 @@
    "size": "top",
    "group": "site",
    "ok": true,
-   "price": 290.0,
-   "old": null,
+   "price": 160.0,
+   "old": 290.0,
    "color": "WHITE",
    "sizes_all": [
     "S",
@@ -4793,8 +4751,8 @@
    "size": "top",
    "group": "site",
    "ok": true,
-   "price": 390.0,
-   "old": null,
+   "price": 210.0,
+   "old": 390.0,
    "color": "Sky blue",
    "sizes_all": [
     "S",
@@ -4825,8 +4783,8 @@
    "size": "top",
    "group": "site",
    "ok": true,
-   "price": 129.0,
-   "old": null,
+   "price": 79.0,
+   "old": 129.0,
    "color": "Dark green",
    "sizes_all": [
     "S",
@@ -4859,8 +4817,8 @@
    "size": "top",
    "group": "site",
    "ok": true,
-   "price": 470.0,
-   "old": null,
+   "price": 330.0,
+   "old": 470.0,
    "color": "NAVY BLUE",
    "sizes_all": [
     "S",
@@ -5023,8 +4981,8 @@
    "size": "top",
    "group": "site",
    "ok": true,
-   "price": 129.0,
-   "old": null,
+   "price": 89.0,
+   "old": 129.0,
    "color": "Mink",
    "sizes_all": [
     "S",
@@ -5057,8 +5015,8 @@
    "size": "top",
    "group": "site",
    "ok": true,
-   "price": 179.0,
-   "old": null,
+   "price": 119.0,
+   "old": 179.0,
    "color": "Dark navy",
    "sizes_all": [
     "S",
@@ -5082,8 +5040,8 @@
    "size": "top",
    "group": "site",
    "ok": true,
-   "price": 190.0,
-   "old": null,
+   "price": 110.0,
+   "old": 190.0,
    "color": "NAVY BLUE",
    "sizes_all": [
     "S",
@@ -5374,8 +5332,8 @@
    "size": "bottom",
    "group": "site",
    "ok": true,
-   "price": 219.0,
-   "old": null,
+   "price": 149.0,
+   "old": 219.0,
    "color": "Anthracite Grey",
    "sizes_all": [
     "38",
@@ -5385,14 +5343,11 @@
     "46"
    ],
    "sizes_avail": [
-    "38",
     "40",
-    "42",
     "44",
     "46"
    ],
    "mine": [
-    "38",
     "40"
    ],
    "need_size": true,
@@ -5409,8 +5364,8 @@
    "size": "bottom",
    "group": "site",
    "ok": true,
-   "price": 400.0,
-   "old": null,
+   "price": 280.0,
+   "old": 400.0,
    "color": "BLACK",
    "sizes_all": [
     "36",
@@ -5466,8 +5421,8 @@
    "size": "bottom",
    "group": "site",
    "ok": true,
-   "price": 290.0,
-   "old": null,
+   "price": 200.0,
+   "old": 290.0,
    "color": "GREY",
    "sizes_all": [
     "38",
@@ -5550,8 +5505,8 @@
    "size": "bottom",
    "group": "site",
    "ok": true,
-   "price": 259.0,
-   "old": null,
+   "price": 149.0,
+   "old": 259.0,
    "color": "Blue / Grey",
    "sizes_all": [
     "38",
@@ -5575,8 +5530,8 @@
    "size": "bottom",
    "group": "site",
    "ok": true,
-   "price": 290.0,
-   "old": null,
+   "price": 200.0,
+   "old": 290.0,
    "color": "MEDIUM BLUE",
    "sizes_all": [
     "30           ",
@@ -5586,9 +5541,11 @@
     "36           "
    ],
    "sizes_avail": [
+    "30           ",
     "31           ",
     "32           ",
-    "34           "
+    "34           ",
+    "36           "
    ],
    "mine": [],
    "need_size": true,
@@ -5605,8 +5562,8 @@
    "size": "bottom",
    "group": "site",
    "ok": true,
-   "price": 470.0,
-   "old": null,
+   "price": 280.0,
+   "old": 470.0,
    "color": "INDIGO",
    "sizes_all": [
     "30           ",
@@ -5616,7 +5573,6 @@
     "36           "
    ],
    "sizes_avail": [
-    "30           ",
     "31           ",
     "34           ",
     "36           "
@@ -5746,8 +5702,8 @@
    "size": "bottom",
    "group": "site",
    "ok": true,
-   "price": 290.0,
-   "old": null,
+   "price": 160.0,
+   "old": 290.0,
    "color": "SAND",
    "sizes_all": [
     "S",
@@ -5833,8 +5789,8 @@
    "size": "shoes",
    "group": "site",
    "ok": true,
-   "price": 400.0,
-   "old": null,
+   "price": 290.0,
+   "old": 400.0,
    "color": "BROWN",
    "sizes_all": [
     "39",
@@ -5889,8 +5845,8 @@
    "size": "shoes",
    "group": "site",
    "ok": true,
-   "price": 600.0,
-   "old": null,
+   "price": 330.0,
+   "old": 600.0,
    "color": "BLACK",
    "sizes_all": [
     "40",
@@ -6047,8 +6003,8 @@
    "size": "shoes",
    "group": "site",
    "ok": true,
-   "price": 690.0,
-   "old": null,
+   "price": 400.0,
+   "old": 690.0,
    "color": "BROWN",
    "sizes_all": [
     "40",
@@ -6119,8 +6075,8 @@
    "size": "shoes",
    "group": "site",
    "ok": true,
-   "price": 690.0,
-   "old": null,
+   "price": 470.0,
+   "old": 690.0,
    "color": "BROWN",
    "sizes_all": [
     "39",
@@ -6137,8 +6093,7 @@
     "41",
     "42",
     "43",
-    "44",
-    "45"
+    "44"
    ],
    "mine": [
     "42",
@@ -6182,8 +6137,8 @@
    "size": "shoes",
    "group": "site",
    "ok": true,
-   "price": 600.0,
-   "old": null,
+   "price": 330.0,
+   "old": 600.0,
    "color": "BROWN",
    "sizes_all": [
     "40",
@@ -6523,8 +6478,8 @@
    "plan_price": 259,
    "group": "site",
    "ok": true,
-   "price": 259.0,
-   "old": null,
+   "price": 159.0,
+   "old": 259.0,
    "color": "Brown",
    "sizes_all": [
     "ONE SIZE ONLY"
@@ -6544,8 +6499,8 @@
    "plan_price": 900,
    "group": "site",
    "ok": true,
-   "price": 900.0,
-   "old": null,
+   "price": 600.0,
+   "old": 900.0,
    "color": "BLACK",
    "sizes_all": [
     "01"
@@ -6615,8 +6570,8 @@
    "size": "belt",
    "group": "site",
    "ok": true,
-   "price": 230.0,
-   "old": null,
+   "price": 170.0,
+   "old": 230.0,
    "color": "BLACK",
    "sizes_all": [
     "85",
@@ -6691,11 +6646,11 @@
    "plan_price": 927,
    "group": "site",
    "ok": true,
-   "price_foreign": 299.0,
-   "old_foreign": null,
+   "price_foreign": 210.95,
+   "old_foreign": 299.0,
    "cur": "USD",
-   "price": 973,
-   "old": null,
+   "price": 692,
+   "old": 973,
    "sizes_all": [
     "Default Title"
    ],
@@ -7373,17 +7328,27 @@
     "6.5in",
     "7in",
     "7.5in",
+    "8in",
     "8.5in",
     "9in",
-    "8.5in"
+    "6.5in",
+    "7.5in",
+    "8.5in",
+    "8.5in",
+    "9in"
    ],
    "mine": [
     "6.5in",
     "7in",
     "7.5in",
+    "8in",
     "8.5in",
     "9in",
-    "8.5in"
+    "6.5in",
+    "7.5in",
+    "8.5in",
+    "8.5in",
+    "9in"
    ],
    "need_size": false,
    "comp": "",
@@ -7555,8 +7520,8 @@
    "plan_price": 129,
    "group": "site",
    "ok": true,
-   "price": 129.0,
-   "old": null,
+   "price": 89.0,
+   "old": 129.0,
    "color": "Red",
    "sizes_all": [
     "M"
@@ -7576,8 +7541,8 @@
    "plan_price": 290,
    "group": "site",
    "ok": true,
-   "price": 290.0,
-   "old": null,
+   "price": 160.0,
+   "old": 290.0,
    "color": "GREY MARL",
    "sizes_all": [
     "01"
@@ -7601,8 +7566,8 @@
    "plan_price": 690,
    "group": "site",
    "ok": true,
-   "price": 690.0,
-   "old": null,
+   "price": 370.0,
+   "old": 690.0,
    "color": "ANTHRACITE GREY",
    "sizes_all": [
     "01"
@@ -7842,7 +7807,6 @@
    "sizes_avail": [
     "XS",
     "S",
-    "M",
     "L",
     "XXL / Black",
     "XXXL / Black"
@@ -7850,7 +7814,6 @@
    "mine": [
     "XS",
     "S",
-    "M",
     "L",
     "XXL / Black",
     "XXXL / Black"
@@ -8048,8 +8011,8 @@
    "size": "shoes",
    "group": "site",
    "ok": true,
-   "price": 259.0,
-   "old": null,
+   "price": 199.0,
+   "old": 259.0,
    "color": "White",
    "sizes_all": [
     "39",
@@ -8185,8 +8148,8 @@
    "size": "top",
    "group": "sp",
    "ok": true,
-   "price": 219.0,
-   "old": null,
+   "price": 159.0,
+   "old": 219.0,
    "color": "Black",
    "sizes_all": [
     "S",
@@ -8194,17 +8157,8 @@
     "L",
     "XL"
    ],
-   "sizes_avail": [
-    "S",
-    "M",
-    "L",
-    "XL"
-   ],
-   "mine": [
-    "S",
-    "M",
-    "L"
-   ],
+   "sizes_avail": [],
+   "mine": [],
    "need_size": true,
    "comp": "Outer Shell: 83% cotton, 17% polyester; Lining: 100% polyester",
    "img": "assets/sport/5c5396c35273.webp",
@@ -8219,8 +8173,8 @@
    "size": "top",
    "group": "sp",
    "ok": true,
-   "price": 179.0,
-   "old": null,
+   "price": 129.0,
+   "old": 179.0,
    "color": "Blue / Steel",
    "sizes_all": [
     "S",
@@ -8231,8 +8185,7 @@
    "sizes_avail": [
     "S",
     "M",
-    "L",
-    "XL"
+    "L"
    ],
    "mine": [
     "S",
@@ -8271,8 +8224,8 @@
    "size": "top",
    "group": "sp",
    "ok": true,
-   "price": 179.0,
-   "old": null,
+   "price": 129.0,
+   "old": 179.0,
    "color": "Navy blue",
    "sizes_all": [
     "M",
@@ -8295,8 +8248,8 @@
    "size": "top",
    "group": "sp",
    "ok": true,
-   "price": 179.0,
-   "old": null,
+   "price": 129.0,
+   "old": 179.0,
    "color": "Black",
    "sizes_all": [
     "M",
@@ -8417,8 +8370,8 @@
    "size": "top",
    "group": "sp",
    "ok": true,
-   "price": 159.0,
-   "old": null,
+   "price": 99.0,
+   "old": 159.0,
    "color": "Black",
    "sizes_all": [
     "S",
@@ -8607,8 +8560,8 @@
    "size": "top",
    "group": "sp",
    "ok": true,
-   "price": 129.0,
-   "old": null,
+   "price": 99.0,
+   "old": 129.0,
    "color": "Black",
    "sizes_all": [
     "S",
@@ -8660,8 +8613,8 @@
    "size": "top",
    "group": "sp",
    "ok": true,
-   "price": 129.0,
-   "old": null,
+   "price": 89.0,
+   "old": 129.0,
    "color": "Black",
    "sizes_all": [
     "M",
@@ -8669,12 +8622,10 @@
     "XL"
    ],
    "sizes_avail": [
-    "M",
-    "L"
+    "M"
    ],
    "mine": [
-    "M",
-    "L"
+    "M"
    ],
    "need_size": true,
    "comp": "Outer Shell: 100% cotton",
@@ -8690,8 +8641,8 @@
    "size": "top",
    "group": "sp",
    "ok": true,
-   "price": 109.0,
-   "old": null,
+   "price": 65.0,
+   "old": 109.0,
    "color": "Navy blue",
    "sizes_all": [
     "S",
@@ -8751,8 +8702,8 @@
    "size": "top",
    "group": "sp",
    "ok": true,
-   "price": 109.0,
-   "old": null,
+   "price": 65.0,
+   "old": 109.0,
    "color": "Oyster-white",
    "sizes_all": [
     "S",
@@ -8867,8 +8818,8 @@
    "size": "top",
    "group": "sp",
    "ok": true,
-   "price": 129.0,
-   "old": null,
+   "price": 99.0,
+   "old": 129.0,
    "color": "Black",
    "sizes_all": [
     "S",
@@ -8876,15 +8827,8 @@
     "L",
     "XL"
    ],
-   "sizes_avail": [
-    "S",
-    "M",
-    "XL"
-   ],
-   "mine": [
-    "S",
-    "M"
-   ],
+   "sizes_avail": [],
+   "mine": [],
    "need_size": true,
    "comp": "Outer Shell: 100% polyester; Lining: 100% polyamide; Filling: 100% polyester",
    "img": "assets/sport/18894100b642.webp",
@@ -8975,8 +8919,8 @@
    "size": "bottom",
    "group": "sp",
    "ok": true,
-   "price": 129.0,
-   "old": null,
+   "price": 99.0,
+   "old": 129.0,
    "color": "camel",
    "sizes_all": [
     "S",
@@ -9007,8 +8951,8 @@
    "size": "bottom",
    "group": "sp",
    "ok": true,
-   "price": 129.0,
-   "old": null,
+   "price": 99.0,
+   "old": 129.0,
    "color": "Black",
    "sizes_all": [
     "S",
@@ -9187,8 +9131,8 @@
    "size": "bottom",
    "group": "sp",
    "ok": true,
-   "price": 179.0,
-   "old": null,
+   "price": 129.0,
+   "old": 179.0,
    "color": "Black",
    "sizes_all": [
     "S",
@@ -9197,9 +9141,7 @@
     "XL"
    ],
    "sizes_avail": [
-    "M",
-    "L",
-    "XL"
+    "M"
    ],
    "mine": [
     "M"
@@ -9251,8 +9193,8 @@
    "size": "bottom",
    "group": "sp",
    "ok": true,
-   "price": 109.0,
-   "old": null,
+   "price": 79.0,
+   "old": 109.0,
    "color": "Sand",
    "sizes_all": [
     "S",
@@ -9261,12 +9203,9 @@
     "XL"
    ],
    "sizes_avail": [
-    "S",
-    "M"
+    "S"
    ],
-   "mine": [
-    "M"
-   ],
+   "mine": [],
    "need_size": true,
    "comp": "Outer Shell: 100% cotton",
    "img": "assets/sport/02910d292c9f.webp",
@@ -9317,8 +9256,8 @@
    "size": "shoes",
    "group": "sp",
    "ok": true,
-   "price": 119.0,
-   "old": 219.0,
+   "price": 99.0,
+   "old": 119.0,
    "color": "Sand Brown",
    "sizes_all": [
     "39",
@@ -9403,8 +9342,8 @@
    "size": "shoes",
    "group": "sp",
    "ok": true,
-   "price": 149.0,
-   "old": null,
+   "price": 89.0,
+   "old": 149.0,
    "color": "Black",
    "sizes_all": [
     "39",
@@ -9418,13 +9357,10 @@
    "sizes_avail": [
     "39",
     "41",
-    "42",
-    "43",
-    "44"
+    "42"
    ],
    "mine": [
-    "42",
-    "43"
+    "42"
    ],
    "need_size": true,
    "comp": "Upper: 52% polyurethane, 48% polyester; Lining: 100% polyester; Sole: 100% sbs; Insole: 100% polyester; Tongue: 67% polyester, 33% polyurethane",
@@ -9439,8 +9375,8 @@
    "plan_price": 69.0,
    "group": "sp",
    "ok": true,
-   "price": 69.0,
-   "old": null,
+   "price": 49.0,
+   "old": 69.0,
    "color": "Blue / Lavender",
    "sizes_all": [
     "M"
@@ -9508,8 +9444,8 @@
    "plan_price": 99.0,
    "group": "sp",
    "ok": true,
-   "price": 99.0,
-   "old": null,
+   "price": 79.0,
+   "old": 99.0,
    "color": "Black",
    "sizes_all": [
     "ONE SIZE ONLY"
@@ -9533,8 +9469,8 @@
    "plan_price": 99.0,
    "group": "sp",
    "ok": true,
-   "price": 99.0,
-   "old": null,
+   "price": 65.0,
+   "old": 99.0,
    "color": "Brown",
    "sizes_all": [
     "ONE SIZE ONLY"
@@ -9605,8 +9541,8 @@
    "plan_price": 219.0,
    "group": "sp",
    "ok": true,
-   "price": 219.0,
-   "old": null,
+   "price": 129.0,
+   "old": 219.0,
    "color": "Brown",
    "sizes_all": [
     "M"
@@ -9924,8 +9860,8 @@
    "size": "top",
    "group": "sp",
    "ok": true,
-   "price": 99.0,
-   "old": null,
+   "price": 65.0,
+   "old": 99.0,
    "color": "Light blue",
    "sizes_all": [
     "S",
@@ -9958,8 +9894,8 @@
    "size": "top",
    "group": "sp",
    "ok": true,
-   "price": 129.0,
-   "old": null,
+   "price": 89.0,
+   "old": 129.0,
    "color": "Blue",
    "sizes_all": [
     "M",
@@ -10065,13 +10001,11 @@
     "XX Large / Navy / Relaxed"
    ],
    "sizes_avail": [
-    "Medium / Navy / Relaxed",
     "Large / Navy / Relaxed",
     "Extra Large / Navy / Relaxed",
     "XX Large / Navy / Relaxed"
    ],
    "mine": [
-    "Medium / Navy / Relaxed",
     "Large / Navy / Relaxed",
     "Extra Large / Navy / Relaxed",
     "XX Large / Navy / Relaxed"
@@ -10289,8 +10223,8 @@
    "size": "top",
    "group": "sp",
    "ok": true,
-   "price": 159.0,
-   "old": null,
+   "price": 99.0,
+   "old": 159.0,
    "color": "Black",
    "sizes_all": [
     "S",
@@ -10299,10 +10233,12 @@
     "XL"
    ],
    "sizes_avail": [
+    "M",
     "L",
     "XL"
    ],
    "mine": [
+    "M",
     "L"
    ],
    "need_size": true,
@@ -10329,11 +10265,1712 @@
    "note": ""
   }
  ],
- "markdowns": [],
+ "markdowns": [
+  {
+   "pid": "545425958",
+   "name": "BASIC RIBBED TANK TOP",
+   "url": "https://www.zara.com/ge/en/basic-ribbed-tank-top-p04087450.html?v1=545425958",
+   "price": 29.0,
+   "old": 55.0,
+   "disc": 47,
+   "cat": "SALE /  / T-SHIRTS / VIEW ALL",
+   "family": "T-SHIRT",
+   "comp": "Outer Shell: 95% cotton, 5% elastane",
+   "natural": 95.0,
+   "img": "https://static.zara.net/assets/public/eeae/f008/dcc8438a9678/f433b48cfded/04087450250-e1/04087450250-e1.jpg?ts=1788426128206&w=750",
+   "color": "White",
+   "mine": [
+    "L",
+    "M",
+    "S"
+   ],
+   "size_class": "top",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "White",
+     "url": "https://www.zara.com/ge/en/basic-ribbed-tank-top-p04087450.html?v1=545425958",
+     "img": "https://static.zara.net/assets/public/eeae/f008/dcc8438a9678/f433b48cfded/04087450250-e1/04087450250-e1.jpg?ts=1788426128206&w=750",
+     "mine": [
+      "S",
+      "M",
+      "L"
+     ],
+     "price": 29.0
+    }
+   ]
+  },
+  {
+   "pid": "545404794",
+   "name": "WASHED RELAXED FIT BERMUDA SHORTS",
+   "url": "https://www.zara.com/ge/en/washed-relaxed-fit-bermuda-shorts-p09252401.html?v1=545404794",
+   "price": 59.0,
+   "old": 109.0,
+   "disc": 46,
+   "cat": "SALE",
+   "family": "BERMUDA",
+   "comp": "Outer Shell: 100% cotton",
+   "natural": 100.0,
+   "img": "https://static.zara.net/assets/public/8028/d074/1d11496cb196/0357e9464875/09252401800-e1/09252401800-e1.jpg?ts=1785422345745&w=750",
+   "color": "Black",
+   "mine": [
+    "M"
+   ],
+   "size_class": "bottom",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Black",
+     "url": "https://www.zara.com/ge/en/washed-relaxed-fit-bermuda-shorts-p09252401.html?v1=545404794",
+     "img": "https://static.zara.net/assets/public/8028/d074/1d11496cb196/0357e9464875/09252401800-e1/09252401800-e1.jpg?ts=1785422345745&w=750",
+     "mine": [
+      "M"
+     ],
+     "price": 59.0
+    },
+    {
+     "color": "Brown",
+     "url": "https://www.zara.com/ge/en/washed-relaxed-fit-bermuda-shorts-p09252401.html?v1=545404793",
+     "img": "https://static.zara.net/assets/public/3ed2/4991/7cea41b48a68/536bb0727ee2/09252401700-e1/09252401700-e1.jpg?ts=1785422345121&w=750",
+     "mine": [
+      "M"
+     ],
+     "price": 59.0
+    },
+    {
+     "color": "camel",
+     "url": "https://www.zara.com/ge/en/washed-relaxed-fit-bermuda-shorts-p09252401.html?v1=545404795",
+     "img": "https://static.zara.net/assets/public/e2ca/7af0/332c4bd0a20e/e071e5648c59/09252401707-e1/09252401707-e1.jpg?ts=1785422343798&w=750",
+     "mine": [
+      "M"
+     ],
+     "price": 59.0
+    }
+   ]
+  },
+  {
+   "pid": "550292798",
+   "name": "LINEN/COTTON RELAXED FIT PLEATED BERMUDA SHORTS",
+   "url": "https://www.zara.com/ge/en/pleated-linen-cotton-relaxed-fit-bermuda-shorts-p00706170.html?v1=550292798",
+   "price": 99.0,
+   "old": 179.0,
+   "disc": 45,
+   "cat": "SALE",
+   "family": "BERMUDA",
+   "comp": "Outer Shell: 63% linen, 37% cotton",
+   "natural": 100.0,
+   "img": "https://static.zara.net/assets/public/780d/0eaa/3ed7454fb18c/3d62d6f5b21b/00706170700-e1/00706170700-e1.jpg?ts=1785252440053&w=750",
+   "color": "Brown",
+   "mine": [
+    "38",
+    "40"
+   ],
+   "size_class": "bottom",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Brown",
+     "url": "https://www.zara.com/ge/en/pleated-linen-cotton-relaxed-fit-bermuda-shorts-p00706170.html?v1=550292798",
+     "img": "https://static.zara.net/assets/public/780d/0eaa/3ed7454fb18c/3d62d6f5b21b/00706170700-e1/00706170700-e1.jpg?ts=1785252440053&w=750",
+     "mine": [
+      "38",
+      "40"
+     ],
+     "price": 99.0
+    }
+   ]
+  },
+  {
+   "pid": "582469363",
+   "name": "WOOL BLEND DOUBLE-BREASTED COAT",
+   "url": "https://www.zara.com/ge/en/wool-blend-double-breasted-coat-p05881919.html?v1=582469363",
+   "price": 299.0,
+   "old": 529.0,
+   "disc": 43,
+   "cat": "SALE /  / JACKETS | COATS / COATS | TRENCH COATS",
+   "family": "COAT",
+   "comp": "Outer Shell: 80% wool, 20% polyamide; Lining: 100% polyester",
+   "natural": 80.0,
+   "img": "https://static.zara.net/assets/public/f617/8795/63464fa0959d/d8f79b9d1a89/05881919717-e1/05881919717-e1.jpg?ts=1790861000899&w=750",
+   "color": "Chocolate",
+   "mine": [
+    "L",
+    "S"
+   ],
+   "size_class": "top",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Chocolate",
+     "url": "https://www.zara.com/ge/en/wool-blend-double-breasted-coat-p05881919.html?v1=582469363",
+     "img": "https://static.zara.net/assets/public/f617/8795/63464fa0959d/d8f79b9d1a89/05881919717-e1/05881919717-e1.jpg?ts=1790861000899&w=750",
+     "mine": [
+      "S",
+      "L"
+     ],
+     "price": 299.0
+    }
+   ]
+  },
+  {
+   "pid": "606359535",
+   "name": "100% WOOL RELAXED FIT COAT",
+   "url": "https://www.zara.com/ge/en/100-wool-relaxed-fit-coat-p09621126.html?v1=606359535",
+   "price": 299.0,
+   "old": 529.0,
+   "disc": 43,
+   "cat": "SALE /  / JACKETS | COATS / COATS | TRENCH COATS",
+   "family": "COAT",
+   "comp": "Outer Shell: 100% wool; Lining: 55% polyester, 45% viscose, 100% polyester",
+   "natural": 100.0,
+   "img": "https://static.zara.net/assets/public/2286/5da1/12cb464f9c87/96fe229863d2/09621126807-e1/09621126807-e1.jpg?ts=1796134335707&w=750",
+   "color": "Anthracite grey",
+   "mine": [
+    "S-M",
+    "L-XL"
+   ],
+   "size_class": "top",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Anthracite grey",
+     "url": "https://www.zara.com/ge/en/100-wool-relaxed-fit-coat-p09621126.html?v1=606359535",
+     "img": "https://static.zara.net/assets/public/2286/5da1/12cb464f9c87/96fe229863d2/09621126807-e1/09621126807-e1.jpg?ts=1796134335707&w=750",
+     "mine": [
+      "S-M",
+      "L-XL"
+     ],
+     "price": 299.0
+    }
+   ]
+  },
+  {
+   "pid": "594387500",
+   "name": "100% WOOL PINSTRIPE SUIT TROUSERS",
+   "url": "https://www.zara.com/ge/en/100-wool-pinstripe-suit-trousers-p01564009.html?v1=594387500",
+   "price": 149.0,
+   "old": 259.0,
+   "disc": 42,
+   "cat": "SALE /  / SUITS / VIEW ALL",
+   "family": "TROUSERS",
+   "comp": "Outer Shell: 100% wool",
+   "natural": 100.0,
+   "img": "https://static.zara.net/assets/public/5448/eae0/e03b42f9b136/c09ff0c6530c/01564009916-e1/01564009916-e1.jpg?ts=1792508140157&w=750",
+   "color": "Grey green",
+   "mine": [
+    "38",
+    "40"
+   ],
+   "size_class": "bottom",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Grey green",
+     "url": "https://www.zara.com/ge/en/100-wool-pinstripe-suit-trousers-p01564009.html?v1=594387500",
+     "img": "https://static.zara.net/assets/public/5448/eae0/e03b42f9b136/c09ff0c6530c/01564009916-e1/01564009916-e1.jpg?ts=1792508140157&w=750",
+     "mine": [
+      "38",
+      "40"
+     ],
+     "price": 149.0
+    }
+   ]
+  },
+  {
+   "pid": "557829871",
+   "name": "100% WOOL PINSTRIPE REGULAR FIT SUIT BLAZER",
+   "url": "https://www.zara.com/ge/en/regular-fit-100-wool-pinstripe-suit-blazer-p01564770.html?v1=557829871",
+   "price": 259.0,
+   "old": 429.0,
+   "disc": 40,
+   "cat": "SALE /  / SUITS / VIEW ALL",
+   "family": "BLAZER",
+   "comp": "Outer Shell: 100% wool; Lining: 100% polyester",
+   "natural": 100.0,
+   "img": "https://static.zara.net/assets/public/f12d/b867/c1ca43fb972d/11f321d9eea8/01564770401-e1/01564770401-e1.jpg?ts=1784113764973&w=750",
+   "color": "Navy blue",
+   "mine": [
+    "52"
+   ],
+   "size_class": "tailoring",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Navy blue",
+     "url": "https://www.zara.com/ge/en/regular-fit-100-wool-pinstripe-suit-blazer-p01564770.html?v1=557829871",
+     "img": "https://static.zara.net/assets/public/f12d/b867/c1ca43fb972d/11f321d9eea8/01564770401-e1/01564770401-e1.jpg?ts=1784113764973&w=750",
+     "mine": [
+      "52"
+     ],
+     "price": 259.0
+    }
+   ]
+  },
+  {
+   "pid": "604057479",
+   "name": "PINSTRIPE DOUBLE-BREASTED SUIT BLAZER",
+   "url": "https://www.zara.com/ge/en/double-breasted-pinstripe-suit-blazer-p07890829.html?v1=604057479",
+   "price": 259.0,
+   "old": 429.0,
+   "disc": 40,
+   "cat": "SALE /  / SUITS / VIEW ALL",
+   "family": "BLAZER",
+   "comp": "Outer Shell: 100% wool; Lining: 100% polyester",
+   "natural": 100.0,
+   "img": "https://static.zara.net/assets/public/0392/690d/587c4d6b9f74/b58366845ef7/07890829700-e1/07890829700-e1.jpg?ts=1796034498461&w=750",
+   "color": "Brown",
+   "mine": [
+    "50",
+    "52"
+   ],
+   "size_class": "tailoring",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Brown",
+     "url": "https://www.zara.com/ge/en/double-breasted-pinstripe-suit-blazer-p07890829.html?v1=604057479",
+     "img": "https://static.zara.net/assets/public/0392/690d/587c4d6b9f74/b58366845ef7/07890829700-e1/07890829700-e1.jpg?ts=1796034498461&w=750",
+     "mine": [
+      "50",
+      "52"
+     ],
+     "price": 259.0
+    }
+   ]
+  },
+  {
+   "pid": "609459846",
+   "name": "100% WOOL DOUBLE-BREASTED SUIT BLAZER",
+   "url": "https://www.zara.com/ge/en/double-breasted-100-wool-suit-blazer-p01564060.html?v1=609459846",
+   "price": 259.0,
+   "old": 429.0,
+   "disc": 40,
+   "cat": "SALE /  / SUITS / VIEW ALL",
+   "family": "BLAZER",
+   "comp": "Outer Shell: 100% wool; Lining: 100% polyester, 8% acetate, 57% viscose, 35% polyester",
+   "natural": 100.0,
+   "img": "https://static.zara.net/assets/public/e7e2/944c/d7c744fb8849/cfde1aa19159/01564060807-e1/01564060807-e1.jpg?ts=1796296215241&w=750",
+   "color": "Anthracite grey",
+   "mine": [
+    "50",
+    "52"
+   ],
+   "size_class": "tailoring",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Anthracite grey",
+     "url": "https://www.zara.com/ge/en/double-breasted-100-wool-suit-blazer-p01564060.html?v1=609459846",
+     "img": "https://static.zara.net/assets/public/e7e2/944c/d7c744fb8849/cfde1aa19159/01564060807-e1/01564060807-e1.jpg?ts=1796296215241&w=750",
+     "mine": [
+      "50",
+      "52"
+     ],
+     "price": 259.0
+    }
+   ]
+  },
+  {
+   "pid": "545851076",
+   "name": "RETRO REGULAR FIT POLO SHIRT",
+   "url": "https://www.zara.com/ge/en/retro-regular-fit-polo-shirt-p04092401.html?v1=545851076",
+   "price": 65.0,
+   "old": 109.0,
+   "disc": 40,
+   "cat": "SALE /  / POLO SHIRTS / VIEW ALL",
+   "family": "POLO SHIRT",
+   "comp": "Outer Shell: 97% cotton, 3% elastane",
+   "natural": 97.0,
+   "img": "https://static.zara.net/assets/public/2f0a/47bd/5dae43c6a16c/d8e2c1319518/04092401600-e1/04092401600-e1.jpg?ts=1785755565255&w=750",
+   "color": "Red",
+   "mine": [
+    "L",
+    "M",
+    "S"
+   ],
+   "size_class": "top",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Red",
+     "url": "https://www.zara.com/ge/en/retro-regular-fit-polo-shirt-p04092401.html?v1=545851076",
+     "img": "https://static.zara.net/assets/public/2f0a/47bd/5dae43c6a16c/d8e2c1319518/04092401600-e1/04092401600-e1.jpg?ts=1785755565255&w=750",
+     "mine": [
+      "S",
+      "M",
+      "L"
+     ],
+     "price": 65.0
+    },
+    {
+     "color": "Navy blue",
+     "url": "https://www.zara.com/ge/en/retro-regular-fit-polo-shirt-p04092401.html?v1=545851075",
+     "img": "https://static.zara.net/assets/public/49c4/350b/61e9410aab5e/8c4caa18a426/04092401401-e1/04092401401-e1.jpg?ts=1785755564622&w=750",
+     "mine": [
+      "S",
+      "M",
+      "L"
+     ],
+     "price": 65.0
+    }
+   ]
+  },
+  {
+   "pid": "564526070",
+   "name": "COLOUR BLOCK REGULAR FIT T-SHIRT",
+   "url": "https://www.zara.com/ge/en/regular-fit-colour-block-t-shirt-p00722631.html?v1=564526070",
+   "price": 65.0,
+   "old": 109.0,
+   "disc": 40,
+   "cat": "SALE /  / T-SHIRTS / VIEW ALL",
+   "family": "T-SHIRT",
+   "comp": "Outer Shell: 100% cotton",
+   "natural": 100.0,
+   "img": "https://static.zara.net/assets/public/a88c/22b2/f2ce48d4b365/ab6041af2d2a/00722631628-e1/00722631628-e1.jpg?ts=1785329878070&w=750",
+   "color": "Violet",
+   "mine": [
+    "L",
+    "M",
+    "S"
+   ],
+   "size_class": "top",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Violet",
+     "url": "https://www.zara.com/ge/en/regular-fit-colour-block-t-shirt-p00722631.html?v1=564526070",
+     "img": "https://static.zara.net/assets/public/a88c/22b2/f2ce48d4b365/ab6041af2d2a/00722631628-e1/00722631628-e1.jpg?ts=1785329878070&w=750",
+     "mine": [
+      "S",
+      "M",
+      "L"
+     ],
+     "price": 65.0
+    }
+   ]
+  },
+  {
+   "pid": "545400943",
+   "name": "WAFFLE-KNIT TEXTURED POLO SHIRT",
+   "url": "https://www.zara.com/ge/en/waffle-knit-textured-polo-shirt-p04092450.html?v1=545400943",
+   "price": 65.0,
+   "old": 109.0,
+   "disc": 40,
+   "cat": "SALE /  / POLO SHIRTS / KNITWEAR",
+   "family": "POLO SHIRT",
+   "comp": "Outer Shell: 81% cotton, 19% polyester",
+   "natural": 81.0,
+   "img": "https://static.zara.net/assets/public/809a/bd3a/7a504e06a449/a9bcc05f3317/04087526401-e1/04087526401-e1.jpg?ts=1783938944572&w=750",
+   "color": "Navy blue",
+   "mine": [
+    "L",
+    "M",
+    "S"
+   ],
+   "size_class": "top",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Navy blue",
+     "url": "https://www.zara.com/ge/en/waffle-knit-textured-polo-shirt-p04092450.html?v1=545400943",
+     "img": "https://static.zara.net/assets/public/809a/bd3a/7a504e06a449/a9bcc05f3317/04087526401-e1/04087526401-e1.jpg?ts=1783938944572&w=750",
+     "mine": [
+      "S",
+      "M",
+      "L"
+     ],
+     "price": 65.0
+    }
+   ]
+  },
+  {
+   "pid": "596536060",
+   "name": "RIBBED HENLEY NECK T-SHIRT",
+   "url": "https://www.zara.com/ge/en/rib-henley-neck-t-shirt-p04087396.html?v1=596536060",
+   "price": 65.0,
+   "old": 109.0,
+   "disc": 40,
+   "cat": "SALE /  / T-SHIRTS / VIEW ALL",
+   "family": "POLO SHIRT",
+   "comp": "Outer Shell: 95% cotton, 5% elastane",
+   "natural": 95.0,
+   "img": "https://static.zara.net/assets/public/7c4d/5907/317d45448bb8/2d7003a8fd90/04087396800-e1/04087396800-e1.jpg?ts=1793189988547&w=750",
+   "color": "Black",
+   "mine": [
+    "L",
+    "M",
+    "S"
+   ],
+   "size_class": "top",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Black",
+     "url": "https://www.zara.com/ge/en/rib-henley-neck-t-shirt-p04087396.html?v1=596536060",
+     "img": "https://static.zara.net/assets/public/7c4d/5907/317d45448bb8/2d7003a8fd90/04087396800-e1/04087396800-e1.jpg?ts=1793189988547&w=750",
+     "mine": [
+      "S",
+      "M",
+      "L"
+     ],
+     "price": 65.0
+    }
+   ]
+  },
+  {
+   "pid": "596634024",
+   "name": "STRIPED RELAXED FIT T-SHIRT",
+   "url": "https://www.zara.com/ge/en/striped-relaxed-fit-t-shirt-p04805351.html?v1=596634024",
+   "price": 65.0,
+   "old": 109.0,
+   "disc": 40,
+   "cat": "SALE /  / T-SHIRTS / VIEW ALL",
+   "family": "T-SHIRT",
+   "comp": "Outer Shell: 100% cotton",
+   "natural": 100.0,
+   "img": "https://static.zara.net/assets/public/21f6/ec67/3f2248e18d36/d1ddf97fcdbb/04805351505-e1/04805351505-e1.jpg?ts=1793263507217&w=750",
+   "color": "Khaki",
+   "mine": [
+    "L",
+    "M",
+    "S"
+   ],
+   "size_class": "top",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Khaki",
+     "url": "https://www.zara.com/ge/en/striped-relaxed-fit-t-shirt-p04805351.html?v1=596634024",
+     "img": "https://static.zara.net/assets/public/21f6/ec67/3f2248e18d36/d1ddf97fcdbb/04805351505-e1/04805351505-e1.jpg?ts=1793263507217&w=750",
+     "mine": [
+      "S",
+      "M",
+      "L"
+     ],
+     "price": 65.0
+    }
+   ]
+  },
+  {
+   "pid": "596629069",
+   "name": "RELAXED FIT LONG SLEEVE T-SHIRT",
+   "url": "https://www.zara.com/ge/en/relaxed-fit-long-sleeve-t-shirt-p00722353.html?v1=596629069",
+   "price": 65.0,
+   "old": 109.0,
+   "disc": 40,
+   "cat": "SALE /  / T-SHIRTS / VIEW ALL",
+   "family": "T-SHIRT",
+   "comp": "Outer Shell: 100% cotton",
+   "natural": 100.0,
+   "img": "https://static.zara.net/assets/public/b4f0/11ff/54464091be79/655dd184e7f0/00722353800-e1/00722353800-e1.jpg?ts=1793112761072&w=750",
+   "color": "Black",
+   "mine": [
+    "L",
+    "M",
+    "S"
+   ],
+   "size_class": "top",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Black",
+     "url": "https://www.zara.com/ge/en/relaxed-fit-long-sleeve-t-shirt-p00722353.html?v1=596629069",
+     "img": "https://static.zara.net/assets/public/b4f0/11ff/54464091be79/655dd184e7f0/00722353800-e1/00722353800-e1.jpg?ts=1793112761072&w=750",
+     "mine": [
+      "S",
+      "M"
+     ],
+     "price": 65.0
+    },
+    {
+     "color": "Dark khaki",
+     "url": "https://www.zara.com/ge/en/relaxed-fit-long-sleeve-t-shirt-p00722353.html?v1=596629070",
+     "img": "https://static.zara.net/assets/public/36cd/8808/ef614525828e/3050c8ec4905/00722353507-e1/00722353507-e1.jpg?ts=1793112760242&w=750",
+     "mine": [
+      "S",
+      "M",
+      "L"
+     ],
+     "price": 65.0
+    }
+   ]
+  },
+  {
+   "pid": "545437281",
+   "name": "RELAXED FIT LIGHTWEIGHT T-SHIRT",
+   "url": "https://www.zara.com/ge/en/lightweight-relaxed-fit-t-shirt-p04231301.html?v1=545437281",
+   "price": 65.0,
+   "old": 109.0,
+   "disc": 40,
+   "cat": "SALE /  / T-SHIRTS / VIEW ALL",
+   "family": "T-SHIRT",
+   "comp": "Outer Shell: 100% cotton",
+   "natural": 100.0,
+   "img": "https://static.zara.net/assets/public/be0c/21ab/3c704a01a10c/9a751ad9ff7c/04231301800-e1/04231301800-e1.jpg?ts=1784101768834&w=750",
+   "color": "Black",
+   "mine": [
+    "L",
+    "M",
+    "S"
+   ],
+   "size_class": "top",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Black",
+     "url": "https://www.zara.com/ge/en/lightweight-relaxed-fit-t-shirt-p04231301.html?v1=545437281",
+     "img": "https://static.zara.net/assets/public/be0c/21ab/3c704a01a10c/9a751ad9ff7c/04231301800-e1/04231301800-e1.jpg?ts=1784101768834&w=750",
+     "mine": [
+      "S",
+      "M",
+      "L"
+     ],
+     "price": 65.0
+    }
+   ]
+  },
+  {
+   "pid": "545437108",
+   "name": "STRIPED JACQUARD T-SHIRT",
+   "url": "https://www.zara.com/ge/en/striped-jacquard-t-shirt-p01887305.html?v1=545437108",
+   "price": 65.0,
+   "old": 109.0,
+   "disc": 40,
+   "cat": "SALE /  / T-SHIRTS / VIEW ALL",
+   "family": "T-SHIRT",
+   "comp": "Outer Shell: 100% cotton",
+   "natural": 100.0,
+   "img": "https://static.zara.net/assets/public/201d/9e6b/b2d84ea8b5e6/4376756919a2/01887305401-e1/01887305401-e1.jpg?ts=1784130965949&w=750",
+   "color": "Navy blue",
+   "mine": [
+    "L",
+    "M"
+   ],
+   "size_class": "top",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Navy blue",
+     "url": "https://www.zara.com/ge/en/striped-jacquard-t-shirt-p01887305.html?v1=545437108",
+     "img": "https://static.zara.net/assets/public/201d/9e6b/b2d84ea8b5e6/4376756919a2/01887305401-e1/01887305401-e1.jpg?ts=1784130965949&w=750",
+     "mine": [
+      "M",
+      "L"
+     ],
+     "price": 65.0
+    }
+   ]
+  },
+  {
+   "pid": "569309054",
+   "name": "HOUNDSTOOTH PADDED JACKET",
+   "url": "https://www.zara.com/ge/en/houndstooth-padded-jacket-p03833352.html?v1=569309054",
+   "price": 179.0,
+   "old": 299.0,
+   "disc": 40,
+   "cat": "SALE /  / JACKETS | COATS / JACKETS",
+   "family": "WIND-JACKET",
+   "comp": "Outer Shell: 95% polyester, 5% wool, 100% cotton; Lining: 65% polyester, 35% cotton, 100% polyester; Filling: 100% polyester",
+   "natural": 105.0,
+   "img": "https://static.zara.net/assets/public/5eab/04bb/b2ed462b9bd5/8a5124358091/03833352084-e1/03833352084-e1.jpg?ts=1793262140334&w=750",
+   "color": "Black / White",
+   "mine": [
+    "L",
+    "M",
+    "S"
+   ],
+   "size_class": "top",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Black / White",
+     "url": "https://www.zara.com/ge/en/houndstooth-padded-jacket-p03833352.html?v1=569309054",
+     "img": "https://static.zara.net/assets/public/5eab/04bb/b2ed462b9bd5/8a5124358091/03833352084-e1/03833352084-e1.jpg?ts=1793262140334&w=750",
+     "mine": [
+      "S",
+      "M",
+      "L"
+     ],
+     "price": 179.0
+    }
+   ]
+  },
+  {
+   "pid": "557788511",
+   "name": "COLOUR BLOCK SLIM FIT T-SHIRT",
+   "url": "https://www.zara.com/ge/en/colour-block-slim-fit-t-shirt-p03992333.html?v1=557788511",
+   "price": 79.0,
+   "old": 129.0,
+   "disc": 39,
+   "cat": "SALE /  / T-SHIRTS / VIEW ALL",
+   "family": "T-SHIRT",
+   "comp": "Outer Shell: 51% cotton, 49% polyester, 100% cotton",
+   "natural": 151.0,
+   "img": "https://static.zara.net/assets/public/1e68/97fa/5ea640ca8119/8aaa0fc74fbe/03992333803-e1/03992333803-e1.jpg?ts=1789988387721&w=750",
+   "color": "Grey marl",
+   "mine": [
+    "L",
+    "M",
+    "S"
+   ],
+   "size_class": "top",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Grey marl",
+     "url": "https://www.zara.com/ge/en/colour-block-slim-fit-t-shirt-p03992333.html?v1=557788511",
+     "img": "https://static.zara.net/assets/public/1e68/97fa/5ea640ca8119/8aaa0fc74fbe/03992333803-e1/03992333803-e1.jpg?ts=1789988387721&w=750",
+     "mine": [
+      "S",
+      "M",
+      "L"
+     ],
+     "price": 79.0
+    }
+   ]
+  },
+  {
+   "pid": "595363196",
+   "name": "REGULAR FIT 100% COTTON SHIRT",
+   "url": "https://www.zara.com/ge/en/regular-fit-100-cotton-shirt-p01957455.html?v1=595363196",
+   "price": 79.0,
+   "old": 129.0,
+   "disc": 39,
+   "cat": "SALE /  / SHIRTS / VIEW ALL",
+   "family": "SHIRT",
+   "comp": "Outer Shell: 100% cotton",
+   "natural": 100.0,
+   "img": "https://static.zara.net/assets/public/6219/efc0/27764b588c10/084c50a8b510/01957455250-e1/01957455250-e1.jpg?ts=1793786515551&w=750",
+   "color": "White",
+   "mine": [
+    "L",
+    "M",
+    "S"
+   ],
+   "size_class": "top",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "White",
+     "url": "https://www.zara.com/ge/en/regular-fit-100-cotton-shirt-p01957455.html?v1=595363196",
+     "img": "https://static.zara.net/assets/public/6219/efc0/27764b588c10/084c50a8b510/01957455250-e1/01957455250-e1.jpg?ts=1793786515551&w=750",
+     "mine": [
+      "M",
+      "L"
+     ],
+     "price": 79.0
+    },
+    {
+     "color": "Sky blue",
+     "url": "https://www.zara.com/ge/en/regular-fit-100-cotton-shirt-p01957455.html?v1=595363195",
+     "img": "https://static.zara.net/assets/public/8003/1eb2/8f74479590f7/09cb3c408c0e/01957455403-e1/01957455403-e1.jpg?ts=1793786522352&w=750",
+     "mine": [
+      "S",
+      "M",
+      "L"
+     ],
+     "price": 79.0
+    }
+   ]
+  },
+  {
+   "pid": "545461022",
+   "name": "100% LINEN RELAXED FIT BERMUDA SHORTS",
+   "url": "https://www.zara.com/ge/en/100-linen-relaxed-fit-bermuda-shorts-p05070903.html?v1=545461022",
+   "price": 79.0,
+   "old": 129.0,
+   "disc": 39,
+   "cat": "SALE",
+   "family": "BERMUDA",
+   "comp": "Outer Shell: 100% linen; Lining: 82% polyester, 18% cotton",
+   "natural": 100.0,
+   "img": "https://static.zara.net/assets/public/fccf/6739/a71d4d908ba5/64695d58ca7e/04410903811-e1/04410903811-e1.jpg?ts=1784737628939&w=750",
+   "color": "Light grey",
+   "mine": [
+    "M"
+   ],
+   "size_class": "bottom",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Light grey",
+     "url": "https://www.zara.com/ge/en/100-linen-relaxed-fit-bermuda-shorts-p05070903.html?v1=545461022",
+     "img": "https://static.zara.net/assets/public/fccf/6739/a71d4d908ba5/64695d58ca7e/04410903811-e1/04410903811-e1.jpg?ts=1784737628939&w=750",
+     "mine": [
+      "M"
+     ],
+     "price": 79.0
+    }
+   ]
+  },
+  {
+   "pid": "554762842",
+   "name": "REGULAR FIT BERMUDA SHORTS WITH TABS",
+   "url": "https://www.zara.com/ge/en/regular-fit-bermuda-shorts-with-tabs-p05552889.html?v1=554762842",
+   "price": 79.0,
+   "old": 129.0,
+   "disc": 39,
+   "cat": "SALE",
+   "family": "BERMUDA",
+   "comp": "Outer Shell: 48% cotton, 34% linen, 18% lyocell",
+   "natural": 82.0,
+   "img": "https://static.zara.net/assets/public/3bf1/019e/26a04a038a9d/ee9c604309dc/05552889250-000-e1/05552889250-000-e1.jpg?ts=1784559387835&w=750",
+   "color": "White",
+   "mine": [
+    "M"
+   ],
+   "size_class": "bottom",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "White",
+     "url": "https://www.zara.com/ge/en/regular-fit-bermuda-shorts-with-tabs-p05552889.html?v1=554762842",
+     "img": "https://static.zara.net/assets/public/3bf1/019e/26a04a038a9d/ee9c604309dc/05552889250-000-e1/05552889250-000-e1.jpg?ts=1784559387835&w=750",
+     "mine": [
+      "M"
+     ],
+     "price": 79.0
+    }
+   ]
+  },
+  {
+   "pid": "555071458",
+   "name": "WASHED WAFFLE-KNIT T-SHIRT",
+   "url": "https://www.zara.com/ge/en/washed-waffle-knit-t-shirt-p03443430.html?v1=555071458",
+   "price": 49.0,
+   "old": 79.0,
+   "disc": 38,
+   "cat": "SALE /  / T-SHIRTS / VIEW ALL",
+   "family": "T-SHIRT",
+   "comp": "Outer Shell: 100% cotton",
+   "natural": 100.0,
+   "img": "https://static.zara.net/assets/public/eae5/4026/9e1a4e99a55e/01371c152e15/03443430807-e1/03443430807-e1.jpg?ts=1784038985770&w=750",
+   "color": "Anthracite grey",
+   "mine": [
+    "L",
+    "M",
+    "S"
+   ],
+   "size_class": "top",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Anthracite grey",
+     "url": "https://www.zara.com/ge/en/washed-waffle-knit-t-shirt-p03443430.html?v1=555071458",
+     "img": "https://static.zara.net/assets/public/eae5/4026/9e1a4e99a55e/01371c152e15/03443430807-e1/03443430807-e1.jpg?ts=1784038985770&w=750",
+     "mine": [
+      "S",
+      "M",
+      "L"
+     ],
+     "price": 49.0
+    }
+   ]
+  },
+  {
+   "pid": "553031685",
+   "name": "AARON LEVINE X ZARA POCKET T-SHIRT",
+   "url": "https://www.zara.com/ge/en/aaron-levine-x-zara-pocket-t-shirt-p01887426.html?v1=553031685",
+   "price": 49.0,
+   "old": 79.0,
+   "disc": 38,
+   "cat": "SALE /  / T-SHIRTS / VIEW ALL",
+   "family": "T-SHIRT",
+   "comp": "Outer Shell: 100% cotton",
+   "natural": 100.0,
+   "img": "https://static.zara.net/assets/public/415c/2934/1438411f8c00/4362f984c0ef/01887426712-e1/01887426712-e1.jpg?ts=1786000517176&w=750",
+   "color": "Ecru",
+   "mine": [
+    "L",
+    "S"
+   ],
+   "size_class": "top",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Ecru",
+     "url": "https://www.zara.com/ge/en/aaron-levine-x-zara-pocket-t-shirt-p01887426.html?v1=553031685",
+     "img": "https://static.zara.net/assets/public/415c/2934/1438411f8c00/4362f984c0ef/01887426712-e1/01887426712-e1.jpg?ts=1786000517176&w=750",
+     "mine": [
+      "S",
+      "L"
+     ],
+     "price": 49.0
+    }
+   ]
+  },
+  {
+   "pid": "545442538",
+   "name": "3-PACK SOFT TRUNKS",
+   "url": "https://www.zara.com/ge/en/3-pack-soft-trunks-p04442313.html?v1=545442538",
+   "price": 49.0,
+   "old": 79.0,
+   "disc": 38,
+   "cat": "SALE",
+   "family": "PANTY/UNDERPANT",
+   "comp": "Outer Shell: 96% cotton, 4% elastane, 55% polyamide, 31% polyester, 14% elastane",
+   "natural": 96.0,
+   "img": "https://static.zara.net/assets/public/dccd/fdc3/1b054ccd8094/21ee208c6361/04442313555-e1/04442313555-e1.jpg?ts=1785175129718&w=750",
+   "color": "various",
+   "mine": [
+    "M"
+   ],
+   "size_class": "bottom",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "various",
+     "url": "https://www.zara.com/ge/en/3-pack-soft-trunks-p04442313.html?v1=545442538",
+     "img": "https://static.zara.net/assets/public/dccd/fdc3/1b054ccd8094/21ee208c6361/04442313555-e1/04442313555-e1.jpg?ts=1785175129718&w=750",
+     "mine": [
+      "M"
+     ],
+     "price": 49.0
+    }
+   ]
+  },
+  {
+   "pid": "549025140",
+   "name": "100% LINEN STRIPED POLO SHIRT",
+   "url": "https://www.zara.com/ge/en/100-linen-striped-polo-shirt-p02634321.html?v1=549025140",
+   "price": 99.0,
+   "old": 159.0,
+   "disc": 38,
+   "cat": "SALE /  / POLO SHIRTS / VIEW ALL",
+   "family": "SHIRT",
+   "comp": "Outer Shell: 100% linen",
+   "natural": 100.0,
+   "img": "https://static.zara.net/assets/public/e026/9d36/d10841599b8f/74a663877973/02634321712-e1/02634321712-e1.jpg?ts=1785755579250&w=750",
+   "color": "Ecru",
+   "mine": [
+    "L",
+    "M",
+    "S"
+   ],
+   "size_class": "top",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Ecru",
+     "url": "https://www.zara.com/ge/en/100-linen-striped-polo-shirt-p02634321.html?v1=549025140",
+     "img": "https://static.zara.net/assets/public/e026/9d36/d10841599b8f/74a663877973/02634321712-e1/02634321712-e1.jpg?ts=1785755579250&w=750",
+     "mine": [
+      "S",
+      "M",
+      "L"
+     ],
+     "price": 99.0
+    }
+   ]
+  },
+  {
+   "pid": "586978196",
+   "name": "FLARE FIT JEANS",
+   "url": "https://www.zara.com/ge/en/flare-fit-jeans-p06045460.html?v1=586978196",
+   "price": 119.0,
+   "old": 179.0,
+   "disc": 34,
+   "cat": "SALE /  / JEANS / VIEW ALL",
+   "family": "TROUSERS",
+   "comp": "Outer Shell: 100% cotton",
+   "natural": 100.0,
+   "img": "https://static.zara.net/assets/public/bac8/b5ca/e0fd4045aab4/60dd6530d9f8/06045460406-e1/06045460406-e1.jpg?ts=1793005917752&w=750",
+   "color": "Light blue",
+   "mine": [
+    "38",
+    "40"
+   ],
+   "size_class": "bottom",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Light blue",
+     "url": "https://www.zara.com/ge/en/flare-fit-jeans-p06045460.html?v1=586978196",
+     "img": "https://static.zara.net/assets/public/bac8/b5ca/e0fd4045aab4/60dd6530d9f8/06045460406-e1/06045460406-e1.jpg?ts=1793005917752&w=750",
+     "mine": [
+      "38",
+      "40"
+     ],
+     "price": 119.0
+    }
+   ]
+  },
+  {
+   "pid": "577216152",
+   "name": "RELAXED FIT LONG SLEEVE T-SHIRT",
+   "url": "https://www.zara.com/ge/en/relaxed-fit-long-sleeve-t-shirt-p00722355.html?v1=577216152",
+   "price": 65.0,
+   "old": 99.0,
+   "disc": 34,
+   "cat": "SALE /  / T-SHIRTS / VIEW ALL",
+   "family": "T-SHIRT",
+   "comp": "Outer Shell: 100% cotton",
+   "natural": 100.0,
+   "img": "https://static.zara.net/assets/public/0276/9ec9/65484390ba67/a3abbbea21a6/00722355610-e1/00722355610-e1.jpg?ts=1786618489137&w=750",
+   "color": "Aubergine",
+   "mine": [
+    "L",
+    "M",
+    "S"
+   ],
+   "size_class": "top",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Aubergine",
+     "url": "https://www.zara.com/ge/en/relaxed-fit-long-sleeve-t-shirt-p00722355.html?v1=577216152",
+     "img": "https://static.zara.net/assets/public/0276/9ec9/65484390ba67/a3abbbea21a6/00722355610-e1/00722355610-e1.jpg?ts=1786618489137&w=750",
+     "mine": [
+      "S",
+      "M",
+      "L"
+     ],
+     "price": 65.0
+    }
+   ]
+  },
+  {
+   "pid": "604057480",
+   "name": "PINSTRIPE SUIT TROUSERS",
+   "url": "https://www.zara.com/ge/en/pinstripe-suit-trousers-p07891829.html?v1=604057480",
+   "price": 149.0,
+   "old": 219.0,
+   "disc": 32,
+   "cat": "SALE /  / SUITS / VIEW ALL",
+   "family": "TROUSERS",
+   "comp": "Outer Shell: 100% wool",
+   "natural": 100.0,
+   "img": "https://static.zara.net/assets/public/40e2/1a41/f33b45efb9e0/381cd364c51e/07891829700-e1/07891829700-e1.jpg?ts=1796034497632&w=750",
+   "color": "Brown",
+   "mine": [
+    "38",
+    "40"
+   ],
+   "size_class": "bottom",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Brown",
+     "url": "https://www.zara.com/ge/en/pinstripe-suit-trousers-p07891829.html?v1=604057480",
+     "img": "https://static.zara.net/assets/public/40e2/1a41/f33b45efb9e0/381cd364c51e/07891829700-e1/07891829700-e1.jpg?ts=1796034497632&w=750",
+     "mine": [
+      "38",
+      "40"
+     ],
+     "price": 149.0
+    }
+   ]
+  },
+  {
+   "pid": "587000342",
+   "name": "LOOSE FIT JEANS WITH TWISTED SEAM AND TAB",
+   "url": "https://www.zara.com/ge/en/loose-fit-jeans-with-twisted-seams-and-tab-p06688425.html?v1=587000342",
+   "price": 149.0,
+   "old": 219.0,
+   "disc": 32,
+   "cat": "SALE /  / JEANS / VIEW ALL",
+   "family": "TROUSERS",
+   "comp": "Outer Shell: 100% cotton",
+   "natural": 100.0,
+   "img": "https://static.zara.net/assets/public/6dbb/03af/f9154ec8a546/d5f108651abc/06688425407-e1/06688425407-e1.jpg?ts=1793005919266&w=750",
+   "color": "Blue",
+   "mine": [
+    "38",
+    "40"
+   ],
+   "size_class": "bottom",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Blue",
+     "url": "https://www.zara.com/ge/en/loose-fit-jeans-with-twisted-seams-and-tab-p06688425.html?v1=587000342",
+     "img": "https://static.zara.net/assets/public/6dbb/03af/f9154ec8a546/d5f108651abc/06688425407-e1/06688425407-e1.jpg?ts=1793005919266&w=750",
+     "mine": [
+      "38",
+      "40"
+     ],
+     "price": 149.0
+    }
+   ]
+  },
+  {
+   "pid": "595733782",
+   "name": "RELAXED FIT TEXTURED JEANS",
+   "url": "https://www.zara.com/ge/en/relaxed-fit-textured-jeans-p06688465.html?v1=595733782",
+   "price": 149.0,
+   "old": 219.0,
+   "disc": 32,
+   "cat": "SALE /  / JEANS / VIEW ALL",
+   "family": "TROUSERS",
+   "comp": "Outer Shell: 100% cotton",
+   "natural": 100.0,
+   "img": "https://static.zara.net/assets/public/8355/d2e4/c2784e22a941/001df837d311/06688465800-e1/06688465800-e1.jpg?ts=1796908311805&w=750",
+   "color": "Black",
+   "mine": [
+    "38",
+    "40"
+   ],
+   "size_class": "bottom",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Black",
+     "url": "https://www.zara.com/ge/en/relaxed-fit-textured-jeans-p06688465.html?v1=595733782",
+     "img": "https://static.zara.net/assets/public/8355/d2e4/c2784e22a941/001df837d311/06688465800-e1/06688465800-e1.jpg?ts=1796908311805&w=750",
+     "mine": [
+      "38",
+      "40"
+     ],
+     "price": 149.0
+    }
+   ]
+  },
+  {
+   "pid": "609427919",
+   "name": "100% WOOL RELAXED FIT TROUSERS",
+   "url": "https://www.zara.com/ge/en/100-wool-relaxed-fit-trousers-p01564068.html?v1=609427919",
+   "price": 149.0,
+   "old": 219.0,
+   "disc": 32,
+   "cat": "SALE /  / TROUSERS / VIEW ALL",
+   "family": "TROUSERS",
+   "comp": "Outer Shell: 100% wool",
+   "natural": 100.0,
+   "img": "https://static.zara.net/assets/public/9226/a8c7/24464a41b0f6/52a3b30385cf/01564068807-e1/01564068807-e1.jpg?ts=1796134350054&w=750",
+   "color": "Anthracite grey",
+   "mine": [
+    "38",
+    "40"
+   ],
+   "size_class": "bottom",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Anthracite grey",
+     "url": "https://www.zara.com/ge/en/100-wool-relaxed-fit-trousers-p01564068.html?v1=609427919",
+     "img": "https://static.zara.net/assets/public/9226/a8c7/24464a41b0f6/52a3b30385cf/01564068807-e1/01564068807-e1.jpg?ts=1796134350054&w=750",
+     "mine": [
+      "38",
+      "40"
+     ],
+     "price": 149.0
+    }
+   ]
+  },
+  {
+   "pid": "609455524",
+   "name": "REGULAR FIT WOOL BLEND SUIT TROUSERS",
+   "url": "https://www.zara.com/ge/en/wool-blend-regular-fit-suit-trousers-p01564061.html?v1=609455524",
+   "price": 149.0,
+   "old": 219.0,
+   "disc": 32,
+   "cat": "SALE /  / SUITS / VIEW ALL",
+   "family": "TROUSERS",
+   "comp": "Outer Shell: 100% wool",
+   "natural": 100.0,
+   "img": "https://static.zara.net/assets/public/563a/41b5/712b4c958d97/32865468d753/01564061807-e1/01564061807-e1.jpg?ts=1796134339724&w=750",
+   "color": "Anthracite grey",
+   "mine": [
+    "40"
+   ],
+   "size_class": "bottom",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Anthracite grey",
+     "url": "https://www.zara.com/ge/en/wool-blend-regular-fit-suit-trousers-p01564061.html?v1=609455524",
+     "img": "https://static.zara.net/assets/public/563a/41b5/712b4c958d97/32865468d753/01564061807-e1/01564061807-e1.jpg?ts=1796134339724&w=750",
+     "mine": [
+      "40"
+     ],
+     "price": 149.0
+    }
+   ]
+  },
+  {
+   "pid": "547044509",
+   "name": "REGULAR FIT STRIPED TEXTURED POLO SHIRT",
+   "url": "https://www.zara.com/ge/en/striped-textured-regular-fit-polo-shirt-p04442434.html?v1=547044509",
+   "price": 89.0,
+   "old": 129.0,
+   "disc": 31,
+   "cat": "SALE /  / POLO SHIRTS / VIEW ALL",
+   "family": "POLO SHIRT",
+   "comp": "Outer Shell: 70% cotton, 30% polyester, 96% cotton, 4% elastane",
+   "natural": 166.0,
+   "img": "https://static.zara.net/assets/public/fcdf/d3e3/d1a347edaada/f3c2c0434bf3/04442434104-e1/04442434104-e1.jpg?ts=1785422445603&w=750",
+   "color": "striped",
+   "mine": [
+    "L",
+    "M",
+    "S"
+   ],
+   "size_class": "top",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "striped",
+     "url": "https://www.zara.com/ge/en/striped-textured-regular-fit-polo-shirt-p04442434.html?v1=547044509",
+     "img": "https://static.zara.net/assets/public/fcdf/d3e3/d1a347edaada/f3c2c0434bf3/04442434104-e1/04442434104-e1.jpg?ts=1785422445603&w=750",
+     "mine": [
+      "S",
+      "M",
+      "L"
+     ],
+     "price": 89.0
+    }
+   ]
+  },
+  {
+   "pid": "545413344",
+   "name": "COLOUR BLOCK KNITTED ZIP-UP POLO SHIRT",
+   "url": "https://www.zara.com/ge/en/colour-block-zip-knit-polo-shirt-p02893303.html?v1=545413344",
+   "price": 89.0,
+   "old": 129.0,
+   "disc": 31,
+   "cat": "SALE /  / POLO SHIRTS / KNITWEAR",
+   "family": "SWEATER",
+   "comp": "Outer Shell: 100% cotton",
+   "natural": 100.0,
+   "img": "https://static.zara.net/assets/public/4c77/6135/36ff48b2b44c/2cd849f13ee0/02893303700-e1/02893303700-e1.jpg?ts=1783350423352&w=750",
+   "color": "Brown",
+   "mine": [
+    "L",
+    "M",
+    "S"
+   ],
+   "size_class": "top",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Brown",
+     "url": "https://www.zara.com/ge/en/colour-block-zip-knit-polo-shirt-p02893303.html?v1=545413344",
+     "img": "https://static.zara.net/assets/public/4c77/6135/36ff48b2b44c/2cd849f13ee0/02893303700-e1/02893303700-e1.jpg?ts=1783350423352&w=750",
+     "mine": [
+      "S",
+      "M",
+      "L"
+     ],
+     "price": 89.0
+    }
+   ]
+  },
+  {
+   "pid": "545454296",
+   "name": "TEXTURED REGULAR FIT KNIT POLO SHIRT",
+   "url": "https://www.zara.com/ge/en/textured-regular-fit-knit-polo-shirt-p02142435.html?v1=545454296",
+   "price": 89.0,
+   "old": 129.0,
+   "disc": 31,
+   "cat": "SALE /  / POLO SHIRTS / KNITWEAR",
+   "family": "SWEATER",
+   "comp": "Outer Shell: 100% cotton",
+   "natural": 100.0,
+   "img": "https://static.zara.net/assets/public/77ba/4fe4/13c84d84b396/e26d7661df36/02142435833-e1/02142435833-e1.jpg?ts=1785414096194&w=750",
+   "color": "Faded black",
+   "mine": [
+    "L",
+    "M"
+   ],
+   "size_class": "top",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Faded black",
+     "url": "https://www.zara.com/ge/en/textured-regular-fit-knit-polo-shirt-p02142435.html?v1=545454296",
+     "img": "https://static.zara.net/assets/public/77ba/4fe4/13c84d84b396/e26d7661df36/02142435833-e1/02142435833-e1.jpg?ts=1785414096194&w=750",
+     "mine": [
+      "M",
+      "L"
+     ],
+     "price": 89.0
+    }
+   ]
+  },
+  {
+   "pid": "584109720",
+   "name": "PADDED FLOCKED PINSTRIPE JACKET",
+   "url": "https://www.zara.com/ge/en/flocked-padded-pinstripe-jacket-p04575490.html?v1=584109720",
+   "price": 179.0,
+   "old": 259.0,
+   "disc": 31,
+   "cat": "SALE /  / JACKETS | COATS / JACKETS",
+   "family": "WIND-JACKET",
+   "comp": "Outer Shell: 95% cotton, 5% viscose; Lining: 65% polyester, 35% cotton, 100% polyester; Filling: 100% polyester",
+   "natural": 95.0,
+   "img": "https://static.zara.net/assets/public/3926/8a24/00be49f4b370/f40792ac96df/04575490800-e1/04575490800-e1.jpg?ts=1795078263545&w=750",
+   "color": "Black",
+   "mine": [
+    "M",
+    "S"
+   ],
+   "size_class": "top",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Black",
+     "url": "https://www.zara.com/ge/en/flocked-padded-pinstripe-jacket-p04575490.html?v1=584109720",
+     "img": "https://static.zara.net/assets/public/3926/8a24/00be49f4b370/f40792ac96df/04575490800-e1/04575490800-e1.jpg?ts=1795078263545&w=750",
+     "mine": [
+      "S",
+      "M"
+     ],
+     "price": 179.0
+    }
+   ]
+  }
+ ],
  "markdowns_nosize": [],
- "markdowns_rejected": [],
+ "markdowns_rejected": [
+  {
+   "name": "TEXTURED WOOL BLEND OVERSHIRT",
+   "url": "https://www.zara.com/ge/en/textured-wool-blend-overshirt-p07380623.html?v1=597160772",
+   "price": 179.0,
+   "old": 259.0,
+   "disc": 31,
+   "comp": "Outer Shell: 66% polyester, 31% wool, 3% other fibres; Lining: 100% polyester",
+   "reason": "натуральных волокон 31% — меньше 80%"
+  },
+  {
+   "name": "RELAXED FIT TRENCH COAT",
+   "url": "https://www.zara.com/ge/en/relaxed-fit-trench-coat-p08281251.html?v1=575659862",
+   "price": 299.0,
+   "old": 429.0,
+   "disc": 30,
+   "comp": "Outer Shell: 69% cotton, 31% polyamide; Lining: 100% polyester",
+   "reason": "натуральных волокон 69% — меньше 80%"
+  },
+  {
+   "name": "RELAXED FIT WOOL AND LYOCELL TROUSERS",
+   "url": "https://www.zara.com/ge/en/relaxed-fit-wool---lyocell-trousers-p06012961.html?v1=584032527",
+   "price": 149.0,
+   "old": 259.0,
+   "disc": 42,
+   "comp": "Outer Shell: 55% wool, 45% lyocell",
+   "reason": "натуральных волокон 55% — меньше 80%"
+  },
+  {
+   "name": "RELAXED FIT WATER-REPELLENT JACKET",
+   "url": "https://www.zara.com/ge/en/water-repellent-relaxed-fit-jacket-p00155401.html?v1=549569918",
+   "price": 179.0,
+   "old": 259.0,
+   "disc": 31,
+   "comp": "Outer Shell: 100% polyamide",
+   "reason": "натуральных волокон 0% — меньше 80%"
+  },
+  {
+   "name": "RELAXED FIT ZIP CARDIGAN",
+   "url": "https://www.zara.com/ge/en/relaxed-fit-zip-cardigan-p06674305.html?v1=549572479",
+   "price": 129.0,
+   "old": 199.0,
+   "disc": 35,
+   "comp": "Outer Shell: 59% cotton, 41% acrylic",
+   "reason": "натуральных волокон 59% — меньше 80%"
+  },
+  {
+   "name": "RELAXED FIT ZIP CARDIGAN",
+   "url": "https://www.zara.com/ge/en/relaxed-fit-zip-cardigan-p06674305.html?v1=549572480",
+   "price": 129.0,
+   "old": 199.0,
+   "disc": 35,
+   "comp": "Outer Shell: 59% cotton, 41% acrylic",
+   "reason": "натуральных волокон 59% — меньше 80%"
+  },
+  {
+   "name": "LEATHER CHELSEA BOOTS",
+   "url": "https://www.zara.com/ge/en/leather-chelsea-boots-p12042820.html?v1=563637642",
+   "price": 199.0,
+   "old": 299.0,
+   "disc": 33,
+   "comp": "Upper: 85% cow leather, 12% polyester, 3% elastodiene; Lining: 100% polyester; Sole: 100% polyurethane thermoplastic; Insole: 100% polyester",
+   "reason": "подкладка синтетическая"
+  },
+  {
+   "name": "CAPRA APROX TREK TRAINERS",
+   "url": "https://www.zara.com/ge/en/capra-aprox-trek-trainers-p12375820.html?v1=568485486",
+   "price": 199.0,
+   "old": 329.0,
+   "disc": 40,
+   "comp": "Upper: 26% rubber, 25% cow leather, 20% polyurethane, 19% polyurethane thermoplastic, 10% polyester; Lining: 100% polyester; Sole: 100% rubber; Insole: 72% polyester, 28% ethylene vinyl acetate; Tongue: 100% polyester",
+   "reason": "натуральных волокон 25% — меньше 80%"
+  },
+  {
+   "name": "MANTECO® WOOL BLEND FLEECE JACKET",
+   "url": "https://www.zara.com/ge/en/manteco--wool-blend-fleece-jacket-p04231344.html?v1=560830089",
+   "price": 199.0,
+   "old": 379.0,
+   "disc": 47,
+   "comp": "Outer Shell: 75% wool, 25% polyamide",
+   "reason": "натуральных волокон 75% — меньше 80%"
+  },
+  {
+   "name": "WOOL BLEND QUARTER-ZIP KNIT POLO SHIRT",
+   "url": "https://www.zara.com/ge/en/wool-blend-quarter-zip-knit-polo-shirt-p09598338.html?v1=575609495",
+   "price": 179.0,
+   "old": 259.0,
+   "disc": 31,
+   "comp": "Outer Shell: 49% wool, 32% polyamide, 19% acrylic",
+   "reason": "натуральных волокон 49% — меньше 80%"
+  },
+  {
+   "name": "SATIN PADDED JACKET",
+   "url": "https://www.zara.com/ge/en/satin-padded-jacket-p03918313.html?v1=582312402",
+   "price": 179.0,
+   "old": 299.0,
+   "disc": 40,
+   "comp": "Outer Shell: 100% polyester; Lining: 100% polyester; Filling: 100% polyester",
+   "reason": "натуральных волокон 0% — меньше 80%"
+  },
+  {
+   "name": "PADDED BOMBER JACKET",
+   "url": "https://www.zara.com/ge/en/padded-bomber-jacket-p01437114.html?v1=577698328",
+   "price": 179.0,
+   "old": 299.0,
+   "disc": 40,
+   "comp": "Outer Shell: 100% polyester, 99% polyester, 1% elastane; Lining: 80% polyester, 20% elastane; Filling: 100% polyester",
+   "reason": "натуральных волокон 0% — меньше 80%"
+  },
+  {
+   "name": "LYOCELL-WOOL HENLEY T-SHIRT",
+   "url": "https://www.zara.com/ge/en/lyocell-wool-henley-t-shirt-p00722354.html?v1=596634029",
+   "price": 79.0,
+   "old": 129.0,
+   "disc": 39,
+   "comp": "Outer Shell: 70% lyocell, 30% wool",
+   "reason": "натуральных волокон 30% — меньше 80%"
+  },
+  {
+   "name": "PINSTRIPE STRAIGHT-LEG TROUSERS",
+   "url": "https://www.zara.com/ge/en/straight-leg-pinstripe-trousers-p08574470.html?v1=586032961",
+   "price": 149.0,
+   "old": 219.0,
+   "disc": 32,
+   "comp": "Outer Shell: 72% polyester, 23% wool, 4% other fibres, 1% elastane",
+   "reason": "натуральных волокон 23% — меньше 80%"
+  },
+  {
+   "name": "LEATHER BAREFOOT LOAFERS",
+   "url": "https://www.zara.com/ge/en/leather-barefoot-loafers-p12603820.html?v1=564157170",
+   "price": 149.0,
+   "old": 219.0,
+   "disc": 32,
+   "comp": "Upper: 100% cow leather; Lining: 100% polyester; Sole: 100% rubber; Insole: 86% polyamide, 14% elastane",
+   "reason": "подкладка синтетическая"
+  },
+  {
+   "name": "BAREFOOT TRAINERS WITH LEATHER DETAILS",
+   "url": "https://www.zara.com/ge/en/barefoot-trainers-with-leather-details-p12253820.html?v1=561611171",
+   "price": 139.0,
+   "old": 219.0,
+   "disc": 37,
+   "comp": "Upper: 56% cow leather, 30% polyester, 14% polyurethane; Lining: 38% polyurethane, 37% cotton, 25% polyester; Sole: 100% rubber; Insole: 65% cotton, 35% polyester; Tongue: 100% polyester",
+   "reason": "натуральных волокон 56% — меньше 80%"
+  },
+  {
+   "name": "LIGHTWEIGHT RELAXED FIT T-SHIRT",
+   "url": "https://www.zara.com/ge/en/lightweight-relaxed-fit-t-shirt-p05644354.html?v1=595078971",
+   "price": 65.0,
+   "old": 109.0,
+   "disc": 40,
+   "comp": "Outer Shell: 57% polyester, 43% cotton",
+   "reason": "натуральных волокон 43% — меньше 80%"
+  },
+  {
+   "name": "TEXTURED HIGH NECK JUMPER",
+   "url": "https://www.zara.com/ge/en/textured-high-neck-jumper-p02893399.html?v1=576958482",
+   "price": 129.0,
+   "old": 199.0,
+   "disc": 35,
+   "comp": "Outer Shell: 45% acrylic, 29% polyamide, 26% wool",
+   "reason": "натуральных волокон 26% — меньше 80%"
+  },
+  {
+   "name": "LEATHER PENNY LOAFERS",
+   "url": "https://www.zara.com/ge/en/leather-penny-loafers-p12686820.html?v1=545465814",
+   "price": 129.0,
+   "old": 199.0,
+   "disc": 35,
+   "comp": "Upper: 100% cow leather; Lining: 100% polyester; Sole: 100% polyurethane thermoplastic; Insole: 100% polyurethane",
+   "reason": "подкладка синтетическая"
+  },
+  {
+   "name": "LEATHER LOAFERS",
+   "url": "https://www.zara.com/ge/en/leather-loafers-p12680820.html?v1=545447343",
+   "price": 129.0,
+   "old": 199.0,
+   "disc": 35,
+   "comp": "Upper: 100% cow leather; Lining: 100% polyester; Sole: 100% rubber; Insole: 100% polyurethane",
+   "reason": "подкладка синтетическая"
+  },
+  {
+   "name": "COTTON-LYOCELL REGULAR FIT SHIRT",
+   "url": "https://www.zara.com/ge/en/cotton-lyocell-regular-fit-shirt-p01028446.html?v1=568335752",
+   "price": 119.0,
+   "old": 179.0,
+   "disc": 34,
+   "comp": "Outer Shell: 61% cotton, 39% lyocell",
+   "reason": "натуральных волокон 61% — меньше 80%"
+  },
+  {
+   "name": "LEATHER TRAINERS",
+   "url": "https://www.zara.com/ge/en/leather-trainers-p12209820.html?v1=545422197",
+   "price": 119.0,
+   "old": 179.0,
+   "disc": 34,
+   "comp": "Upper: 100% cow leather; Lining: 100% polyester; Sole: 100% sbs; Insole: 100% polyester; Tongue: 100% cow leather",
+   "reason": "подкладка синтетическая"
+  },
+  {
+   "name": "CRACKLED TRAVEL BAG",
+   "url": "https://www.zara.com/ge/en/crackled-travel-bag-p13105820.html?v1=545461435",
+   "price": 119.0,
+   "old": 179.0,
+   "disc": 34,
+   "comp": "Outer Shell: 100% polyester, 100% polyurethane; Lining: 100% polyester",
+   "reason": "натуральных волокон 0% — меньше 80%"
+  },
+  {
+   "name": "LEATHER CROSSBODY BAG",
+   "url": "https://www.zara.com/ge/en/leather-crossbody-bag-p13523820.html?v1=549823890",
+   "price": 119.0,
+   "old": 179.0,
+   "disc": 34,
+   "comp": "Outer Shell: 100% pig leather; Lining: 100% polyester",
+   "reason": "подкладка синтетическая"
+  },
+  {
+   "name": "RETRO LEATHER TRAINERS",
+   "url": "https://www.zara.com/ge/en/retro-leather-trainers-p12301820.html?v1=545426133",
+   "price": 109.0,
+   "old": 179.0,
+   "disc": 39,
+   "comp": "Upper: 83% cow leather, 17% polyurethane; Lining: 80% polyester, 20% polyurethane; Sole: 100% sbs; Insole: 100% polyester; Tongue: 100% polyamide",
+   "reason": "подкладка синтетическая"
+  },
+  {
+   "name": "PLEATED STRAIGHT-LEG CHINO TROUSERS",
+   "url": "https://www.zara.com/ge/en/pleated-straight-leg-chino-trousers-p06887452.html?v1=545479700",
+   "price": 89.0,
+   "old": 159.0,
+   "disc": 44,
+   "comp": "Outer Shell: 51% lyocell, 49% cotton",
+   "reason": "натуральных волокон 49% — меньше 80%"
+  },
+  {
+   "name": "LYOCELL - WOOL HENLEY  T-SHIRT",
+   "url": "https://www.zara.com/ge/en/lyocell-wool-henley-t-shirt-p00722354.html?v1=596634028",
+   "price": 79.0,
+   "old": 129.0,
+   "disc": 39,
+   "comp": "Outer Shell: 70% lyocell, 30% wool",
+   "reason": "натуральных волокон 30% — меньше 80%"
+  },
+  {
+   "name": "RETRO-STYLE TRAINERS",
+   "url": "https://www.zara.com/ge/en/retro-style-trainers-p12288820.html?v1=548237559",
+   "price": 79.0,
+   "old": 119.0,
+   "disc": 34,
+   "comp": "Upper: 77% polyester, 13% elastane, 10% polyurethane; Lining: 46% cotton, 30% polyurethane, 24% polyester; Sole: 100% sbs; Insole: 86% polyamide, 14% elastane; Tongue: 86% polyester, 14% elastane",
+   "reason": "натуральных волокон 0% — меньше 80%"
+  },
+  {
+   "name": "STRIPED RELAXED FIT T-SHIRT",
+   "url": "https://www.zara.com/ge/en/striped-relaxed-fit-t-shirt-p04805339.html?v1=579727291",
+   "price": 65.0,
+   "old": 109.0,
+   "disc": 40,
+   "comp": "Outer Shell: 38% cotton, 36% linen, 26% polyester",
+   "reason": "натуральных волокон 74% — меньше 80%"
+  },
+  {
+   "name": "PIQUÉ TEXTURED BERET",
+   "url": "https://www.zara.com/ge/en/pique-textured-cap-p09065311.html?v1=565079435",
+   "price": 49.0,
+   "old": 79.0,
+   "disc": 38,
+   "comp": "Outer Shell: 46% cotton, 33% polyester, 18% viscose, 3% elastane; Lining: 100% cotton",
+   "reason": "натуральных волокон 46% — меньше 80%"
+  },
+  {
+   "name": "TEXTURED FLEECE BALACLAVA",
+   "url": "https://www.zara.com/ge/en/textured-fleece-balaclava-p05868314.html?v1=565703962",
+   "price": 29.0,
+   "old": 55.0,
+   "disc": 47,
+   "comp": "Outer Shell: 100% polyester",
+   "reason": "натуральных волокон 0% — меньше 80%"
+  },
+  {
+   "name": "HOUNDSTOOTH DOUBLE-BREASTED BLAZER",
+   "url": "https://www.zara.com/ge/en/houndstooth-double-breasted-blazer-p04683667.html?v1=577121680",
+   "price": 259.0,
+   "old": 429.0,
+   "disc": 40,
+   "comp": "Outer Shell: 34% polyester, 28% cotton, 22% acrylic, 14% wool, 2% other fibres; Lining: 100% polyester, 95% polyester, 5% elastane",
+   "reason": "натуральных волокон 42% — меньше 80%"
+  },
+  {
+   "name": "FLOCKED EFFECT TEXTURE JACKET",
+   "url": "https://www.zara.com/ge/en/flocked-relief-effect-jacket-p03833301.html?v1=567530970",
+   "price": 179.0,
+   "old": 299.0,
+   "disc": 40,
+   "comp": "Outer Shell: 100% polyester; Lining: 80% polyester, 20% cotton",
+   "reason": "натуральных волокон 0% — меньше 80%"
+  },
+  {
+   "name": "DOUBLE-BREASTED REGULAR FIT BLAZER",
+   "url": "https://www.zara.com/ge/en/regular-fit-double-breasted-buttoned-blazer-p06464277.html?v1=552249418",
+   "price": 259.0,
+   "old": 379.0,
+   "disc": 32,
+   "comp": "Outer Shell: 45% cotton, 33% polyester, 22% linen; Lining: 55% viscose, 45% polyester",
+   "reason": "натуральных волокон 67% — меньше 80%"
+  },
+  {
+   "name": "TEXTURED JACQUARD PADDED JACKET",
+   "url": "https://www.zara.com/ge/en/textured-jacquard-padded-jacket-p00732300.html?v1=578125229",
+   "price": 229.0,
+   "old": 329.0,
+   "disc": 30,
+   "comp": "Outer Shell: 46% polyester, 40% cotton, 9% lyocell, 5% viscose; Lining: 100% polyamide; Filling: 100% polyester",
+   "reason": "натуральных волокон 40% — меньше 80%"
+  },
+  {
+   "name": "COMFORT SUIT BLAZER",
+   "url": "https://www.zara.com/ge/en/comfort-suit-blazer-p04456999.html?v1=545486288",
+   "price": 199.0,
+   "old": 299.0,
+   "disc": 33,
+   "comp": "Outer Shell: 56% viscose, 37% polyester, 7% elastane; Lining: 100% polyester, 95% polyester, 5% elastane",
+   "reason": "натуральных волокон 0% — меньше 80%"
+  },
+  {
+   "name": "REGULAR FIT WOOL EFFECT 3/4 LENGTH COAT",
+   "url": "https://www.zara.com/ge/en/regular-fit-wool-effect-3-4-length-coat-p03286501.html?v1=549035865",
+   "price": 179.0,
+   "old": 259.0,
+   "disc": 31,
+   "comp": "Outer Shell: 70% polyester, 18% acrylic, 12% viscose; Lining: 100% polyester, 100% polyester",
+   "reason": "натуральных волокон 0% — меньше 80%"
+  },
+  {
+   "name": "REGULAR FIT WOOL BLEND SUIT BLAZER",
+   "url": "https://www.zara.com/ge/en/regular-fit-wool-blend-suit-blazer-p06564830.html?v1=549768724",
+   "price": 259.0,
+   "old": 429.0,
+   "disc": 40,
+   "comp": "Outer Shell: 65% wool, 25% polyester, 10% linen; Lining: 65% polyester, 35% cotton, 70% viscose, 30% polyester",
+   "reason": "натуральных волокон 75% — меньше 80%"
+  }
+ ],
  "log": [
-  "✓ md-suede-boot 600.0  размер: ",
+  "· therow-trousers None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
+  "· lp-trousers None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
+  "✓ cz-selvedge 149.0 259.0 размер: ",
+  "✓ md-relaxed-jeans 200.0 290.0 размер: ",
+  "✓ md-selvedge 280.0 470.0 размер: ",
+  "· levis-568 None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
+  "✓ apc-pns 609 861 размер: ",
+  "· ol-third-cut None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
+  "· acne-1996 None  acnestudios.com: 404",
+  "· uq-wide-jeans None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
+  "· levis-501 None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
+  "✓ md-linen-bermuda 160.0 290.0 размер: M",
+  "✓ ob-bulldog 963  размер: 38,40",
+  "· vilebrequin None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
+  "✓ md-suede-loafer 290.0 400.0 размер: 42,42,43,43",
+  "✓ md-leather-loafer 330.0 600.0 размер: 42,43",
+  "· cos-penny None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
+  "· bass-larson None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
+  "✓ cj-boston 2596  размер: 8,8.5",
+  "· gucci-horsebit None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
+  "· weston-180 None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
+  "· lp-summer-walk None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
+  "· prada-monolith None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
+  "✓ md-blucher 400.0 690.0 размер: 42,43",
+  "· cos-derby None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
+  "· paraboot-chambord None  kith.com: 404",
+  "· churchs-shannon None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
+  "✓ md-chelsea 470.0 690.0 размер: 42,43",
+  "· cos-chelsea None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
+  "· sl-wyatt None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
+  "✓ md-suede-boot 330.0 600.0 размер: ",
   "· redwing-ir None  www.toddsnyder.com: 403",
   "· clarks-desert None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
   "· cp-achilles None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
@@ -10348,16 +11985,16 @@
   "· asics-k14 None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
   "· birk-boston None  birkenstock.com: цены в разметке страницы нет",
   "✓ sebago-dock 546  размер: 9 908,9.5 908,10 908,10 908",
-  "✓ cz-laptop 259.0  размер: ",
-  "✓ md-tote 900.0  размер: ",
+  "✓ cz-laptop 159.0 259.0 размер: ",
+  "✓ md-tote 600.0 900.0 размер: ",
   "✓ cc-isar 1151  размер: Default Title",
   "· porter-tanker None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
   "· bv-arco None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
-  "✓ md-belt 230.0  размер: ",
+  "✓ md-belt 170.0 230.0 размер: ",
   "· mango-belt None  shop.mango.com: 429",
   "· andersons-woven None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
   "✓ seiko-srpd55 1135  размер: ",
-  "✓ timex-marlin 973  размер: Default Title",
+  "✓ timex-marlin 692 973 размер: Default Title",
   "· seiko-presage None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
   "· hamilton-quartz None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
   "· cartier-tank None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
@@ -10370,7 +12007,7 @@
   "✓ moscot-lemtosh 1103  размер: 44,46,49,52,44,46,49,52,44,46,49,52,44,46,49,52,44,46,49,52,44,46,49,44,46,49,44,46,49,52,44,46,49,52,44,46,49,44,46,49,44,46,49,44,46,49,44,46,49,44,46,49,52,44,46,49,52,44,46,49,44,46,49,44,46,49,52,44,46,49,44,46,49,52,44,46,49,44,46,49,52,44,46,49,44,46,49,44,46,49,44,46,49,44,46,49,44,46,49,44,46,49,44,46,49,44,46,49,44,44,46",
   "· gm-lang None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
   "✓ jmm-torino 4433  размер: ",
-  "✓ vitaly-integer 254 450 размер: 6.5in,7in,7.5in,8.5in,9in,8.5in",
+  "✓ vitaly-integer 254 450 размер: 6.5in,7in,7.5in,8in,8.5in,9in,6.5in,7.5in,8.5in,8.5in,9in",
   "· miansai-2mm None  www.toddsnyder.com: 403",
   "✓ miansai-4mm 641  размер: M,L",
   "· tomwood-cushion None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
@@ -10380,9 +12017,9 @@
   "· acne-face-beanie None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
   "· carhartt-watch-hat None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
   "· rl-cap None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
-  "✓ cz-wool-scarf 129.0  размер: ",
-  "✓ md-fringe-scarf 290.0  размер: 01",
-  "✓ md-cash-scarf 690.0  размер: 01",
+  "✓ cz-wool-scarf 89.0 129.0 размер: ",
+  "✓ md-fringe-scarf 160.0 290.0 размер: 01",
+  "✓ md-cash-scarf 370.0 690.0 размер: 01",
   "· cos-cash-scarf None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
   "✓ begg-arran 1215  размер: Default Title",
   "· lp-grande-unita None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
@@ -10394,85 +12031,85 @@
   "· hermes-calvi None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
   "· sl-wallet None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
   "· uq-boxers None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
-  "✓ cdlp-boxer 450  размер: XS,S,M,L,XXL / Black,XXXL / Black",
+  "✓ cdlp-boxer 450  размер: XS,S,L,XXL / Black,XXXL / Black",
   "✓ sunspel-boxer 544  размер: XS,S,M,L,XL,XXL",
   "· falke-airport None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
   "· pantherella None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
   "✓ bresciani 93  размер: 9 1 2,10,11,11 1 2,12,12 1 2,13,9 1 2,10,10 1 2,11,11 1 2,12,12 1 2,13",
   "· jazz-club None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
   "✓ ombre-leather 148  размер: 1.7 fl oz,0.34 fl oz,3.4 fl oz,5.0 fl oz",
-  "✓ run-zara 259.0  размер: ",
+  "✓ run-zara 199.0 259.0 размер: ",
   "✓ run-peg40 195  размер: ",
   "✓ run-peg41gtx 200  размер: ",
   "✓ shave-razor 55  размер: ",
   "✓ shave-blades 95  размер: ",
   "✓ shave-gel 24  размер: ",
-  "✓ z-trench 379.0  размер: S,M,L",
-  "✓ z-retro 179.0  размер: 42,43",
-  "✓ z-knit-blue 159.0  размер: M,L",
-  "✓ z-track 179.0  размер: S,M,L",
-  "✓ z-cap 69.0  размер: M",
+  "✓ z-trench 259.0 379.0 размер: S,M,L",
+  "✓ z-retro 119.0 179.0 размер: 42,43",
+  "✓ z-knit-blue 119.0 159.0 размер: M,L",
+  "✓ z-track 129.0 179.0 размер: S,M,L",
+  "✓ z-cap 49.0 69.0 размер: M",
   "✓ w1-jeans~alt 369  размер: ",
   "✓ w5-merino~alt 299  размер: ",
   "✓ z-retro~alt 279  размер: ",
-  "✓ w4-trousers~alt 299.0  размер: ",
+  "✓ w4-trousers~alt 199.0 299.0 размер: ",
   "✓ z-knit-blue~alt 249  размер: ",
   "✓ w5-polo-white~alt 299  размер: ",
   "✓ w5-sandals~alt 544  размер: ",
   "· sp00 None  reigningchamp.com: 404",
   "· sp01 None  reigningchamp.com: 404",
-  "✓ sp02 219.0  размер: S,M,L",
-  "✓ sp03 179.0  размер: S,M,L",
+  "✓ sp02 159.0 219.0 размер: ",
+  "✓ sp03 129.0 179.0 размер: S,M,L",
   "✓ sp04 449  размер: ",
-  "✓ sp05 179.0  размер: ",
-  "✓ sp06 179.0  размер: M,L",
+  "✓ sp05 129.0 179.0 размер: ",
+  "✓ sp06 129.0 179.0 размер: M,L",
   "✓ sp07 810  размер: Small / Navy / Standard,Medium / Navy / Standard,Large / Navy / Standard,Extra Large / Navy / Standard,XX Large / Navy / Standard",
   "✓ sp08 428  размер: Small / Black / Standard,Medium / Black / Standard,Large / Black / Standard,Extra Large / Black / Standard",
   "· sp09 None  Zara: не JSON (вероятно, защита от ботов)",
-  "✓ sp10 159.0  размер: M,L",
+  "✓ sp10 99.0 159.0 размер: M,L",
   "✓ sp11 578  размер: Small / Black / Standard,Medium / Black / Standard,Large / Black / Standard",
   "✓ sp12 864  размер: Small / Stone / Standard,Medium / Stone / Standard,Large / Stone / Standard,Extra Large / Stone / Standard,XX Large / Stone / Standard",
   "✓ sp14 969  размер: Small / Navy / Standard,Medium / Navy / Standard,Large / Navy / Standard,Extra Large / Navy / Standard,XX Large / Navy / Standard",
   "✓ sp15 969  размер: Small / Black / Standard,Medium / Black / Standard,Large / Black / Standard,Extra Large / Black / Standard",
-  "✓ sp16 129.0  размер: S,M,L",
+  "✓ sp16 99.0 129.0 размер: S,M,L",
   "✓ sp17 849  размер: ",
-  "✓ sp18 129.0  размер: M,L",
-  "✓ sp19 109.0  размер: S,M",
+  "✓ sp18 89.0 129.0 размер: M",
+  "✓ sp19 65.0 109.0 размер: S,M",
   "· sp20 None  reigningchamp.com: 404",
   "✓ sp21 399  размер: ",
-  "✓ sp22 109.0  размер: S,M,L",
+  "✓ sp22 65.0 109.0 размер: S,M,L",
   "✓ sp23 265  размер: XX Large / Heather Natural / Standard",
   "✓ sp24 428  размер: Small / Coffee / Standard,Medium / Coffee / Standard,Large / Coffee / Standard",
   "· sp25 None  Zara: не JSON (вероятно, защита от ботов)",
-  "✓ sp26 129.0  размер: S,M",
+  "✓ sp26 99.0 129.0 размер: ",
   "✓ sp27 1055  размер: Small / Heather Black / Standard,Medium / Heather Black / Standard,Large / Heather Black / Standard,Extra Large / Heather Black / Standard,XX Large / Heather Black / Standard",
   "✓ sp28 428  размер: ",
-  "✓ sp29 129.0  размер: M",
-  "✓ sp30 129.0  размер: M",
+  "✓ sp29 99.0 129.0 размер: M",
+  "✓ sp30 99.0 129.0 размер: M",
   "✓ sp31 428  размер: Small / Black / Standard,Medium / Black / Standard",
   "✓ sp32 109.0  размер: M",
   "✓ sp33 460  размер: Small / Black / Slim,Medium / Black / Slim,Large / Black / Slim,Extra Large / Black / Slim,XX Large / Black / Slim",
   "✓ sp34 396  размер: Small / Heather Natural / Slim,Medium / Heather Natural / Slim,Large / Heather Natural / Slim,Extra Large / Heather Natural / Slim,XX Large / Heather Natural / Slim",
-  "✓ sp35 179.0  размер: M",
+  "✓ sp35 129.0 179.0 размер: M",
   "✓ sp37 297  размер: ",
-  "✓ sp38 109.0  размер: M",
+  "✓ sp38 79.0 109.0 размер: ",
   "✓ sp39 244  размер: ",
   "✓ sp40 333  размер: ",
-  "✓ sp42 119.0 219.0 размер: ",
+  "✓ sp42 99.0 119.0 размер: ",
   "✓ sp43 219  размер: ",
   "· sp44 None  Магазин не отдаёт цены скриптам (защита от ботов): проверять вручную",
   "· sp45 None  Магазин не отдаёт цены скриптам (защита от ботов): проверять вручную",
   "· sp46 None  Zara: не JSON (вероятно, защита от ботов)",
-  "✓ sp47 149.0  размер: 42,43",
-  "✓ sp48 69.0  размер: M",
+  "✓ sp47 89.0 149.0 размер: 42",
+  "✓ sp48 49.0 69.0 размер: M",
   "✓ sp49 130  размер: O S",
   "✓ sp50 159  размер: ",
-  "✓ sp51 99.0  размер: ONE SIZE ONLY",
-  "✓ sp52 99.0  размер: ",
+  "✓ sp51 79.0 99.0 размер: ONE SIZE ONLY",
+  "✓ sp52 65.0 99.0 размер: ",
   "✓ sp53 549  размер: ",
   "✓ sp54 429  размер: ",
   "✓ sp55 589  размер: ",
-  "✓ sp56 219.0  размер: ",
+  "✓ sp56 129.0 219.0 размер: ",
   "✓ sp57 606  размер: M",
   "✓ sp58 565  размер: S,M",
   "✓ sp59 1004  размер: S,M,L",
@@ -10486,12 +12123,12 @@
   "✓ sp68 229  размер: ",
   "✓ sp69 399  размер: ",
   "✓ sp70 249  размер: ",
-  "✓ sp71 99.0  размер: S,M,L",
-  "✓ sp72 129.0  размер: M,L",
+  "✓ sp71 65.0 99.0 размер: S,M,L",
+  "✓ sp72 89.0 129.0 размер: M,L",
   "· sp73 None  reigningchamp.com: 404",
   "· sp74 None  reigningchamp.com: 404",
   "✓ sp75 492  размер: Small / Atlantic / Slim,Medium / Atlantic / Slim,Large / Atlantic / Slim,Extra Large / Atlantic / Slim",
-  "✓ sp76 969  размер: Medium / Navy / Relaxed,Large / Navy / Relaxed,Extra Large / Navy / Relaxed,XX Large / Navy / Relaxed",
+  "✓ sp76 969  размер: Large / Navy / Relaxed,Extra Large / Navy / Relaxed,XX Large / Navy / Relaxed",
   "✓ sp77 587  размер: Extra Small / Navy/Championship White / Standard,Small / Navy/Championship White / Standard,Medium / Navy/Championship White / Standard,Large / Navy/Championship White / Standard",
   "· sp78 None  Не читается сборщиком: проверять вручную",
   "✓ sp79 648  размер: S,M,L",
@@ -10499,98 +12136,49 @@
   "· sp83 None  reigningchamp.com: 404",
   "✓ sp84 265  размер: Small / Black / Standard,Medium / Black / Standard,Large / Black / Standard,Extra Large / Black / Standard",
   "✓ sp85 523  размер: S,M,L",
-  "✓ sp86 159.0  размер: L",
+  "✓ sp86 99.0 159.0 размер: M,L",
   "✓ sp87 359  размер: ",
-  "Zara: категорий для уценок — 64",
-  "  категория SALE /  / VIEW ALL / SWEATERS | CARDIGANS → 503",
-  "  категория SALE /  / VIEW ALL / HOODIES | SWEATSHIRTS → 503",
-  "  категория SALE /  / VIEW ALL / SHIRTS → 503",
-  "  категория SALE /  / VIEW ALL / T-SHIRTS → 503",
-  "  категория SALE /  / VIEW ALL / POLO SHIRTS → 503",
-  "  категория SALE /  / VIEW ALL / SHOES  | BAGS → 503",
-  "  категория SALE /  / JACKETS | COATS / VIEW ALL → 503",
-  "  категория SALE /  / JACKETS | COATS / COATS | TRENCH COATS → 503",
-  "  категория SALE /  / JACKETS | COATS / JACKETS → 503",
-  "  категория SALE /  / JACKETS | COATS / OVERSHIRTS → 503",
-  "  категория SALE /  / SWEATERS | CARDIGANS / VIEW ALL → 503",
-  "  категория SALE /  / SWEATERS | CARDIGANS / CARDIGANS → 503",
-  "  категория SALE /  / SWEATERS | CARDIGANS / POLO SHIRTS → 503",
-  "  категория SALE /  / HOODIES | SWEATSHIRTS / VIEW ALL → 503",
-  "  категория SALE /  / TROUSERS / VIEW ALL → 503",
-  "  категория SALE /  / JEANS / VIEW ALL → 503",
-  "  категория SALE /  / SHIRTS / VIEW ALL → 503",
-  "  категория SALE /  / LINEN / SHIRTS → 503",
-  "  категория SALE /  / LINEN / TROUSERS → 503",
-  "  категория SALE /  / OVERSHIRTS | BLAZERS / VIEW ALL → 503",
-  "  категория SALE /  / OVERSHIRTS | BLAZERS / OVERSHIRTS → 503",
-  "  категория SALE /  / OVERSHIRTS | BLAZERS / BLAZERS → 503",
-  "  категория SALE /  / T-SHIRTS / VIEW ALL → 503",
-  "  категория SALE /  / POLO SHIRTS / VIEW ALL → 503",
-  "  категория SALE /  / POLO SHIRTS / KNITWEAR → 503",
-  "  категория SALE /  / SUITS / VIEW ALL → 503",
-  "  категория SALE /  / SHOES / VIEW ALL → 503",
-  "  категория SALE /  / SHOES / BOOTS → 503",
-  "  категория SALE /  / SHOES / LOAFERS → 503",
-  "  категория SALE /  / SHOES / SHOES → 503",
-  "Zara: уценок от 30% — 2"
+  "Zara: категорий для уценок — 61",
+  "Zara: уценок от 30% — 1676"
  ],
  "weather": {
   "today": {
-   "date": "2026-12-16",
-   "weekday": "среда",
-   "wd": 2,
-   "tmax": 6.6,
-   "tmin": 0.3,
-   "feel_max": 3.2,
-   "feel_min": -2.6,
-   "eve": 4.8,
-   "eve_feel": -0.9,
-   "precip": 0.0,
-   "pop": 20,
-   "code": 45,
-   "sky": "туман",
-   "wind": 27.1,
-   "eff": 4.9,
-   "season": "win"
-  },
-  "tomorrow": {
    "date": "2026-12-17",
    "weekday": "четверг",
    "wd": 3,
-   "tmax": 4.0,
-   "tmin": 0.6,
-   "feel_max": -2.7,
-   "feel_min": -6.1,
-   "eve": 1.0,
-   "eve_feel": -5.5,
+   "tmax": 4.3,
+   "tmin": 0.9,
+   "feel_max": -3.5,
+   "feel_min": -5.6,
+   "eve": 1.2,
+   "eve_feel": -5.3,
    "precip": 0.0,
    "pop": 0,
    "code": 3,
    "sky": "пасмурно",
-   "wind": 40.6,
-   "eff": 0.6,
+   "wind": 39.8,
+   "eff": 0.4,
+   "season": "win"
+  },
+  "tomorrow": {
+   "date": "2026-12-18",
+   "weekday": "пятница",
+   "wd": 4,
+   "tmax": 4.4,
+   "tmin": -1.3,
+   "feel_max": -1.6,
+   "feel_min": -5.2,
+   "eve": 0.0,
+   "eve_feel": -3.7,
+   "precip": 0.0,
+   "pop": 0,
+   "code": 3,
+   "sky": "пасмурно",
+   "wind": 22.9,
+   "eff": 1.4,
    "season": "win"
   },
   "recent": [
-   {
-    "date": "2026-11-23",
-    "weekday": "понедельник",
-    "wd": 0,
-    "tmax": 12.6,
-    "tmin": 4.3,
-    "feel_max": 10.0,
-    "feel_min": 1.9,
-    "eve": 6.1,
-    "eve_feel": 4.2,
-    "precip": 0.0,
-    "pop": 0,
-    "code": 3,
-    "sky": "пасмурно",
-    "wind": 21.3,
-    "eff": 11.3,
-    "season": "cm",
-    "at": "19:41"
-   },
    {
     "date": "2026-11-24",
     "weekday": "вторник",
@@ -10970,6 +12558,25 @@
     "eff": 4.9,
     "season": "win",
     "at": "19:48"
+   },
+   {
+    "date": "2026-12-17",
+    "weekday": "четверг",
+    "wd": 3,
+    "tmax": 4.3,
+    "tmin": 0.9,
+    "feel_max": -3.5,
+    "feel_min": -5.6,
+    "eve": 1.2,
+    "eve_feel": -5.3,
+    "precip": 0.0,
+    "pop": 0,
+    "code": 3,
+    "sky": "пасмурно",
+    "wind": 39.8,
+    "eff": 0.4,
+    "season": "win",
+    "at": "15:27"
    }
   ]
  }
