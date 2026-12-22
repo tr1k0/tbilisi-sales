@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T16:36+04:00",
+ "updated": "2026-12-22T16:25+04:00",
  "sizes": "Размеры по портрету: верх S (свободный) / M (трикотаж) / L (slim, рубашки); Zara-этикетки 38–42 для брюк; пиджак EU 50–52 (плечи 48,5); низ M или 38/40, длину проверять; обувь EU 42–43 (стопа 25,5, широкая)",
  "plan": [
   {
@@ -25,11 +25,12 @@
     "48"
    ],
    "sizes_avail": [
-    "42",
-    "44",
+    "40",
     "48"
    ],
-   "mine": [],
+   "mine": [
+    "40"
+   ],
    "need_size": true,
    "comp": "Outer Shell: 100% cotton",
    "img": "assets/items/jeans.webp",
@@ -57,7 +58,8 @@
    ],
    "sizes_avail": [
     "S",
-    "XL"
+    "XL",
+    "XXL"
    ],
    "mine": [
     "S"
@@ -90,7 +92,8 @@
    "sizes_avail": [
     "M",
     "L",
-    "XL"
+    "XL",
+    "XXL"
    ],
    "mine": [
     "M",
@@ -237,6 +240,7 @@
     "44"
    ],
    "sizes_avail": [
+    "36",
     "38",
     "40",
     "42",
@@ -412,9 +416,12 @@
     "XXL"
    ],
    "sizes_avail": [
+    "M",
     "XL"
    ],
-   "mine": [],
+   "mine": [
+    "M"
+   ],
    "need_size": true,
    "comp": "Outer Shell: 55% linen, 45% cotton",
    "img": "assets/cat/cz-linen-cotton.webp",
@@ -441,13 +448,11 @@
    ],
    "sizes_avail": [
     "S",
-    "M",
-    "L"
+    "M"
    ],
    "mine": [
     "S",
-    "M",
-    "L"
+    "M"
    ],
    "need_size": true,
    "comp": "Outer Shell: 58% linen, 42% lyocell",
@@ -655,14 +660,11 @@
    ],
    "sizes_avail": [
     "S",
-    "M",
-    "L",
-    "XXL"
+    "M"
    ],
    "mine": [
     "S",
-    "M",
-    "L"
+    "M"
    ],
    "need_size": true,
    "comp": "Outer Shell: 100% cotton, 98% cotton, 2% elastane",
@@ -1157,8 +1159,12 @@
    "sizes_all": [
     "Default Title"
    ],
-   "sizes_avail": [],
-   "mine": [],
+   "sizes_avail": [
+    "Default Title"
+   ],
+   "mine": [
+    "Default Title"
+   ],
    "need_size": false,
    "comp": "",
    "img": "assets/prem/p-scarf.webp",
@@ -1207,8 +1213,12 @@
    "sizes_all": [
     "Default Title"
    ],
-   "sizes_avail": [],
-   "mine": [],
+   "sizes_avail": [
+    "Default Title"
+   ],
+   "mine": [
+    "Default Title"
+   ],
    "need_size": false,
    "comp": "",
    "img": "assets/prem/p-bb58-new.webp",
@@ -1422,13 +1432,16 @@
     "7.5",
     "8",
     "8.5",
+    "9",
     "9.5",
     "10",
+    "10.5",
     "12.5"
    ],
    "mine": [
     "8",
-    "8.5"
+    "8.5",
+    "9"
    ],
    "need_size": true,
    "comp": "",
@@ -1479,7 +1492,6 @@
    ],
    "sizes_avail": [
     "6.5",
-    "7",
     "7.5",
     "8",
     "8.5",
@@ -1546,12 +1558,14 @@
     "6",
     "8",
     "8.5",
+    "9",
     "9.5",
     "10.5"
    ],
    "mine": [
     "8",
-    "8.5"
+    "8.5",
+    "9"
    ],
    "need_size": true,
    "comp": "",
@@ -1750,8 +1764,14 @@
     "44",
     "45"
    ],
-   "sizes_avail": [],
-   "mine": [],
+   "sizes_avail": [
+    "40",
+    "42",
+    "44"
+   ],
+   "mine": [
+    "42"
+   ],
    "need_size": true,
    "comp": "Upper: 100% cow leather; Lining: 90% polyester, 10% elastane; Sole: 100% sbs; Insole: 65% cotton, 35% polyester; Tongue: 90% polyester, 10% elastane",
    "img": "assets/items/z-retro.webp",
@@ -1810,8 +1830,7 @@
    ],
    "sizes_avail": [
     "S",
-    "L",
-    "XL"
+    "L"
    ],
    "mine": [
     "S",
@@ -2141,7 +2160,9 @@
     "46",
     "47"
    ],
-   "sizes_avail": [],
+   "sizes_avail": [
+    "39"
+   ],
    "mine": [],
    "need_size": true,
    "comp": "Upper: 100% cow leather; Lining: 100% polyester; Sole: 100% polyurethane thermoplastic; Insole: 100% polyurethane",
@@ -2342,9 +2363,11 @@
     "XL"
    ],
    "sizes_avail": [
+    "M",
     "L"
    ],
    "mine": [
+    "M",
     "L"
    ],
    "need_size": true,
@@ -2625,9 +2648,15 @@
    "plan_price": 310,
    "size": "shoes",
    "group": "site",
-   "ok": false,
-   "err": "ssense.com: 404",
-   "img": "assets/moodi/af1.webp"
+   "ok": true,
+   "price": 265,
+   "price_foreign": 98.0,
+   "cur": "USD",
+   "old": null,
+   "need_size": false,
+   "in_stock": false,
+   "img": "assets/moodi/af1.webp",
+   "note": "Цена 98 USD пересчитана в ₾ с НДС 18% и сбором, без доставки · нет в наличии"
   },
   {
    "id": "m-ol-jacket",
@@ -2961,7 +2990,9 @@
     "L",
     "XL"
    ],
-   "sizes_avail": [],
+   "sizes_avail": [
+    "XL"
+   ],
    "mine": [],
    "need_size": true,
    "comp": "Outer Shell: 70% cotton, 30% wool",
@@ -2989,14 +3020,12 @@
     "46"
    ],
    "sizes_avail": [
-    "36",
-    "40",
+    "38",
     "42",
-    "44",
-    "46"
+    "44"
    ],
    "mine": [
-    "40"
+    "38"
    ],
    "need_size": true,
    "comp": "Outer Shell: 100% cotton",
@@ -3050,12 +3079,8 @@
    "sizes_all": [
     "ONE SIZE ONLY"
    ],
-   "sizes_avail": [
-    "ONE SIZE ONLY"
-   ],
-   "mine": [
-    "ONE SIZE ONLY"
-   ],
+   "sizes_avail": [],
+   "mine": [],
    "need_size": false,
    "comp": "Outer Shell: 100% cow leather; Lining: 100% polyester",
    "img": "assets/moodi/c-bag.webp",
@@ -3079,9 +3104,7 @@
     "L",
     "XL"
    ],
-   "sizes_avail": [
-    "XL"
-   ],
+   "sizes_avail": [],
    "mine": [],
    "need_size": true,
    "comp": "Outer Shell: 100% wool; Lining: 100% polyester",
@@ -3141,7 +3164,8 @@
    ],
    "sizes_avail": [
     "M",
-    "L"
+    "L",
+    "XL"
    ],
    "mine": [
     "M",
@@ -3296,8 +3320,7 @@
     "XXL"
    ],
    "sizes_avail": [
-    "M",
-    "XL"
+    "M"
    ],
    "mine": [
     "M"
@@ -3654,9 +3677,11 @@
     "XXL"
    ],
    "sizes_avail": [
+    "S",
     "L"
    ],
    "mine": [
+    "S",
     "L"
    ],
    "need_size": true,
@@ -4681,13 +4706,11 @@
     "XL"
    ],
    "sizes_avail": [
-    "S",
     "M",
     "L",
     "XL"
    ],
    "mine": [
-    "S",
     "M",
     "L"
    ],
@@ -4781,9 +4804,16 @@
     "XL"
    ],
    "sizes_avail": [
+    "S",
+    "M",
+    "L",
     "XL"
    ],
-   "mine": [],
+   "mine": [
+    "S",
+    "M",
+    "L"
+   ],
    "need_size": true,
    "comp": "Outer Shell: 100% cotton",
    "img": "assets/cat/cz-flannel.webp",
@@ -5358,8 +5388,7 @@
    ],
    "sizes_avail": [
     "38",
-    "40",
-    "42"
+    "40"
    ],
    "mine": [
     "38",
@@ -6070,7 +6099,7 @@
     "46"
    ],
    "sizes_avail": [
-    "41",
+    "40",
     "42",
     "43",
     "44"
@@ -7412,10 +7441,14 @@
     "24"
    ],
    "sizes_avail": [
-    "18"
+    "18",
+    "19",
+    "20"
    ],
    "mine": [
-    "18"
+    "18",
+    "19",
+    "20"
    ],
    "need_size": false,
    "comp": "",
@@ -7547,12 +7580,8 @@
    "sizes_all": [
     "01"
    ],
-   "sizes_avail": [
-    "01"
-   ],
-   "mine": [
-    "01"
-   ],
+   "sizes_avail": [],
+   "mine": [],
    "need_size": false,
    "comp": "100% cashmere",
    "img": "assets/cat/md-cash-scarf.webp",
@@ -8137,8 +8166,7 @@
    "sizes_avail": [
     "S",
     "M",
-    "L",
-    "XL"
+    "L"
    ],
    "mine": [
     "S",
@@ -8170,8 +8198,7 @@
    ],
    "sizes_avail": [
     "S",
-    "L",
-    "XL"
+    "L"
    ],
    "mine": [
     "S",
@@ -8602,10 +8629,12 @@
     "XL"
    ],
    "sizes_avail": [
-    "M"
+    "M",
+    "L"
    ],
    "mine": [
-    "M"
+    "M",
+    "L"
    ],
    "need_size": true,
    "comp": "Outer Shell: 100% cotton",
@@ -8632,13 +8661,11 @@
    ],
    "sizes_avail": [
     "S",
-    "M",
-    "L"
+    "M"
    ],
    "mine": [
     "S",
-    "M",
-    "L"
+    "M"
    ],
    "need_size": true,
    "comp": "Outer Shell: 70% cotton, 30% polyester, 96% cotton, 4% elastane",
@@ -8732,9 +8759,11 @@
     "XX Large / Heather Natural / Standard"
    ],
    "sizes_avail": [
+    "Large / Heather Natural / Standard",
     "XX Large / Heather Natural / Standard"
    ],
    "mine": [
+    "Large / Heather Natural / Standard",
     "XX Large / Heather Natural / Standard"
    ],
    "need_size": true,
@@ -8767,14 +8796,12 @@
    "sizes_avail": [
     "Small / Coffee / Standard",
     "Medium / Coffee / Standard",
-    "Large / Coffee / Standard",
-    "Extra Large / Coffee / Standard"
+    "Large / Coffee / Standard"
    ],
    "mine": [
     "Small / Coffee / Standard",
     "Medium / Coffee / Standard",
-    "Large / Coffee / Standard",
-    "Extra Large / Coffee / Standard"
+    "Large / Coffee / Standard"
    ],
    "need_size": true,
    "comp": "",
@@ -8812,10 +8839,15 @@
     "XL"
    ],
    "sizes_avail": [
-    "S"
+    "S",
+    "M",
+    "L",
+    "XL"
    ],
    "mine": [
-    "S"
+    "S",
+    "M",
+    "L"
    ],
    "need_size": true,
    "comp": "Outer Shell: 100% polyester; Lining: 100% polyamide; Filling: 100% polyester",
@@ -9126,7 +9158,6 @@
     "XL"
    ],
    "sizes_avail": [
-    "S",
     "M",
     "L",
     "XL"
@@ -9191,9 +9222,12 @@
     "XL"
    ],
    "sizes_avail": [
-    "S"
+    "S",
+    "M"
    ],
-   "mine": [],
+   "mine": [
+    "M"
+   ],
    "need_size": true,
    "comp": "Outer Shell: 100% cotton",
    "img": "assets/sport/02910d292c9f.webp",
@@ -9342,10 +9376,10 @@
    ],
    "sizes_avail": [
     "39",
+    "40",
     "41",
     "42",
-    "43",
-    "45"
+    "43"
    ],
    "mine": [
     "42",
@@ -9893,7 +9927,8 @@
    ],
    "sizes_avail": [
     "M",
-    "L"
+    "L",
+    "XL"
    ],
    "mine": [
     "M",
@@ -9992,12 +10027,14 @@
    "sizes_avail": [
     "Medium / Navy / Relaxed",
     "Large / Navy / Relaxed",
-    "Extra Large / Navy / Relaxed"
+    "Extra Large / Navy / Relaxed",
+    "XX Large / Navy / Relaxed"
    ],
    "mine": [
     "Medium / Navy / Relaxed",
     "Large / Navy / Relaxed",
-    "Extra Large / Navy / Relaxed"
+    "Extra Large / Navy / Relaxed",
+    "XX Large / Navy / Relaxed"
    ],
    "need_size": true,
    "comp": "",
@@ -10078,6 +10115,7 @@
     "XXL"
    ],
    "sizes_avail": [
+    "XS",
     "S",
     "M",
     "L",
@@ -10256,18 +10294,18 @@
  ],
  "markdowns": [
   {
-   "pid": "545453929",
-   "name": "REGULAR FIT DENIM BERMUDA SHORTS",
-   "url": "https://www.zara.com/ge/en/regular-fit-denim-bermuda-shorts-p00774400.html?v1=545453929",
-   "price": 59.0,
-   "old": 109.0,
-   "disc": 46,
-   "cat": "SALE",
-   "family": "BERMUDA",
-   "comp": "Outer Shell: 99% cotton, 1% elastane",
-   "natural": 99.0,
-   "img": "https://static.zara.net/assets/public/18af/bd32/dbe349de8230/88b3cd36d347/07223400427-e1/07223400427-e1.jpg?ts=1784737624723&w=750",
-   "color": "Mid-blue",
+   "pid": "555080346",
+   "name": "RELAXED FIT HERRINGBONE LINEN - WOOL SUIT TROUSERS",
+   "url": "https://www.zara.com/ge/en/relaxed-fit-linen---wool-herringbone-suit-trousers-p01013731.html?v1=555080346",
+   "price": 159.0,
+   "old": 299.0,
+   "disc": 47,
+   "cat": "SALE /  / LINEN / TROUSERS",
+   "family": "TROUSERS",
+   "comp": "Outer Shell: 54% linen, 46% wool; Lining: 55% viscose, 45% polyester",
+   "natural": 100.0,
+   "img": "https://static.zara.net/assets/public/2a20/3644/bbd34260877c/98360adce4de/01013731712-e1/01013731712-e1.jpg?ts=1779104790663&w=750",
+   "color": "Ecru",
    "mine": [
     "38",
     "40"
@@ -10278,29 +10316,29 @@
    "store": "Zara",
    "colors": [
     {
-     "color": "Mid-blue",
-     "url": "https://www.zara.com/ge/en/regular-fit-denim-bermuda-shorts-p00774400.html?v1=545453929",
-     "img": "https://static.zara.net/assets/public/18af/bd32/dbe349de8230/88b3cd36d347/07223400427-e1/07223400427-e1.jpg?ts=1784737624723&w=750",
+     "color": "Ecru",
+     "url": "https://www.zara.com/ge/en/relaxed-fit-linen---wool-herringbone-suit-trousers-p01013731.html?v1=555080346",
+     "img": "https://static.zara.net/assets/public/2a20/3644/bbd34260877c/98360adce4de/01013731712-e1/01013731712-e1.jpg?ts=1779104790663&w=750",
      "mine": [
       "38",
       "40"
      ],
-     "price": 59.0
+     "price": 159.0
     }
    ]
   },
   {
-   "pid": "545461715",
-   "name": "STRAIGHT-LEG DENIM BERMUDA SHORTS",
-   "url": "https://www.zara.com/ge/en/straight-leg-denim-bermuda-shorts-p08062408.html?v1=545461715",
+   "pid": "545453931",
+   "name": "REGULAR FIT DENIM BERMUDA SHORTS",
+   "url": "https://www.zara.com/ge/en/regular-fit-denim-bermuda-shorts-p00774400.html?v1=545453931",
    "price": 59.0,
    "old": 109.0,
    "disc": 46,
-   "cat": "SALE",
+   "cat": "SALE /  / VIEW ALL / TROUSERS | JEANS",
    "family": "BERMUDA",
-   "comp": "Outer Shell: 100% cotton",
-   "natural": 100.0,
-   "img": "https://static.zara.net/assets/public/87d3/372f/0075407f8e0c/bcdfba9b0ae2/01300408406-e1/01300408406-e1.jpg?ts=1783943439916&w=750",
+   "comp": "Outer Shell: 99% cotton, 1% elastane",
+   "natural": 99.0,
+   "img": "https://static.zara.net/assets/public/d686/d523/07e74ce19df1/e686d381c705/00774400406-e1/00774400406-e1.jpg?ts=1783940621076&w=750",
    "color": "Light blue",
    "mine": [
     "38",
@@ -10313,8 +10351,8 @@
    "colors": [
     {
      "color": "Light blue",
-     "url": "https://www.zara.com/ge/en/straight-leg-denim-bermuda-shorts-p08062408.html?v1=545461715",
-     "img": "https://static.zara.net/assets/public/87d3/372f/0075407f8e0c/bcdfba9b0ae2/01300408406-e1/01300408406-e1.jpg?ts=1783943439916&w=750",
+     "url": "https://www.zara.com/ge/en/regular-fit-denim-bermuda-shorts-p00774400.html?v1=545453931",
+     "img": "https://static.zara.net/assets/public/d686/d523/07e74ce19df1/e686d381c705/00774400406-e1/00774400406-e1.jpg?ts=1783940621076&w=750",
      "mine": [
       "38",
       "40"
@@ -10324,50 +10362,18 @@
    ]
   },
   {
-   "pid": "549535300",
-   "name": "100% LINEN REGULAR FIT TROUSERS",
-   "url": "https://www.zara.com/ge/en/100-linen-regular-fit-trousers-p03692310.html?v1=549535300",
-   "price": 119.0,
-   "old": 219.0,
+   "pid": "545461712",
+   "name": "STRAIGHT-LEG DENIM BERMUDA SHORTS",
+   "url": "https://www.zara.com/ge/en/straight-leg-denim-bermuda-shorts-p08062408.html?v1=545461712",
+   "price": 59.0,
+   "old": 109.0,
    "disc": 46,
-   "cat": "SALE /  / LINEN / TROUSERS",
-   "family": "TROUSERS",
-   "comp": "Outer Shell: 100% linen",
-   "natural": 100.0,
-   "img": "https://static.zara.net/assets/public/93b0/15bd/41c64cc5a360/56e9c8cab55a/03692310401-e1/03692310401-e1.jpg?ts=1785422487687&w=750",
-   "color": "Navy blue",
-   "mine": [
-    "M"
-   ],
-   "size_class": "bottom",
-   "verdict": "ok",
-   "reason": "",
-   "store": "Zara",
-   "colors": [
-    {
-     "color": "Navy blue",
-     "url": "https://www.zara.com/ge/en/100-linen-regular-fit-trousers-p03692310.html?v1=549535300",
-     "img": "https://static.zara.net/assets/public/93b0/15bd/41c64cc5a360/56e9c8cab55a/03692310401-e1/03692310401-e1.jpg?ts=1785422487687&w=750",
-     "mine": [
-      "M"
-     ],
-     "price": 119.0
-    }
-   ]
-  },
-  {
-   "pid": "558342563",
-   "name": "STRIPED PLEATED RELAXED FIT BERMUDA SHORTS",
-   "url": "https://www.zara.com/ge/en/striped-pleated-relaxed-fit-bermuda-shorts-p03991391.html?v1=558342563",
-   "price": 99.0,
-   "old": 179.0,
-   "disc": 45,
-   "cat": "SALE",
+   "cat": "SALE /  / VIEW ALL / TROUSERS | JEANS",
    "family": "BERMUDA",
    "comp": "Outer Shell: 100% cotton",
    "natural": 100.0,
-   "img": "https://static.zara.net/assets/public/934b/8777/ab91464d8ff9/ca75f75f20dd/03991391400-e1/03991391400-e1.jpg?ts=1785252441058&w=750",
-   "color": "Blue",
+   "img": "https://static.zara.net/assets/public/eec1/4992/03d2410dbf61/0c94f29ae678/01416408809-e1/01416408809-e1.jpg?ts=1783943443945&w=750",
+   "color": "Mid-grey",
    "mine": [
     "38",
     "40"
@@ -10378,33 +10384,33 @@
    "store": "Zara",
    "colors": [
     {
-     "color": "Blue",
-     "url": "https://www.zara.com/ge/en/striped-pleated-relaxed-fit-bermuda-shorts-p03991391.html?v1=558342563",
-     "img": "https://static.zara.net/assets/public/934b/8777/ab91464d8ff9/ca75f75f20dd/03991391400-e1/03991391400-e1.jpg?ts=1785252441058&w=750",
+     "color": "Mid-grey",
+     "url": "https://www.zara.com/ge/en/straight-leg-denim-bermuda-shorts-p08062408.html?v1=545461712",
+     "img": "https://static.zara.net/assets/public/eec1/4992/03d2410dbf61/0c94f29ae678/01416408809-e1/01416408809-e1.jpg?ts=1783943443945&w=750",
      "mine": [
       "38",
       "40"
      ],
-     "price": 99.0
+     "price": 59.0
     }
    ]
   },
   {
-   "pid": "596550302",
-   "name": "RIBBED V-NECK HENLEY T-SHIRT",
-   "url": "https://www.zara.com/ge/en/ribbed-v-neck-henley-t-shirt-p04087397.html?v1=596550302",
-   "price": 65.0,
-   "old": 109.0,
-   "disc": 40,
-   "cat": "SALE /  / T-SHIRTS / VIEW ALL",
-   "family": "POLO SHIRT",
-   "comp": "Outer Shell: 95% cotton, 5% elastane",
-   "natural": 95.0,
-   "img": "https://static.zara.net/assets/public/36f8/0547/152d4bee958b/be6aeb4d61df/04087397800-e1/04087397800-e1.jpg?ts=1793189987114&w=750",
-   "color": "Black",
+   "pid": "550857169",
+   "name": "CABLE KNIT POLO SHIRT",
+   "url": "https://www.zara.com/ge/en/cable-knit-polo-shirt-p06771302.html?v1=550857169",
+   "price": 89.0,
+   "old": 159.0,
+   "disc": 44,
+   "cat": "SALE /  / POLO SHIRTS / KNITWEAR",
+   "family": "SWEATER",
+   "comp": "Outer Shell: 100% cotton",
+   "natural": 100.0,
+   "img": "https://static.zara.net/assets/public/45a2/c601/f3f54d5bae00/c4d632bbf7fd/06771302300-e1/06771302300-e1.jpg?ts=1786360499723&w=750",
+   "color": "Yellow",
    "mine": [
     "L",
-    "S"
+    "M"
    ],
    "size_class": "top",
    "verdict": "ok",
@@ -10412,30 +10418,30 @@
    "store": "Zara",
    "colors": [
     {
-     "color": "Black",
-     "url": "https://www.zara.com/ge/en/ribbed-v-neck-henley-t-shirt-p04087397.html?v1=596550302",
-     "img": "https://static.zara.net/assets/public/36f8/0547/152d4bee958b/be6aeb4d61df/04087397800-e1/04087397800-e1.jpg?ts=1793189987114&w=750",
+     "color": "Yellow",
+     "url": "https://www.zara.com/ge/en/cable-knit-polo-shirt-p06771302.html?v1=550857169",
+     "img": "https://static.zara.net/assets/public/45a2/c601/f3f54d5bae00/c4d632bbf7fd/06771302300-e1/06771302300-e1.jpg?ts=1786360499723&w=750",
      "mine": [
-      "S",
+      "M",
       "L"
      ],
-     "price": 65.0
+     "price": 89.0
     }
    ]
   },
   {
-   "pid": "555419967",
-   "name": "COTTON-BLEND TEXTURED JACKET",
-   "url": "https://www.zara.com/ge/en/cotton-blend-textured-jacket-p01437321.html?v1=555419967",
-   "price": 179.0,
-   "old": 299.0,
-   "disc": 40,
-   "cat": "SALE /  / JACKETS | COATS / JACKETS",
-   "family": "WIND-JACKET",
-   "comp": "Outer Shell: 90% cotton, 10% wool; Lining: 65% polyester, 35% cotton, 100% polyester",
+   "pid": "555071584",
+   "name": "STRIPED COTTON/LINEN JUMPER",
+   "url": "https://www.zara.com/ge/en/striped-cotton---linen-sweater-p02142434.html?v1=555071584",
+   "price": 129.0,
+   "old": 219.0,
+   "disc": 41,
+   "cat": "SALE /  / SWEATERS | CARDIGANS / VIEW ALL",
+   "family": "SWEATER",
+   "comp": "Outer Shell: 70% cotton, 30% linen",
    "natural": 100.0,
-   "img": "https://static.zara.net/assets/public/92f2/6525/197d4083b00a/f76b1e0a4a23/01437321800-e1/01437321800-e1.jpg?ts=1788354546875&w=750",
-   "color": "Black",
+   "img": "https://static.zara.net/assets/public/baec/5767/2f874042822c/8f03bf471765/02142434120-e1/02142434120-e1.jpg?ts=1779118277986&w=750",
+   "color": "Greens",
    "mine": [
     "L",
     "M",
@@ -10447,11 +10453,56 @@
    "store": "Zara",
    "colors": [
     {
-     "color": "Black",
-     "url": "https://www.zara.com/ge/en/cotton-blend-textured-jacket-p01437321.html?v1=555419967",
-     "img": "https://static.zara.net/assets/public/92f2/6525/197d4083b00a/f76b1e0a4a23/01437321800-e1/01437321800-e1.jpg?ts=1788354546875&w=750",
+     "color": "Greens",
+     "url": "https://www.zara.com/ge/en/striped-cotton---linen-sweater-p02142434.html?v1=555071584",
+     "img": "https://static.zara.net/assets/public/baec/5767/2f874042822c/8f03bf471765/02142434120-e1/02142434120-e1.jpg?ts=1779118277986&w=750",
      "mine": [
       "S",
+      "M",
+      "L"
+     ],
+     "price": 129.0
+    },
+    {
+     "color": "Reds",
+     "url": "https://www.zara.com/ge/en/striped-cotton---linen-sweater-p02142434.html?v1=555071583",
+     "img": "https://static.zara.net/assets/public/2044/9533/d2344e03a7ff/42db1aaf0241/02142434114-e1/02142434114-e1.jpg?ts=1779118276958&w=750",
+     "mine": [
+      "S",
+      "M",
+      "L"
+     ],
+     "price": 129.0
+    }
+   ]
+  },
+  {
+   "pid": "545446823",
+   "name": "100% SILK LIGHTWEIGHT JUMPER AARON LEVINE X ZARA",
+   "url": "https://www.zara.com/ge/en/aaron-levine-x-zara-100-silk-lightweight-jumper-p00077419.html?v1=545446823",
+   "price": 179.0,
+   "old": 299.0,
+   "disc": 40,
+   "cat": "SALE /  / SWEATERS | CARDIGANS / VIEW ALL",
+   "family": "SWEATER",
+   "comp": "Outer Shell: 100% silk (mulberry)",
+   "natural": 100.0,
+   "img": "https://static.zara.net/assets/public/6963/24c6/9fe44abe8913/797dcd3e8c31/00077419717-e1/00077419717-e1.jpg?ts=1784106350737&w=750",
+   "color": "Chocolate",
+   "mine": [
+    "L",
+    "M"
+   ],
+   "size_class": "top",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Chocolate",
+     "url": "https://www.zara.com/ge/en/aaron-levine-x-zara-100-silk-lightweight-jumper-p00077419.html?v1=545446823",
+     "img": "https://static.zara.net/assets/public/6963/24c6/9fe44abe8913/797dcd3e8c31/00077419717-e1/00077419717-e1.jpg?ts=1784106350737&w=750",
+     "mine": [
       "M",
       "L"
      ],
@@ -10460,45 +10511,9 @@
    ]
   },
   {
-   "pid": "554659836",
-   "name": "RIBBED HENLEY T-SHIRT",
-   "url": "https://www.zara.com/ge/en/ribbed-henley-t-shirt-p06462420.html?v1=554659836",
-   "price": 65.0,
-   "old": 109.0,
-   "disc": 40,
-   "cat": "SALE /  / T-SHIRTS / VIEW ALL",
-   "family": "POLO SHIRT",
-   "comp": "Outer Shell: 50% cotton, 50% polyester, 50% polyester, 49% cotton, 1% elastane",
-   "natural": 99.0,
-   "img": "https://static.zara.net/assets/public/4093/79c7/e13c40ac8b6b/c06a6567a356/06462420505-e1/06462420505-e1.jpg?ts=1786354394342&w=750",
-   "color": "Khaki",
-   "mine": [
-    "L",
-    "M",
-    "S"
-   ],
-   "size_class": "top",
-   "verdict": "ok",
-   "reason": "",
-   "store": "Zara",
-   "colors": [
-    {
-     "color": "Khaki",
-     "url": "https://www.zara.com/ge/en/ribbed-henley-t-shirt-p06462420.html?v1=554659836",
-     "img": "https://static.zara.net/assets/public/4093/79c7/e13c40ac8b6b/c06a6567a356/06462420505-e1/06462420505-e1.jpg?ts=1786354394342&w=750",
-     "mine": [
-      "S",
-      "M",
-      "L"
-     ],
-     "price": 65.0
-    }
-   ]
-  },
-  {
-   "pid": "547825934",
-   "name": "REGULAR FIT WASHED PIQUÉ POLO SHIRT",
-   "url": "https://www.zara.com/ge/en/washed-pique-regular-fit-polo-shirt-p04087315.html?v1=547825934",
+   "pid": "553971981",
+   "name": "WASHED REGULAR FIT PIQUÉ POLO SHIRT",
+   "url": "https://www.zara.com/ge/en/washed-regular-fit-pique-polo-shirt-p04087343.html?v1=553971981",
    "price": 65.0,
    "old": 109.0,
    "disc": 40,
@@ -10506,8 +10521,8 @@
    "family": "POLO SHIRT",
    "comp": "Outer Shell: 100% cotton",
    "natural": 100.0,
-   "img": "https://static.zara.net/assets/public/c7df/0fc8/24134b38b2f3/a4f1ce4c5898/04087315486-e1/04087315486-e1.jpg?ts=1784717720377&w=750",
-   "color": "Bright turquoise",
+   "img": "https://static.zara.net/assets/public/9a03/c1ec/902647948ca7/1a32cc145dec/04087343628-e1/04087343628-e1.jpg?ts=1785755566096&w=750",
+   "color": "Violet",
    "mine": [
     "L",
     "M",
@@ -10519,9 +10534,9 @@
    "store": "Zara",
    "colors": [
     {
-     "color": "Bright turquoise",
-     "url": "https://www.zara.com/ge/en/washed-pique-regular-fit-polo-shirt-p04087315.html?v1=547825934",
-     "img": "https://static.zara.net/assets/public/c7df/0fc8/24134b38b2f3/a4f1ce4c5898/04087315486-e1/04087315486-e1.jpg?ts=1784717720377&w=750",
+     "color": "Violet",
+     "url": "https://www.zara.com/ge/en/washed-regular-fit-pique-polo-shirt-p04087343.html?v1=553971981",
+     "img": "https://static.zara.net/assets/public/9a03/c1ec/902647948ca7/1a32cc145dec/04087343628-e1/04087343628-e1.jpg?ts=1785755566096&w=750",
      "mine": [
       "S",
       "M",
@@ -10532,445 +10547,17 @@
    ]
   },
   {
-   "pid": "580698019",
-   "name": "EDWARD SCISSORHANDS STRIPED SLEEVE T-SHIRT",
-   "url": "https://www.zara.com/ge/en/edward-scissorhands--20th-century-studios-striped-sleeve-t-shirt-p05644349.html?v1=580698019",
-   "price": 79.0,
-   "old": 129.0,
-   "disc": 39,
-   "cat": "SALE /  / T-SHIRTS / VIEW ALL",
-   "family": "T-SHIRT",
-   "comp": "Outer Shell: 100% cotton, 53% polyester, 47% cotton",
-   "natural": 147.0,
-   "img": "https://static.zara.net/assets/public/2ab6/ba56/e96a43a6a34e/2573f4a1eeb9/05644349922-e1/05644349922-e1.jpg?ts=1792062262742&w=750",
-   "color": "Dark grey",
-   "mine": [
-    "L",
-    "M",
-    "S"
-   ],
-   "size_class": "top",
-   "verdict": "ok",
-   "reason": "",
-   "store": "Zara",
-   "colors": [
-    {
-     "color": "Dark grey",
-     "url": "https://www.zara.com/ge/en/edward-scissorhands--20th-century-studios-striped-sleeve-t-shirt-p05644349.html?v1=580698019",
-     "img": "https://static.zara.net/assets/public/2ab6/ba56/e96a43a6a34e/2573f4a1eeb9/05644349922-e1/05644349922-e1.jpg?ts=1792062262742&w=750",
-     "mine": [
-      "S",
-      "M",
-      "L"
-     ],
-     "price": 79.0
-    }
-   ]
-  },
-  {
-   "pid": "573527364",
-   "name": "LAYERED EFFECT SLEEVE T-SHIRT",
-   "url": "https://www.zara.com/ge/en/layered-effect-sleeve-t-shirt-p05644335.html?v1=573527364",
-   "price": 79.0,
-   "old": 129.0,
-   "disc": 39,
-   "cat": "SALE /  / T-SHIRTS / VIEW ALL",
-   "family": "T-SHIRT",
-   "comp": "Outer Shell: 100% cotton",
-   "natural": 100.0,
-   "img": "https://static.zara.net/assets/public/9ee1/ccf1/04424f52a932/0e2218b67d4b/05644335250-e1/05644335250-e1.jpg?ts=1787830693986&w=750",
-   "color": "White",
-   "mine": [
-    "L",
-    "M",
-    "S"
-   ],
-   "size_class": "top",
-   "verdict": "ok",
-   "reason": "",
-   "store": "Zara",
-   "colors": [
-    {
-     "color": "White",
-     "url": "https://www.zara.com/ge/en/layered-effect-sleeve-t-shirt-p05644335.html?v1=573527364",
-     "img": "https://static.zara.net/assets/public/9ee1/ccf1/04424f52a932/0e2218b67d4b/05644335250-e1/05644335250-e1.jpg?ts=1787830693986&w=750",
-     "mine": [
-      "S",
-      "M",
-      "L"
-     ],
-     "price": 79.0
-    }
-   ]
-  },
-  {
-   "pid": "549823887",
-   "name": "RELAXED FIT POCKET SHIRT",
-   "url": "https://www.zara.com/ge/en/relaxed-fit-shirt-with-pockets-p02634310.html?v1=549823887",
-   "price": 99.0,
-   "old": 159.0,
-   "disc": 38,
-   "cat": "SALE /  / SHIRTS / VIEW ALL",
-   "family": "SHIRT",
-   "comp": "Outer Shell: 100% cotton",
-   "natural": 100.0,
-   "img": "https://static.zara.net/assets/public/f4fb/4dac/7b9c437b82e9/dce6b0f797fb/02634310712-e1/02634310712-e1.jpg?ts=1787567782427&w=750",
-   "color": "Ecru",
-   "mine": [
-    "L",
-    "M",
-    "S"
-   ],
-   "size_class": "top",
-   "verdict": "ok",
-   "reason": "",
-   "store": "Zara",
-   "colors": [
-    {
-     "color": "Ecru",
-     "url": "https://www.zara.com/ge/en/relaxed-fit-shirt-with-pockets-p02634310.html?v1=549823887",
-     "img": "https://static.zara.net/assets/public/f4fb/4dac/7b9c437b82e9/dce6b0f797fb/02634310712-e1/02634310712-e1.jpg?ts=1787567782427&w=750",
-     "mine": [
-      "S",
-      "M",
-      "L"
-     ],
-     "price": 99.0
-    }
-   ]
-  },
-  {
-   "pid": "554990714",
-   "name": "COLOUR BLOCK TANK TOP",
-   "url": "https://www.zara.com/ge/en/colour-block-tank-top-p03665350.html?v1=554990714",
-   "price": 49.0,
-   "old": 79.0,
-   "disc": 38,
-   "cat": "SALE /  / T-SHIRTS / VIEW ALL",
-   "family": "T-SHIRT",
-   "comp": "Outer Shell: 100% cotton",
-   "natural": 100.0,
-   "img": "https://static.zara.net/assets/public/9e18/6bef/b41f41829f65/1a488b83c936/03665350250-e1/03665350250-e1.jpg?ts=1786978425503&w=750",
-   "color": "White",
-   "mine": [
-    "L",
-    "M",
-    "S"
-   ],
-   "size_class": "top",
-   "verdict": "ok",
-   "reason": "",
-   "store": "Zara",
-   "colors": [
-    {
-     "color": "White",
-     "url": "https://www.zara.com/ge/en/colour-block-tank-top-p03665350.html?v1=554990714",
-     "img": "https://static.zara.net/assets/public/9e18/6bef/b41f41829f65/1a488b83c936/03665350250-e1/03665350250-e1.jpg?ts=1786978425503&w=750",
-     "mine": [
-      "S",
-      "M",
-      "L"
-     ],
-     "price": 49.0
-    }
-   ]
-  },
-  {
-   "pid": "551645037",
-   "name": "REGULAR FIT CORDUROY BERMUDA SHORTS",
-   "url": "https://www.zara.com/ge/en/regular-fit-corduroy-bermuda-shorts-p04514403.html?v1=551645037",
-   "price": 99.0,
-   "old": 159.0,
-   "disc": 38,
-   "cat": "SALE",
-   "family": "BERMUDA",
-   "comp": "Outer Shell: 100% cotton",
-   "natural": 100.0,
-   "img": "https://static.zara.net/assets/public/dbc4/d739/4fc44e25a3f1/33eda6bc0d17/04514403712-e1/04514403712-e1.jpg?ts=1783606207660&w=750",
-   "color": "Ecru",
-   "mine": [
-    "38",
-    "40"
-   ],
-   "size_class": "bottom",
-   "verdict": "ok",
-   "reason": "",
-   "store": "Zara",
-   "colors": [
-    {
-     "color": "Ecru",
-     "url": "https://www.zara.com/ge/en/regular-fit-corduroy-bermuda-shorts-p04514403.html?v1=551645037",
-     "img": "https://static.zara.net/assets/public/dbc4/d739/4fc44e25a3f1/33eda6bc0d17/04514403712-e1/04514403712-e1.jpg?ts=1783606207660&w=750",
-     "mine": [
-      "38",
-      "40"
-     ],
-     "price": 99.0
-    }
-   ]
-  },
-  {
-   "pid": "545461286",
-   "name": "100% LINEN RELAXED FIT SHIRT",
-   "url": "https://www.zara.com/ge/en/100-linen-relaxed-fit-shirt-p05070904.html?v1=545461286",
-   "price": 99.0,
-   "old": 159.0,
-   "disc": 38,
-   "cat": "SALE /  / LINEN / SHIRTS",
-   "family": "SHIRT",
-   "comp": "Outer Shell: 100% linen",
-   "natural": 100.0,
-   "img": "https://static.zara.net/assets/public/ad88/e9c6/4da941ab8494/70d752d46f99/05070904737-e1/05070904737-e1.jpg?ts=1783949218943&w=750",
-   "color": "Brown / Taupe",
-   "mine": [
-    "M",
-    "S"
-   ],
-   "size_class": "top",
-   "verdict": "ok",
-   "reason": "",
-   "store": "Zara",
-   "colors": [
-    {
-     "color": "Brown / Taupe",
-     "url": "https://www.zara.com/ge/en/100-linen-relaxed-fit-shirt-p05070904.html?v1=545461286",
-     "img": "https://static.zara.net/assets/public/ad88/e9c6/4da941ab8494/70d752d46f99/05070904737-e1/05070904737-e1.jpg?ts=1783949218943&w=750",
-     "mine": [
-      "S",
-      "M"
-     ],
-     "price": 99.0
-    }
-   ]
-  },
-  {
-   "pid": "545474970",
-   "name": "RELAXED FIT SHIRT WITH FROG FASTENING",
-   "url": "https://www.zara.com/ge/en/relaxed-fit-shirt-with-frog-fastening-p01195487.html?v1=545474970",
-   "price": 99.0,
-   "old": 159.0,
-   "disc": 38,
-   "cat": "SALE /  / SHIRTS / VIEW ALL",
-   "family": "SHIRT",
-   "comp": "Outer Shell: 99% cotton, 1% elastane",
-   "natural": 99.0,
-   "img": "https://static.zara.net/assets/public/015c/4012/b5664a4393f4/2f7156a27ce8/01195487401-e1/01195487401-e1.jpg?ts=1784546382277&w=750",
-   "color": "Navy blue",
-   "mine": [
-    "L",
-    "M",
-    "S"
-   ],
-   "size_class": "top",
-   "verdict": "ok",
-   "reason": "",
-   "store": "Zara",
-   "colors": [
-    {
-     "color": "Navy blue",
-     "url": "https://www.zara.com/ge/en/relaxed-fit-shirt-with-frog-fastening-p01195487.html?v1=545474970",
-     "img": "https://static.zara.net/assets/public/015c/4012/b5664a4393f4/2f7156a27ce8/01195487401-e1/01195487401-e1.jpg?ts=1784546382277&w=750",
-     "mine": [
-      "S",
-      "M",
-      "L"
-     ],
-     "price": 99.0
-    }
-   ]
-  },
-  {
-   "pid": "555071455",
-   "name": "WASHED WAFFLE-KNIT T-SHIRT",
-   "url": "https://www.zara.com/ge/en/washed-waffle-knit-t-shirt-p03443430.html?v1=555071455",
-   "price": 49.0,
-   "old": 79.0,
-   "disc": 38,
-   "cat": "SALE /  / T-SHIRTS / VIEW ALL",
-   "family": "T-SHIRT",
-   "comp": "Outer Shell: 100% cotton",
-   "natural": 100.0,
-   "img": "https://static.zara.net/assets/public/f17c/add8/25084af8b0e9/e27ad7bfa5b2/03443430400-e1/03443430400-e1.jpg?ts=1783938854283&w=750",
-   "color": "Blue",
-   "mine": [
-    "L",
-    "M",
-    "S"
-   ],
-   "size_class": "top",
-   "verdict": "ok",
-   "reason": "",
-   "store": "Zara",
-   "colors": [
-    {
-     "color": "Blue",
-     "url": "https://www.zara.com/ge/en/washed-waffle-knit-t-shirt-p03443430.html?v1=555071455",
-     "img": "https://static.zara.net/assets/public/f17c/add8/25084af8b0e9/e27ad7bfa5b2/03443430400-e1/03443430400-e1.jpg?ts=1783938854283&w=750",
-     "mine": [
-      "S",
-      "M",
-      "L"
-     ],
-     "price": 49.0
-    }
-   ]
-  },
-  {
-   "pid": "575061720",
-   "name": "REGULAR FIT T-SHIRT",
-   "url": "https://www.zara.com/ge/en/regular-fit-t-shirt-p01887390.html?v1=575061720",
-   "price": 49.0,
-   "old": 79.0,
-   "disc": 38,
-   "cat": "SALE /  / T-SHIRTS / VIEW ALL",
-   "family": "T-SHIRT",
-   "comp": "Outer Shell: 90% cotton, 10% viscose",
-   "natural": 90.0,
-   "img": "https://static.zara.net/assets/public/b405/3afb/01c7470aae92/201a91fddc95/01887390803-e1/01887390803-e1.jpg?ts=1789042719076&w=750",
-   "color": "Grey marl",
-   "mine": [
-    "L",
-    "M",
-    "S"
-   ],
-   "size_class": "top",
-   "verdict": "ok",
-   "reason": "",
-   "store": "Zara",
-   "colors": [
-    {
-     "color": "Grey marl",
-     "url": "https://www.zara.com/ge/en/regular-fit-t-shirt-p01887390.html?v1=575061720",
-     "img": "https://static.zara.net/assets/public/b405/3afb/01c7470aae92/201a91fddc95/01887390803-e1/01887390803-e1.jpg?ts=1789042719076&w=750",
-     "mine": [
-      "S",
-      "M",
-      "L"
-     ],
-     "price": 49.0
-    }
-   ]
-  },
-  {
-   "pid": "557781559",
-   "name": "HEAVYWEIGHT SHORT SLEEVE T-SHIRT",
-   "url": "https://www.zara.com/ge/en/heavyweight-short-sleeve-t-shirt-p00761323.html?v1=557781559",
-   "price": 49.0,
-   "old": 79.0,
-   "disc": 38,
-   "cat": "SALE /  / T-SHIRTS / VIEW ALL",
-   "family": "T-SHIRT",
-   "comp": "Outer Shell: 100% cotton",
-   "natural": 100.0,
-   "img": "https://static.zara.net/assets/public/f0eb/5db7/5cfd42d889ea/50c95b1f9d87/04087522537-e1/04087522537-e1.jpg?ts=1787148983342&w=750",
-   "color": "Mint",
-   "mine": [
-    "L",
-    "M",
-    "S"
-   ],
-   "size_class": "top",
-   "verdict": "ok",
-   "reason": "",
-   "store": "Zara",
-   "colors": [
-    {
-     "color": "Mint",
-     "url": "https://www.zara.com/ge/en/heavyweight-short-sleeve-t-shirt-p00761323.html?v1=557781559",
-     "img": "https://static.zara.net/assets/public/f0eb/5db7/5cfd42d889ea/50c95b1f9d87/04087522537-e1/04087522537-e1.jpg?ts=1787148983342&w=750",
-     "mine": [
-      "S",
-      "M",
-      "L"
-     ],
-     "price": 49.0
-    }
-   ]
-  },
-  {
-   "pid": "545490635",
-   "name": "STRIPED REGULAR FIT T-SHIRT",
-   "url": "https://www.zara.com/ge/en/striped-regular-fit-t-shirt-p01887325.html?v1=545490635",
-   "price": 49.0,
-   "old": 79.0,
-   "disc": 38,
-   "cat": "SALE /  / T-SHIRTS / VIEW ALL",
-   "family": "T-SHIRT",
-   "comp": "Outer Shell: 100% cotton",
-   "natural": 100.0,
-   "img": "https://static.zara.net/assets/public/5e75/9cb1/99344efead85/3df7b18d1af2/01887325400-e1/01887325400-e1.jpg?ts=1784737393185&w=750",
-   "color": "Blue",
-   "mine": [
-    "L",
-    "M",
-    "S"
-   ],
-   "size_class": "top",
-   "verdict": "ok",
-   "reason": "",
-   "store": "Zara",
-   "colors": [
-    {
-     "color": "Blue",
-     "url": "https://www.zara.com/ge/en/striped-regular-fit-t-shirt-p01887325.html?v1=545490635",
-     "img": "https://static.zara.net/assets/public/5e75/9cb1/99344efead85/3df7b18d1af2/01887325400-e1/01887325400-e1.jpg?ts=1784737393185&w=750",
-     "mine": [
-      "S",
-      "M",
-      "L"
-     ],
-     "price": 49.0
-    }
-   ]
-  },
-  {
-   "pid": "561615146",
-   "name": "RELAXED FIT POCKET SHIRT",
-   "url": "https://www.zara.com/ge/en/relaxed-fit-pocket-shirt-p04391804.html?v1=561615146",
-   "price": 119.0,
-   "old": 179.0,
-   "disc": 34,
-   "cat": "SALE /  / SHIRTS / VIEW ALL",
-   "family": "SHIRT",
-   "comp": "Outer Shell: 100% cotton",
-   "natural": 100.0,
-   "img": "https://static.zara.net/assets/public/0a9c/217a/9db04696bc82/e2b3399af674/04391804250-e1/04391804250-e1.jpg?ts=1789996353174&w=750",
-   "color": "White",
-   "mine": [
-    "L",
-    "M",
-    "S"
-   ],
-   "size_class": "top",
-   "verdict": "ok",
-   "reason": "",
-   "store": "Zara",
-   "colors": [
-    {
-     "color": "White",
-     "url": "https://www.zara.com/ge/en/relaxed-fit-pocket-shirt-p04391804.html?v1=561615146",
-     "img": "https://static.zara.net/assets/public/0a9c/217a/9db04696bc82/e2b3399af674/04391804250-e1/04391804250-e1.jpg?ts=1789996353174&w=750",
-     "mine": [
-      "S",
-      "M",
-      "L"
-     ],
-     "price": 119.0
-    }
-   ]
-  },
-  {
-   "pid": "545423065",
+   "pid": "545474760",
    "name": "VERTICAL TEXTURE POLO SHIRT",
-   "url": "https://www.zara.com/ge/en/vertical-texture-polo-shirt-p00526410.html?v1=545423065",
+   "url": "https://www.zara.com/ge/en/vertical-texture-polo-shirt-p00526448.html?v1=545474760",
    "price": 65.0,
-   "old": 99.0,
-   "disc": 34,
+   "old": 109.0,
+   "disc": 40,
    "cat": "SALE /  / POLO SHIRTS / VIEW ALL",
    "family": "POLO SHIRT",
-   "comp": "Outer Shell: 100% cotton, 98% cotton, 2% elastane",
-   "natural": 198.0,
-   "img": "https://static.zara.net/assets/public/631b/787b/f13f44d499b9/bc095d8148a0/00526410251-e1/00526410251-e1.jpg?ts=1783938905200&w=750",
+   "comp": "Outer Shell: 100% cotton, 96% cotton, 4% elastane",
+   "natural": 196.0,
+   "img": "https://static.zara.net/assets/public/0713/f82f/67184585afec/12aa26e08e90/00526448251-e1/00526448251-e1.jpg?ts=1783939031230&w=750",
    "color": "Oyster-white",
    "mine": [
     "L",
@@ -10984,19 +10571,8 @@
    "colors": [
     {
      "color": "Oyster-white",
-     "url": "https://www.zara.com/ge/en/vertical-texture-polo-shirt-p00526410.html?v1=545423065",
-     "img": "https://static.zara.net/assets/public/631b/787b/f13f44d499b9/bc095d8148a0/00526410251-e1/00526410251-e1.jpg?ts=1783938905200&w=750",
-     "mine": [
-      "S",
-      "M",
-      "L"
-     ],
-     "price": 65.0
-    },
-    {
-     "color": "Blue grey",
-     "url": "https://www.zara.com/ge/en/vertical-texture-polo-shirt-p00526410.html?v1=545423056",
-     "img": "https://static.zara.net/assets/public/763e/ac94/22f04e559d00/b8533113011d/00526410819-e1/00526410819-e1.jpg?ts=1783496981388&w=750",
+     "url": "https://www.zara.com/ge/en/vertical-texture-polo-shirt-p00526448.html?v1=545474760",
+     "img": "https://static.zara.net/assets/public/0713/f82f/67184585afec/12aa26e08e90/00526448251-e1/00526448251-e1.jpg?ts=1783939031230&w=750",
      "mine": [
       "S",
       "M",
@@ -11007,157 +10583,17 @@
    ]
   },
   {
-   "pid": "545494704",
-   "name": "REGULAR FIT COTTON SHIRT",
-   "url": "https://www.zara.com/ge/en/regular-fit-cotton-shirt-p07545916.html?v1=545494704",
-   "price": 119.0,
-   "old": 179.0,
-   "disc": 34,
-   "cat": "SALE /  / SHIRTS / VIEW ALL",
-   "family": "SHIRT",
-   "comp": "Outer Shell: 100% cotton",
-   "natural": 100.0,
-   "img": "https://static.zara.net/assets/public/e676/9bea/b9dc445d9749/e8c49c2e0b14/07545916250-e1/07545916250-e1.jpg?ts=1783073051286&w=750",
-   "color": "White",
-   "mine": [
-    "L",
-    "M",
-    "S"
-   ],
-   "size_class": "top",
-   "verdict": "ok",
-   "reason": "",
-   "store": "Zara",
-   "colors": [
-    {
-     "color": "White",
-     "url": "https://www.zara.com/ge/en/regular-fit-cotton-shirt-p07545916.html?v1=545494704",
-     "img": "https://static.zara.net/assets/public/e676/9bea/b9dc445d9749/e8c49c2e0b14/07545916250-e1/07545916250-e1.jpg?ts=1783073051286&w=750",
-     "mine": [
-      "S",
-      "M",
-      "L"
-     ],
-     "price": 119.0
-    }
-   ]
-  },
-  {
-   "pid": "545490391",
-   "name": "100% LINEN SUIT TROUSERS",
-   "url": "https://www.zara.com/ge/en/100-linen-suit-trousers-p04410411.html?v1=545490391",
-   "price": 119.0,
-   "old": 179.0,
-   "disc": 34,
-   "cat": "SALE /  / SUITS / VIEW ALL",
-   "family": "TROUSERS",
-   "comp": "Outer Shell: 100% linen",
-   "natural": 100.0,
-   "img": "https://static.zara.net/assets/public/269b/6ce4/12af402a978a/1c1316e9cb40/03412333052-e1/03412333052-e1.jpg?ts=1783949075918&w=750",
-   "color": "Light beige",
-   "mine": [
-    "38",
-    "40"
-   ],
-   "size_class": "bottom",
-   "verdict": "ok",
-   "reason": "",
-   "store": "Zara",
-   "colors": [
-    {
-     "color": "Light beige",
-     "url": "https://www.zara.com/ge/en/100-linen-suit-trousers-p04410411.html?v1=545490391",
-     "img": "https://static.zara.net/assets/public/269b/6ce4/12af402a978a/1c1316e9cb40/03412333052-e1/03412333052-e1.jpg?ts=1783949075918&w=750",
-     "mine": [
-      "38",
-      "40"
-     ],
-     "price": 119.0
-    }
-   ]
-  },
-  {
-   "pid": "560807112",
-   "name": "COTTON/LINEN PLEATED CHINO TROUSERS",
-   "url": "https://www.zara.com/ge/en/cotton-linen-pleated-chino-trousers-p00706777.html?v1=560807112",
-   "price": 119.0,
-   "old": 179.0,
-   "disc": 34,
-   "cat": "SALE /  / LINEN / TROUSERS",
-   "family": "TROUSERS",
-   "comp": "Outer Shell: 73% cotton, 27% linen",
-   "natural": 100.0,
-   "img": "https://static.zara.net/assets/public/d09c/73c8/14c344479648/abcd82d74974/00706777505-e1/00706777505-e1.jpg?ts=1786359835503&w=750",
-   "color": "Khaki",
-   "mine": [
-    "38",
-    "40"
-   ],
-   "size_class": "bottom",
-   "verdict": "ok",
-   "reason": "",
-   "store": "Zara",
-   "colors": [
-    {
-     "color": "Khaki",
-     "url": "https://www.zara.com/ge/en/cotton-linen-pleated-chino-trousers-p00706777.html?v1=560807112",
-     "img": "https://static.zara.net/assets/public/d09c/73c8/14c344479648/abcd82d74974/00706777505-e1/00706777505-e1.jpg?ts=1786359835503&w=750",
-     "mine": [
-      "38",
-      "40"
-     ],
-     "price": 119.0
-    }
-   ]
-  },
-  {
-   "pid": "548243323",
-   "name": "100% LINEN RELAXED FIT SHIRT",
-   "url": "https://www.zara.com/ge/en/100-linen-relaxed-fit-shirt-p01063417.html?v1=548243323",
-   "price": 119.0,
-   "old": 179.0,
-   "disc": 34,
-   "cat": "SALE /  / LINEN / SHIRTS",
-   "family": "SHIRT",
-   "comp": "Outer Shell: 100% linen",
-   "natural": 100.0,
-   "img": "https://static.zara.net/assets/public/cddf/83d7/6156447f8583/07dbd860c254/01063417401-e1/01063417401-e1.jpg?ts=1783606218653&w=750",
-   "color": "Navy blue",
-   "mine": [
-    "L",
-    "M",
-    "S"
-   ],
-   "size_class": "top",
-   "verdict": "ok",
-   "reason": "",
-   "store": "Zara",
-   "colors": [
-    {
-     "color": "Navy blue",
-     "url": "https://www.zara.com/ge/en/100-linen-relaxed-fit-shirt-p01063417.html?v1=548243323",
-     "img": "https://static.zara.net/assets/public/cddf/83d7/6156447f8583/07dbd860c254/01063417401-e1/01063417401-e1.jpg?ts=1783606218653&w=750",
-     "mine": [
-      "S",
-      "M",
-      "L"
-     ],
-     "price": 119.0
-    }
-   ]
-  },
-  {
-   "pid": "545437095",
-   "name": "FADED TEXT T-SHIRT",
-   "url": "https://www.zara.com/ge/en/faded-effect-text-t-shirt-p00495311.html?v1=545437095",
+   "pid": "560228639",
+   "name": "RELAXED FIT STRIPED JACQUARD T-SHIRT",
+   "url": "https://www.zara.com/ge/en/relaxed-fit-striped-jacquard-t-shirt-p04087528.html?v1=560228639",
    "price": 65.0,
-   "old": 99.0,
-   "disc": 34,
+   "old": 109.0,
+   "disc": 40,
    "cat": "SALE /  / T-SHIRTS / VIEW ALL",
    "family": "T-SHIRT",
    "comp": "Outer Shell: 100% cotton",
    "natural": 100.0,
-   "img": "https://static.zara.net/assets/public/037e/b4ca/52124d23925f/35f6fb185163/00495311407-e1/00495311407-e1.jpg?ts=1784737517364&w=750",
+   "img": "https://static.zara.net/assets/public/b110/070c/496b456ea55e/176db777df2c/04087528400-e1/04087528400-e1.jpg?ts=1783948953489&w=750",
    "color": "Blue",
    "mine": [
     "L",
@@ -11171,8 +10607,8 @@
    "colors": [
     {
      "color": "Blue",
-     "url": "https://www.zara.com/ge/en/faded-effect-text-t-shirt-p00495311.html?v1=545437095",
-     "img": "https://static.zara.net/assets/public/037e/b4ca/52124d23925f/35f6fb185163/00495311407-e1/00495311407-e1.jpg?ts=1784737517364&w=750",
+     "url": "https://www.zara.com/ge/en/relaxed-fit-striped-jacquard-t-shirt-p04087528.html?v1=560228639",
+     "img": "https://static.zara.net/assets/public/b110/070c/496b456ea55e/176db777df2c/04087528400-e1/04087528400-e1.jpg?ts=1783948953489&w=750",
      "mine": [
       "S",
       "M",
@@ -11183,9 +10619,633 @@
    ]
   },
   {
-   "pid": "560143274",
-   "name": "STRAIGHT-LEG JEANS",
-   "url": "https://www.zara.com/ge/en/straight-leg-jeans-p03991335.html?v1=560143274",
+   "pid": "580698023",
+   "name": "CORPSE BRIDE © TM & WBEI SCRAPS RIB T-SHIRT",
+   "url": "https://www.zara.com/ge/en/corpse-bride---tm---wbei-ribbed-scraps-t-shirt-p06224391.html?v1=580698023",
+   "price": 65.0,
+   "old": 109.0,
+   "disc": 40,
+   "cat": "SALE /  / T-SHIRTS / VIEW ALL",
+   "family": "T-SHIRT",
+   "comp": "Outer Shell: 100% cotton",
+   "natural": 100.0,
+   "img": "https://static.zara.net/assets/public/973c/aed1/8f69465a963c/866ae763bdae/06224391611-e1/06224391611-e1.jpg?ts=1792054838384&w=750",
+   "color": "Purple",
+   "mine": [
+    "L",
+    "M",
+    "S"
+   ],
+   "size_class": "top",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Purple",
+     "url": "https://www.zara.com/ge/en/corpse-bride---tm---wbei-ribbed-scraps-t-shirt-p06224391.html?v1=580698023",
+     "img": "https://static.zara.net/assets/public/973c/aed1/8f69465a963c/866ae763bdae/06224391611-e1/06224391611-e1.jpg?ts=1792054838384&w=750",
+     "mine": [
+      "S",
+      "M",
+      "L"
+     ],
+     "price": 65.0
+    }
+   ]
+  },
+  {
+   "pid": "555151207",
+   "name": "MEDIUM WEIGHT SUPIMA® T-SHIRT",
+   "url": "https://www.zara.com/ge/en/medium-weight-supima--t-shirt-p04231310.html?v1=555151207",
+   "price": 65.0,
+   "old": 109.0,
+   "disc": 40,
+   "cat": "SALE /  / T-SHIRTS / VIEW ALL",
+   "family": "T-SHIRT",
+   "comp": "Outer Shell: 100% cotton",
+   "natural": 100.0,
+   "img": "https://static.zara.net/assets/public/485d/0666/cf9d45a7a7b1/03fb512e46c9/04231310800-e1/04231310800-e1.jpg?ts=1787148981839&w=750",
+   "color": "Black",
+   "mine": [
+    "L",
+    "M",
+    "S"
+   ],
+   "size_class": "top",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Black",
+     "url": "https://www.zara.com/ge/en/medium-weight-supima--t-shirt-p04231310.html?v1=555151207",
+     "img": "https://static.zara.net/assets/public/485d/0666/cf9d45a7a7b1/03fb512e46c9/04231310800-e1/04231310800-e1.jpg?ts=1787148981839&w=750",
+     "mine": [
+      "S",
+      "M",
+      "L"
+     ],
+     "price": 65.0
+    }
+   ]
+  },
+  {
+   "pid": "545494299",
+   "name": "STRIKER USA 94 FIFA WORLD CUP™ FIFA CLASSICS T-SHIRT",
+   "url": "https://www.zara.com/ge/en/usa-94-fifa-world-cup--fifa-classics-striker-t-shirt-p06224513.html?v1=545494299",
+   "price": 65.0,
+   "old": 109.0,
+   "disc": 40,
+   "cat": "SALE /  / T-SHIRTS / VIEW ALL",
+   "family": "T-SHIRT",
+   "comp": "Outer Shell: 100% cotton",
+   "natural": 100.0,
+   "img": "https://static.zara.net/assets/public/3c35/b214/e978427499ce/d37a7922ff66/06224513251-000-e1/06224513251-000-e1.jpg?ts=1788173452380&w=750",
+   "color": "Oyster-white",
+   "mine": [
+    "L",
+    "M",
+    "S"
+   ],
+   "size_class": "top",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Oyster-white",
+     "url": "https://www.zara.com/ge/en/usa-94-fifa-world-cup--fifa-classics-striker-t-shirt-p06224513.html?v1=545494299",
+     "img": "https://static.zara.net/assets/public/3c35/b214/e978427499ce/d37a7922ff66/06224513251-000-e1/06224513251-000-e1.jpg?ts=1788173452380&w=750",
+     "mine": [
+      "S",
+      "M",
+      "L"
+     ],
+     "price": 65.0
+    }
+   ]
+  },
+  {
+   "pid": "547825935",
+   "name": "WASHED PIQUÉ REGULAR FIT POLO SHIRT",
+   "url": "https://www.zara.com/ge/en/washed-pique-regular-fit-polo-shirt-p04087315.html?v1=547825935",
+   "price": 65.0,
+   "old": 109.0,
+   "disc": 40,
+   "cat": "SALE /  / POLO SHIRTS / VIEW ALL",
+   "family": "POLO SHIRT",
+   "comp": "Outer Shell: 100% cotton",
+   "natural": 100.0,
+   "img": "https://static.zara.net/assets/public/0661/f4aa/a2bc41ebb4a3/9eba99607f84/04087315428-e1/04087315428-e1.jpg?ts=1783592893039&w=750",
+   "color": "Faded blue",
+   "mine": [
+    "L",
+    "M",
+    "S"
+   ],
+   "size_class": "top",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Faded blue",
+     "url": "https://www.zara.com/ge/en/washed-pique-regular-fit-polo-shirt-p04087315.html?v1=547825935",
+     "img": "https://static.zara.net/assets/public/0661/f4aa/a2bc41ebb4a3/9eba99607f84/04087315428-e1/04087315428-e1.jpg?ts=1783592893039&w=750",
+     "mine": [
+      "S",
+      "M",
+      "L"
+     ],
+     "price": 65.0
+    }
+   ]
+  },
+  {
+   "pid": "595363193",
+   "name": "REGULAR FIT 100% COTTON SHIRT",
+   "url": "https://www.zara.com/ge/en/regular-fit-100-cotton-shirt-p01957455.html?v1=595363193",
+   "price": 79.0,
+   "old": 129.0,
+   "disc": 39,
+   "cat": "SALE /  / SHIRTS / VIEW ALL",
+   "family": "SHIRT",
+   "comp": "Outer Shell: 100% cotton",
+   "natural": 100.0,
+   "img": "https://static.zara.net/assets/public/9310/7413/6725434cba00/aa487bde433d/01957455400-e1/01957455400-e1.jpg?ts=1793786519517&w=750",
+   "color": "Blue",
+   "mine": [
+    "L",
+    "M",
+    "S"
+   ],
+   "size_class": "top",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Blue",
+     "url": "https://www.zara.com/ge/en/regular-fit-100-cotton-shirt-p01957455.html?v1=595363193",
+     "img": "https://static.zara.net/assets/public/9310/7413/6725434cba00/aa487bde433d/01957455400-e1/01957455400-e1.jpg?ts=1793786519517&w=750",
+     "mine": [
+      "S",
+      "M",
+      "L"
+     ],
+     "price": 79.0
+    }
+   ]
+  },
+  {
+   "pid": "555071475",
+   "name": "RELAXED FIT 100% LINEN JUMPER",
+   "url": "https://www.zara.com/ge/en/relaxed-fit-100-linen-jumper-p02129402.html?v1=555071475",
+   "price": 159.0,
+   "old": 259.0,
+   "disc": 39,
+   "cat": "SALE /  / SWEATERS | CARDIGANS / VIEW ALL",
+   "family": "SWEATER",
+   "comp": "Outer Shell: 100% linen",
+   "natural": 100.0,
+   "img": "https://static.zara.net/assets/public/3c56/c435/a271479d98d8/bcb1264710a4/02129402401-000-e1/02129402401-000-e1.jpg?ts=1779125989820&w=750",
+   "color": "Navy blue",
+   "mine": [
+    "L",
+    "M",
+    "S"
+   ],
+   "size_class": "top",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Navy blue",
+     "url": "https://www.zara.com/ge/en/relaxed-fit-100-linen-jumper-p02129402.html?v1=555071475",
+     "img": "https://static.zara.net/assets/public/3c56/c435/a271479d98d8/bcb1264710a4/02129402401-000-e1/02129402401-000-e1.jpg?ts=1779125989820&w=750",
+     "mine": [
+      "S",
+      "M",
+      "L"
+     ],
+     "price": 159.0
+    },
+    {
+     "color": "camel",
+     "url": "https://www.zara.com/ge/en/relaxed-fit-100-linen-jumper-p02129402.html?v1=555071477",
+     "img": "https://static.zara.net/assets/public/7eab/abbd/fec14543a599/a326c87f95fd/02129402707-e1/02129402707-e1.jpg?ts=1779118283672&w=750",
+     "mine": [
+      "S",
+      "M",
+      "L"
+     ],
+     "price": 159.0
+    }
+   ]
+  },
+  {
+   "pid": "545421919",
+   "name": "STRIPED ZIP-UP POLO SHIRT",
+   "url": "https://www.zara.com/ge/en/zip-up-pocket-polo-shirt-p06987345.html?v1=545421919",
+   "price": 79.0,
+   "old": 129.0,
+   "disc": 39,
+   "cat": "SALE /  / SHIRTS / VIEW ALL",
+   "family": "SHIRT",
+   "comp": "Outer Shell: 100% cotton",
+   "natural": 100.0,
+   "img": "https://static.zara.net/assets/public/e903/719c/315d4953ad37/3e31fb56cd17/06987345712-e1/06987345712-e1.jpg?ts=1785252442345&w=750",
+   "color": "Ecru",
+   "mine": [
+    "L",
+    "M",
+    "S"
+   ],
+   "size_class": "top",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Ecru",
+     "url": "https://www.zara.com/ge/en/zip-up-pocket-polo-shirt-p06987345.html?v1=545421919",
+     "img": "https://static.zara.net/assets/public/e903/719c/315d4953ad37/3e31fb56cd17/06987345712-e1/06987345712-e1.jpg?ts=1785252442345&w=750",
+     "mine": [
+      "S",
+      "M",
+      "L"
+     ],
+     "price": 79.0
+    }
+   ]
+  },
+  {
+   "pid": "545479714",
+   "name": "RELAXED FIT LINEN/COTTON SHIRT",
+   "url": "https://www.zara.com/ge/en/relaxed-fit-linen-cotton-shirt-p01063412.html?v1=545479714",
+   "price": 79.0,
+   "old": 129.0,
+   "disc": 39,
+   "cat": "SALE /  / LINEN / SHIRTS",
+   "family": "SHIRT",
+   "comp": "Outer Shell: 53% linen, 47% cotton",
+   "natural": 100.0,
+   "img": "https://static.zara.net/assets/public/5c72/b49b/c7a148f3b482/7d855eebe9ca/01063432462-e1/01063432462-e1.jpg?ts=1783943510663&w=750",
+   "color": "Deep blue",
+   "mine": [
+    "L",
+    "M",
+    "S"
+   ],
+   "size_class": "top",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Deep blue",
+     "url": "https://www.zara.com/ge/en/relaxed-fit-linen-cotton-shirt-p01063412.html?v1=545479714",
+     "img": "https://static.zara.net/assets/public/5c72/b49b/c7a148f3b482/7d855eebe9ca/01063432462-e1/01063432462-e1.jpg?ts=1783943510663&w=750",
+     "mine": [
+      "S",
+      "M",
+      "L"
+     ],
+     "price": 79.0
+    },
+    {
+     "color": "Light beige",
+     "url": "https://www.zara.com/ge/en/relaxed-fit-linen-cotton-shirt-p01063412.html?v1=545479718",
+     "img": "https://static.zara.net/assets/public/00ea/f5c6/e5e34a849a87/720e7984fb3b/01063412052-e1/01063412052-e1.jpg?ts=1783943500068&w=750",
+     "mine": [
+      "S",
+      "M",
+      "L"
+     ],
+     "price": 79.0
+    }
+   ]
+  },
+  {
+   "pid": "545479922",
+   "name": "LINEN/COTTON REGULAR FIT SHIRT",
+   "url": "https://www.zara.com/ge/en/regular-fit-linen-cotton-shirt-p01063411.html?v1=545479922",
+   "price": 79.0,
+   "old": 129.0,
+   "disc": 39,
+   "cat": "SALE /  / LINEN / SHIRTS",
+   "family": "SHIRT",
+   "comp": "Outer Shell: 53% linen, 47% cotton",
+   "natural": 100.0,
+   "img": "https://static.zara.net/assets/public/1e6c/6234/057245168a30/0b33e7320df9/01063421620-e1/01063421620-e1.jpg?ts=1783943509735&w=750",
+   "color": "Pink",
+   "mine": [
+    "L",
+    "M",
+    "S"
+   ],
+   "size_class": "top",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Pink",
+     "url": "https://www.zara.com/ge/en/regular-fit-linen-cotton-shirt-p01063411.html?v1=545479922",
+     "img": "https://static.zara.net/assets/public/1e6c/6234/057245168a30/0b33e7320df9/01063421620-e1/01063421620-e1.jpg?ts=1783943509735&w=750",
+     "mine": [
+      "S",
+      "M",
+      "L"
+     ],
+     "price": 79.0
+    },
+    {
+     "color": "Sea green",
+     "url": "https://www.zara.com/ge/en/regular-fit-linen-cotton-shirt-p01063411.html?v1=554545804",
+     "img": "https://static.zara.net/assets/public/339a/74d8/3ac94c3696c2/18791ccdf3e3/07545377512-e1/07545377512-e1.jpg?ts=1783943575946&w=750",
+     "mine": [
+      "S",
+      "M",
+      "L"
+     ],
+     "price": 79.0
+    },
+    {
+     "color": "Sky blue",
+     "url": "https://www.zara.com/ge/en/regular-fit-linen-cotton-shirt-p01063411.html?v1=545479924",
+     "img": "https://static.zara.net/assets/public/4df2/f75c/e6a64837abf7/5c8a8d35a9ea/01063411403-e1/01063411403-e1.jpg?ts=1783943499669&w=750",
+     "mine": [
+      "S",
+      "M",
+      "L"
+     ],
+     "price": 79.0
+    }
+   ]
+  },
+  {
+   "pid": "550339647",
+   "name": "COTTON/LINEN POLO SHIRT",
+   "url": "https://www.zara.com/ge/en/cotton-linen-polo-shirt-p04734060.html?v1=550339647",
+   "price": 99.0,
+   "old": 159.0,
+   "disc": 38,
+   "cat": "SALE /  / LINEN / SHIRTS",
+   "family": "SHIRT",
+   "comp": "Outer Shell: 68% cotton, 32% linen",
+   "natural": 100.0,
+   "img": "https://static.zara.net/assets/public/e00c/9cd5/8aad48e8a25e/0254e37aa62e/04734060520-e1/04734060520-e1.jpg?ts=1782899771561&w=750",
+   "color": "Lime",
+   "mine": [
+    "L",
+    "M",
+    "S"
+   ],
+   "size_class": "top",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Lime",
+     "url": "https://www.zara.com/ge/en/cotton-linen-polo-shirt-p04734060.html?v1=550339647",
+     "img": "https://static.zara.net/assets/public/e00c/9cd5/8aad48e8a25e/0254e37aa62e/04734060520-e1/04734060520-e1.jpg?ts=1782899771561&w=750",
+     "mine": [
+      "S",
+      "M",
+      "L"
+     ],
+     "price": 99.0
+    }
+   ]
+  },
+  {
+   "pid": "545461284",
+   "name": "RELAXED FIT 100% LINEN SHIRT",
+   "url": "https://www.zara.com/ge/en/100-linen-relaxed-fit-shirt-p05070904.html?v1=545461284",
+   "price": 99.0,
+   "old": 159.0,
+   "disc": 38,
+   "cat": "SALE /  / LINEN / SHIRTS",
+   "family": "SHIRT",
+   "comp": "Outer Shell: 100% linen",
+   "natural": 100.0,
+   "img": "https://static.zara.net/assets/public/2bdb/54bf/c5e04e12a9d4/16dd025b1bb1/03090904811-e1/03090904811-e1.jpg?ts=1785143777720&w=750",
+   "color": "Light grey",
+   "mine": [
+    "L",
+    "M",
+    "S"
+   ],
+   "size_class": "top",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Light grey",
+     "url": "https://www.zara.com/ge/en/100-linen-relaxed-fit-shirt-p05070904.html?v1=545461284",
+     "img": "https://static.zara.net/assets/public/2bdb/54bf/c5e04e12a9d4/16dd025b1bb1/03090904811-e1/03090904811-e1.jpg?ts=1785143777720&w=750",
+     "mine": [
+      "S",
+      "M",
+      "L"
+     ],
+     "price": 99.0
+    }
+   ]
+  },
+  {
+   "pid": "551788950",
+   "name": "REGULAR FIT T-SHIRT WITH LABEL POCKET AND LABEL",
+   "url": "https://www.zara.com/ge/en/regular-fit-pocket-t-shirt-with-label-p00962329.html?v1=551788950",
+   "price": 49.0,
+   "old": 79.0,
+   "disc": 38,
+   "cat": "SALE /  / T-SHIRTS / VIEW ALL",
+   "family": "T-SHIRT",
+   "comp": "Outer Shell: 100% cotton",
+   "natural": 100.0,
+   "img": "https://static.zara.net/assets/public/4ae3/0d9c/b8c34b8fb478/f832cded9fd9/00962329505-e1/00962329505-e1.jpg?ts=1786359801752&w=750",
+   "color": "Khaki",
+   "mine": [
+    "L",
+    "M",
+    "S"
+   ],
+   "size_class": "top",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Khaki",
+     "url": "https://www.zara.com/ge/en/regular-fit-pocket-t-shirt-with-label-p00962329.html?v1=551788950",
+     "img": "https://static.zara.net/assets/public/4ae3/0d9c/b8c34b8fb478/f832cded9fd9/00962329505-e1/00962329505-e1.jpg?ts=1786359801752&w=750",
+     "mine": [
+      "S",
+      "M",
+      "L"
+     ],
+     "price": 49.0
+    }
+   ]
+  },
+  {
+   "pid": "596629074",
+   "name": "RELAXED FIT T-SHIRT",
+   "url": "https://www.zara.com/ge/en/relaxed-fit-t-shirt-p00722352.html?v1=596629074",
+   "price": 49.0,
+   "old": 79.0,
+   "disc": 38,
+   "cat": "SALE /  / T-SHIRTS / VIEW ALL",
+   "family": "T-SHIRT",
+   "comp": "Outer Shell: 100% cotton",
+   "natural": 100.0,
+   "img": "https://static.zara.net/assets/public/2f10/df3e/443a442fa042/cf3111c05c99/00722352250-e1/00722352250-e1.jpg?ts=1793112753699&w=750",
+   "color": "White",
+   "mine": [
+    "L",
+    "M",
+    "S"
+   ],
+   "size_class": "top",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "White",
+     "url": "https://www.zara.com/ge/en/relaxed-fit-t-shirt-p00722352.html?v1=596629074",
+     "img": "https://static.zara.net/assets/public/2f10/df3e/443a442fa042/cf3111c05c99/00722352250-e1/00722352250-e1.jpg?ts=1793112753699&w=750",
+     "mine": [
+      "S",
+      "M",
+      "L"
+     ],
+     "price": 49.0
+    }
+   ]
+  },
+  {
+   "pid": "545447294",
+   "name": "3-PACK SOFT TRUNKS",
+   "url": "https://www.zara.com/ge/en/3-pack-soft-trunks-p01166300.html?v1=545447294",
+   "price": 49.0,
+   "old": 79.0,
+   "disc": 38,
+   "cat": "SALE",
+   "family": "PANTY/UNDERPANT",
+   "comp": "Outer Shell: 95% cotton, 5% elastane, 60% polyamide, 28% polyester, 12% elastane",
+   "natural": 95.0,
+   "img": "https://static.zara.net/assets/public/b718/f75a/67ce4cbbafb6/b9a9ff2e418f/01166300555-e1/01166300555-e1.jpg?ts=1784637495017&w=750",
+   "color": "various",
+   "mine": [
+    "M"
+   ],
+   "size_class": "bottom",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "various",
+     "url": "https://www.zara.com/ge/en/3-pack-soft-trunks-p01166300.html?v1=545447294",
+     "img": "https://static.zara.net/assets/public/b718/f75a/67ce4cbbafb6/b9a9ff2e418f/01166300555-e1/01166300555-e1.jpg?ts=1784637495017&w=750",
+     "mine": [
+      "M"
+     ],
+     "price": 49.0
+    }
+   ]
+  },
+  {
+   "pid": "547688523",
+   "name": "LIGHTWEIGHT COTTON BLEND JUMPER",
+   "url": "https://www.zara.com/ge/en/lightweight-cotton-blend-jumper-p00077302.html?v1=547688523",
+   "price": 129.0,
+   "old": 199.0,
+   "disc": 35,
+   "cat": "SALE /  / SWEATERS | CARDIGANS / VIEW ALL",
+   "family": "SWEATER",
+   "comp": "Outer Shell: 73% cotton, 17% linen, 10% silk (mulberry)",
+   "natural": 100.0,
+   "img": "https://static.zara.net/assets/public/5597/2e01/5b0946ce91e9/18546072a99c/00077302717-e1/00077302717-e1.jpg?ts=1786522671746&w=750",
+   "color": "Chocolate",
+   "mine": [
+    "L",
+    "M"
+   ],
+   "size_class": "top",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Chocolate",
+     "url": "https://www.zara.com/ge/en/lightweight-cotton-blend-jumper-p00077302.html?v1=547688523",
+     "img": "https://static.zara.net/assets/public/5597/2e01/5b0946ce91e9/18546072a99c/00077302717-e1/00077302717-e1.jpg?ts=1786522671746&w=750",
+     "mine": [
+      "M",
+      "L"
+     ],
+     "price": 129.0
+    },
+    {
+     "color": "Dark navy",
+     "url": "https://www.zara.com/ge/en/lightweight-cotton-blend-jumper-p00077302.html?v1=547688522",
+     "img": "https://static.zara.net/assets/public/b491/307c/37f445d7abc8/60d806e45251/00077302422-e1/00077302422-e1.jpg?ts=1786522670424&w=750",
+     "mine": [
+      "M",
+      "L"
+     ],
+     "price": 129.0
+    }
+   ]
+  },
+  {
+   "pid": "545494308",
+   "name": "COTTON AND LINEN REGULAR FIT JUMPER",
+   "url": "https://www.zara.com/ge/en/cotton-and-linen-regular-fit-jumper-p02142305.html?v1=545494308",
+   "price": 129.0,
+   "old": 199.0,
+   "disc": 35,
+   "cat": "SALE /  / SWEATERS | CARDIGANS / VIEW ALL",
+   "family": "SWEATER",
+   "comp": "Outer Shell: 70% cotton, 30% linen",
+   "natural": 100.0,
+   "img": "https://static.zara.net/assets/public/0439/65ae/edff4ad7938f/51424dbee97b/02142305251-e1/02142305251-e1.jpg?ts=1786440580234&w=750",
+   "color": "Oyster-white",
+   "mine": [
+    "L",
+    "M",
+    "S"
+   ],
+   "size_class": "top",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Oyster-white",
+     "url": "https://www.zara.com/ge/en/cotton-and-linen-regular-fit-jumper-p02142305.html?v1=545494308",
+     "img": "https://static.zara.net/assets/public/0439/65ae/edff4ad7938f/51424dbee97b/02142305251-e1/02142305251-e1.jpg?ts=1786440580234&w=750",
+     "mine": [
+      "S",
+      "M",
+      "L"
+     ],
+     "price": 129.0
+    }
+   ]
+  },
+  {
+   "pid": "572182590",
+   "name": "FLARE FIT JEANS",
+   "url": "https://www.zara.com/ge/en/flare-fit-jeans-p00840324.html?v1=572182590",
    "price": 119.0,
    "old": 179.0,
    "disc": 34,
@@ -11193,7 +11253,109 @@
    "family": "TROUSERS",
    "comp": "Outer Shell: 100% cotton",
    "natural": 100.0,
-   "img": "https://static.zara.net/assets/public/131e/eab0/841643c7981f/093fe0ddf3d1/03991335802-e1/03991335802-e1.jpg?ts=1786958123248&w=750",
+   "img": "https://static.zara.net/assets/public/f5f4/e1c6/a44d47149401/a7d2f3a3608b/00840324700-e1/00840324700-e1.jpg?ts=1789996738291&w=750",
+   "color": "Brown",
+   "mine": [
+    "38",
+    "40"
+   ],
+   "size_class": "bottom",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Brown",
+     "url": "https://www.zara.com/ge/en/flare-fit-jeans-p00840324.html?v1=572182590",
+     "img": "https://static.zara.net/assets/public/f5f4/e1c6/a44d47149401/a7d2f3a3608b/00840324700-e1/00840324700-e1.jpg?ts=1789996738291&w=750",
+     "mine": [
+      "38",
+      "40"
+     ],
+     "price": 119.0
+    }
+   ]
+  },
+  {
+   "pid": "600703214",
+   "name": "TUXEDO-STYLE COLLAR SLIM FIT SHIRT",
+   "url": "https://www.zara.com/ge/en/slim-fit-tuxedo-style-collar-shirt-p04012195.html?v1=600703214",
+   "price": 119.0,
+   "old": 179.0,
+   "disc": 34,
+   "cat": "SALE /  / SHIRTS / VIEW ALL",
+   "family": "SHIRT",
+   "comp": "Outer Shell: 100% cotton",
+   "natural": 100.0,
+   "img": "https://static.zara.net/assets/public/49ad/e037/e8894196bc66/1673040d5339/04012195250-e1/04012195250-e1.jpg?ts=1797494065764&w=750",
+   "color": "White",
+   "mine": [
+    "L",
+    "S"
+   ],
+   "size_class": "top",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "White",
+     "url": "https://www.zara.com/ge/en/slim-fit-tuxedo-style-collar-shirt-p04012195.html?v1=600703214",
+     "img": "https://static.zara.net/assets/public/49ad/e037/e8894196bc66/1673040d5339/04012195250-e1/04012195250-e1.jpg?ts=1797494065764&w=750",
+     "mine": [
+      "S",
+      "L"
+     ],
+     "price": 119.0
+    }
+   ]
+  },
+  {
+   "pid": "577859124",
+   "name": "PLEATED RELAXED FIT CHINO TROUSERS",
+   "url": "https://www.zara.com/ge/en/relaxed-fit-pleated-chino-trousers-p04048355.html?v1=577859124",
+   "price": 119.0,
+   "old": 179.0,
+   "disc": 34,
+   "cat": "SALE /  / TROUSERS / VIEW ALL",
+   "family": "TROUSERS",
+   "comp": "Outer Shell: 100% cotton",
+   "natural": 100.0,
+   "img": "https://static.zara.net/assets/public/78fd/32ee/7f8b46cf9a28/c942b2a40e7c/00840345822-e1/00840345822-e1.jpg?ts=1789376962587&w=750",
+   "color": "Charcoal",
+   "mine": [
+    "38",
+    "40"
+   ],
+   "size_class": "bottom",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Charcoal",
+     "url": "https://www.zara.com/ge/en/relaxed-fit-pleated-chino-trousers-p04048355.html?v1=577859124",
+     "img": "https://static.zara.net/assets/public/78fd/32ee/7f8b46cf9a28/c942b2a40e7c/00840345822-e1/00840345822-e1.jpg?ts=1789376962587&w=750",
+     "mine": [
+      "38",
+      "40"
+     ],
+     "price": 119.0
+    }
+   ]
+  },
+  {
+   "pid": "563215314",
+   "name": "HERRINGBONE TEXTURED TROUSERS WITH SIDE TABS",
+   "url": "https://www.zara.com/ge/en/herringbone-textured-tab-waist-trousers-p06786802.html?v1=563215314",
+   "price": 119.0,
+   "old": 179.0,
+   "disc": 34,
+   "cat": "SALE /  / TROUSERS / VIEW ALL",
+   "family": "TROUSERS",
+   "comp": "Outer Shell: 100% cotton",
+   "natural": 100.0,
+   "img": "https://static.zara.net/assets/public/eb98/501a/e65b4a5a8b87/eaf7ea5f3db1/06786802802-e1/06786802802-e1.jpg?ts=1788778213462&w=750",
    "color": "Grey",
    "mine": [
     "38",
@@ -11206,8 +11368,8 @@
    "colors": [
     {
      "color": "Grey",
-     "url": "https://www.zara.com/ge/en/straight-leg-jeans-p03991335.html?v1=560143274",
-     "img": "https://static.zara.net/assets/public/131e/eab0/841643c7981f/093fe0ddf3d1/03991335802-e1/03991335802-e1.jpg?ts=1786958123248&w=750",
+     "url": "https://www.zara.com/ge/en/herringbone-textured-tab-waist-trousers-p06786802.html?v1=563215314",
+     "img": "https://static.zara.net/assets/public/eb98/501a/e65b4a5a8b87/eaf7ea5f3db1/06786802802-e1/06786802802-e1.jpg?ts=1788778213462&w=750",
      "mine": [
       "38",
       "40"
@@ -11217,225 +11379,115 @@
    ]
   },
   {
-   "pid": "545437449",
-   "name": "STRAIGHT RELAXED FIT JEANS",
-   "url": "https://www.zara.com/ge/en/straight-relaxed-fit-jeans-p04365460.html?v1=545437449",
+   "pid": "552381076",
+   "name": "100% LINEN RELAXED FIT TROUSERS",
+   "url": "https://www.zara.com/ge/en/100-linen-relaxed-fit-trousers-p02634325.html?v1=552381076",
    "price": 119.0,
    "old": 179.0,
    "disc": 34,
-   "cat": "SALE /  / JEANS / VIEW ALL",
+   "cat": "SALE /  / LINEN / TROUSERS",
    "family": "TROUSERS",
-   "comp": "Outer Shell: 100% cotton",
-   "natural": 100.0,
-   "img": "https://static.zara.net/assets/public/cb33/43b8/92fe4cd7b222/0110fe80cc5d/04365460800-e1/04365460800-e1.jpg?ts=1784100231157&w=750",
-   "color": "Black",
-   "mine": [
-    "38",
-    "40"
-   ],
-   "size_class": "bottom",
-   "verdict": "ok",
-   "reason": "",
-   "store": "Zara",
-   "colors": [
-    {
-     "color": "Black",
-     "url": "https://www.zara.com/ge/en/straight-relaxed-fit-jeans-p04365460.html?v1=545437449",
-     "img": "https://static.zara.net/assets/public/cb33/43b8/92fe4cd7b222/0110fe80cc5d/04365460800-e1/04365460800-e1.jpg?ts=1784100231157&w=750",
-     "mine": [
-      "38",
-      "40"
-     ],
-     "price": 119.0
-    }
-   ]
-  },
-  {
-   "pid": "587810922",
-   "name": "STRAIGHT-LEG JEANS",
-   "url": "https://www.zara.com/ge/en/straight-leg-jeans-p05359360.html?v1=587810922",
-   "price": 119.0,
-   "old": 179.0,
-   "disc": 34,
-   "cat": "SALE /  / JEANS / VIEW ALL",
-   "family": "TROUSERS",
-   "comp": "Outer Shell: 100% cotton",
-   "natural": 100.0,
-   "img": "https://static.zara.net/assets/public/ae3e/4a50/a7a74b2f83cb/2c47faf1a425/05359360822-e1/05359360822-e1.jpg?ts=1791901010365&w=750",
-   "color": "Charcoal",
-   "mine": [
-    "40"
-   ],
-   "size_class": "bottom",
-   "verdict": "ok",
-   "reason": "",
-   "store": "Zara",
-   "colors": [
-    {
-     "color": "Charcoal",
-     "url": "https://www.zara.com/ge/en/straight-leg-jeans-p05359360.html?v1=587810922",
-     "img": "https://static.zara.net/assets/public/ae3e/4a50/a7a74b2f83cb/2c47faf1a425/05359360822-e1/05359360822-e1.jpg?ts=1791901010365&w=750",
-     "mine": [
-      "40"
-     ],
-     "price": 119.0
-    }
-   ]
-  },
-  {
-   "pid": "588003671",
-   "name": "REGULAR FIT JEANS",
-   "url": "https://www.zara.com/ge/en/regular-fit-jeans-p05359356.html?v1=588003671",
-   "price": 119.0,
-   "old": 179.0,
-   "disc": 34,
-   "cat": "SALE /  / JEANS / VIEW ALL",
-   "family": "TROUSERS",
-   "comp": "Outer Shell: 100% cotton",
-   "natural": 100.0,
-   "img": "https://static.zara.net/assets/public/4f16/0bc3/389c4646aece/66b3b98fe048/05359356401-e1/05359356401-e1.jpg?ts=1792422245072&w=750",
-   "color": "Navy blue",
-   "mine": [
-    "38",
-    "40"
-   ],
-   "size_class": "bottom",
-   "verdict": "ok",
-   "reason": "",
-   "store": "Zara",
-   "colors": [
-    {
-     "color": "Navy blue",
-     "url": "https://www.zara.com/ge/en/regular-fit-jeans-p05359356.html?v1=588003671",
-     "img": "https://static.zara.net/assets/public/4f16/0bc3/389c4646aece/66b3b98fe048/05359356401-e1/05359356401-e1.jpg?ts=1792422245072&w=750",
-     "mine": [
-      "38",
-      "40"
-     ],
-     "price": 119.0
-    }
-   ]
-  },
-  {
-   "pid": "551116303",
-   "name": "RELAXED FIT 100% LINEN T-SHIRT",
-   "url": "https://www.zara.com/ge/en/100-linen-relaxed-fit-t-shirt-p00722337.html?v1=551116303",
-   "price": 65.0,
-   "old": 99.0,
-   "disc": 34,
-   "cat": "SALE /  / T-SHIRTS / VIEW ALL",
-   "family": "T-SHIRT",
    "comp": "Outer Shell: 100% linen",
    "natural": 100.0,
-   "img": "https://static.zara.net/assets/public/46a2/aab8/732f42e8bb1f/e958767a8fda/00722337712-e1/00722337712-e1.jpg?ts=1783004832892&w=750",
-   "color": "Ecru",
+   "img": "https://static.zara.net/assets/public/27bc/30e5/de8b4bdebc2e/bf8371d3f7bc/02634325403-e1/02634325403-e1.jpg?ts=1784209125204&w=750",
+   "color": "Sky blue",
    "mine": [
-    "L",
-    "M",
-    "S"
+    "M"
    ],
-   "size_class": "top",
+   "size_class": "bottom",
    "verdict": "ok",
    "reason": "",
    "store": "Zara",
    "colors": [
     {
-     "color": "Ecru",
-     "url": "https://www.zara.com/ge/en/100-linen-relaxed-fit-t-shirt-p00722337.html?v1=551116303",
-     "img": "https://static.zara.net/assets/public/46a2/aab8/732f42e8bb1f/e958767a8fda/00722337712-e1/00722337712-e1.jpg?ts=1783004832892&w=750",
+     "color": "Sky blue",
+     "url": "https://www.zara.com/ge/en/100-linen-relaxed-fit-trousers-p02634325.html?v1=552381076",
+     "img": "https://static.zara.net/assets/public/27bc/30e5/de8b4bdebc2e/bf8371d3f7bc/02634325403-e1/02634325403-e1.jpg?ts=1784209125204&w=750",
      "mine": [
-      "S",
-      "M",
-      "L"
+      "M"
      ],
-     "price": 65.0
+     "price": 119.0
     }
    ]
   },
   {
-   "pid": "547825964",
-   "name": "REGULAR FIT SEERSUCKER T-SHIRT",
-   "url": "https://www.zara.com/ge/en/regular-fit-seersucker-t-shirt-p04087538.html?v1=547825964",
-   "price": 65.0,
-   "old": 99.0,
-   "disc": 34,
-   "cat": "SALE /  / T-SHIRTS / VIEW ALL",
-   "family": "T-SHIRT",
-   "comp": "Outer Shell: 100% cotton",
-   "natural": 100.0,
-   "img": "https://static.zara.net/assets/public/4d35/a9b6/67054ab9a78a/b7cea69af072/04087538401-e1/04087538401-e1.jpg?ts=1784026724625&w=750",
-   "color": "Navy blue",
-   "mine": [
-    "L",
-    "M",
-    "S"
-   ],
-   "size_class": "top",
-   "verdict": "ok",
-   "reason": "",
-   "store": "Zara",
-   "colors": [
-    {
-     "color": "Navy blue",
-     "url": "https://www.zara.com/ge/en/regular-fit-seersucker-t-shirt-p04087538.html?v1=547825964",
-     "img": "https://static.zara.net/assets/public/4d35/a9b6/67054ab9a78a/b7cea69af072/04087538401-e1/04087538401-e1.jpg?ts=1784026724625&w=750",
-     "mine": [
-      "S",
-      "M",
-      "L"
-     ],
-     "price": 65.0
-    }
-   ]
-  },
-  {
-   "pid": "560359465",
-   "name": "REGULAR FIT SHORT SLEEVE T-SHIRT",
-   "url": "https://www.zara.com/ge/en/regular-fit-short-sleeve-t-shirt-p00526417.html?v1=560359465",
-   "price": 65.0,
-   "old": 99.0,
-   "disc": 34,
-   "cat": "SALE /  / T-SHIRTS / VIEW ALL",
-   "family": "T-SHIRT",
-   "comp": "Outer Shell: 100% cotton",
-   "natural": 100.0,
-   "img": "https://static.zara.net/assets/public/ee70/f029/52474af4af52/a0b408026d1a/00526417712-e1/00526417712-e1.jpg?ts=1786354509921&w=750",
-   "color": "Ecru",
-   "mine": [
-    "L",
-    "M",
-    "S"
-   ],
-   "size_class": "top",
-   "verdict": "ok",
-   "reason": "",
-   "store": "Zara",
-   "colors": [
-    {
-     "color": "Ecru",
-     "url": "https://www.zara.com/ge/en/regular-fit-short-sleeve-t-shirt-p00526417.html?v1=560359465",
-     "img": "https://static.zara.net/assets/public/ee70/f029/52474af4af52/a0b408026d1a/00526417712-e1/00526417712-e1.jpg?ts=1786354509921&w=750",
-     "mine": [
-      "S",
-      "M",
-      "L"
-     ],
-     "price": 65.0
-    }
-   ]
-  },
-  {
-   "pid": "594419354",
-   "name": "CHAMBRAY SHIRT WITH TABS",
-   "url": "https://www.zara.com/ge/en/chambray-shirt-with-tabs-p02911312.html?v1=594419354",
+   "pid": "545461145",
+   "name": "100% LINEN RELAXED FIT TROUSERS",
+   "url": "https://www.zara.com/ge/en/100-linen-relaxed-fit-trousers-p05070902.html?v1=545461145",
    "price": 119.0,
    "old": 179.0,
    "disc": 34,
-   "cat": "SALE /  / SHIRTS / VIEW ALL",
-   "family": "SHIRT",
+   "cat": "SALE /  / LINEN / TROUSERS",
+   "family": "TROUSERS",
+   "comp": "Outer Shell: 100% linen; Lining: 82% polyester, 18% cotton",
+   "natural": 100.0,
+   "img": "https://static.zara.net/assets/public/2322/9ba2/160b4335ba58/f302aea43da6/04410902052-e1/04410902052-e1.jpg?ts=1793720611903&w=750",
+   "color": "Light beige",
+   "mine": [
+    "M"
+   ],
+   "size_class": "bottom",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Light beige",
+     "url": "https://www.zara.com/ge/en/100-linen-relaxed-fit-trousers-p05070902.html?v1=545461145",
+     "img": "https://static.zara.net/assets/public/2322/9ba2/160b4335ba58/f302aea43da6/04410902052-e1/04410902052-e1.jpg?ts=1793720611903&w=750",
+     "mine": [
+      "M"
+     ],
+     "price": 119.0
+    }
+   ]
+  },
+  {
+   "pid": "585945605",
+   "name": "FLARE FIT CORDUROY TROUSERS",
+   "url": "https://www.zara.com/ge/en/flare-fit-corduroy-trousers-p00122330.html?v1=585945605",
+   "price": 119.0,
+   "old": 179.0,
+   "disc": 34,
+   "cat": "SALE /  / TROUSERS / VIEW ALL",
+   "family": "TROUSERS",
    "comp": "Outer Shell: 100% cotton",
    "natural": 100.0,
-   "img": "https://static.zara.net/assets/public/a3c8/04d1/bd134d37b38f/3522dc878a41/02911312809-e1/02911312809-e1.jpg?ts=1792673862648&w=750",
+   "img": "https://static.zara.net/assets/public/7a01/c91b/d55349448b78/d91fa79fd245/00122330504-e1/00122330504-e1.jpg?ts=1792589960190&w=750",
+   "color": "Emerald",
+   "mine": [
+    "38",
+    "40"
+   ],
+   "size_class": "bottom",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Emerald",
+     "url": "https://www.zara.com/ge/en/flare-fit-corduroy-trousers-p00122330.html?v1=585945605",
+     "img": "https://static.zara.net/assets/public/7a01/c91b/d55349448b78/d91fa79fd245/00122330504-e1/00122330504-e1.jpg?ts=1792589960190&w=750",
+     "mine": [
+      "38",
+      "40"
+     ],
+     "price": 119.0
+    }
+   ]
+  },
+  {
+   "pid": "569375526",
+   "name": "PLANET HOLLYWOOD® RELAXED FIT T-SHIRT",
+   "url": "https://www.zara.com/ge/en/planet-hollywood--relaxed-fit-t-shirt-p04644300.html?v1=569375526",
+   "price": 65.0,
+   "old": 99.0,
+   "disc": 34,
+   "cat": "SALE /  / T-SHIRTS / VIEW ALL",
+   "family": "T-SHIRT",
+   "comp": "Outer Shell: 100% cotton",
+   "natural": 100.0,
+   "img": "https://static.zara.net/assets/public/479f/c0b9/c61e44178cea/da326ab5f343/04644300809-e1/04644300809-e1.jpg?ts=1786522687821&w=750",
    "color": "Mid-grey",
    "mine": [
     "L",
@@ -11449,21 +11501,21 @@
    "colors": [
     {
      "color": "Mid-grey",
-     "url": "https://www.zara.com/ge/en/chambray-shirt-with-tabs-p02911312.html?v1=594419354",
-     "img": "https://static.zara.net/assets/public/a3c8/04d1/bd134d37b38f/3522dc878a41/02911312809-e1/02911312809-e1.jpg?ts=1792673862648&w=750",
+     "url": "https://www.zara.com/ge/en/planet-hollywood--relaxed-fit-t-shirt-p04644300.html?v1=569375526",
+     "img": "https://static.zara.net/assets/public/479f/c0b9/c61e44178cea/da326ab5f343/04644300809-e1/04644300809-e1.jpg?ts=1786522687821&w=750",
      "mine": [
       "S",
       "M",
       "L"
      ],
-     "price": 119.0
+     "price": 65.0
     }
    ]
   },
   {
-   "pid": "583108689",
-   "name": "100% WOOL MANTECO® SUIT TROUSERS",
-   "url": "https://www.zara.com/ge/en/100-manteco--wool-suit-trousers-p01101638.html?v1=583108689",
+   "pid": "554994409",
+   "name": "100% WOOL REGULAR FIT SUIT TROUSERS",
+   "url": "https://www.zara.com/ge/en/100-wool-regular-fit-suit-trousers-p01221767.html?v1=554994409",
    "price": 199.0,
    "old": 299.0,
    "disc": 33,
@@ -11471,10 +11523,10 @@
    "family": "TROUSERS",
    "comp": "Outer Shell: 100% wool",
    "natural": 100.0,
-   "img": "https://static.zara.net/assets/public/a263/2cc8/30604a9ba146/b6c4fbeaab37/01101664807-e1/01101664807-e1.jpg?ts=1790767207700&w=750",
-   "color": "Anthracite grey",
+   "img": "https://static.zara.net/assets/public/7bc5/7520/74434240b1c2/378532431633/01221767800-e1/01221767800-e1.jpg?ts=1786452547806&w=750",
+   "color": "Black",
    "mine": [
-    "40"
+    "38"
    ],
    "size_class": "bottom",
    "verdict": "ok",
@@ -11482,129 +11534,29 @@
    "store": "Zara",
    "colors": [
     {
-     "color": "Anthracite grey",
-     "url": "https://www.zara.com/ge/en/100-manteco--wool-suit-trousers-p01101638.html?v1=583108689",
-     "img": "https://static.zara.net/assets/public/a263/2cc8/30604a9ba146/b6c4fbeaab37/01101664807-e1/01101664807-e1.jpg?ts=1790767207700&w=750",
+     "color": "Black",
+     "url": "https://www.zara.com/ge/en/100-wool-regular-fit-suit-trousers-p01221767.html?v1=554994409",
+     "img": "https://static.zara.net/assets/public/7bc5/7520/74434240b1c2/378532431633/01221767800-e1/01221767800-e1.jpg?ts=1786452547806&w=750",
      "mine": [
-      "40"
+      "38"
      ],
      "price": 199.0
     }
    ]
   },
   {
-   "pid": "564133509",
-   "name": "100% WOOL MANTECO® REGULAR FIT SUIT TROUSERS",
-   "url": "https://www.zara.com/ge/en/100-wool-manteco--regular-fit-suit-trousers-p01224554.html?v1=564133509",
-   "price": 199.0,
-   "old": 299.0,
-   "disc": 33,
-   "cat": "SALE /  / SUITS / VIEW ALL",
-   "family": "TROUSERS",
-   "comp": "Outer Shell: 100% wool",
-   "natural": 100.0,
-   "img": "https://static.zara.net/assets/public/fbee/3662/29e24747be21/b85cc65b784a/01224554422-e1/01224554422-e1.jpg?ts=1785739659279&w=750",
-   "color": "Dark navy",
-   "mine": [
-    "38",
-    "40"
-   ],
-   "size_class": "bottom",
-   "verdict": "ok",
-   "reason": "",
-   "store": "Zara",
-   "colors": [
-    {
-     "color": "Dark navy",
-     "url": "https://www.zara.com/ge/en/100-wool-manteco--regular-fit-suit-trousers-p01224554.html?v1=564133509",
-     "img": "https://static.zara.net/assets/public/fbee/3662/29e24747be21/b85cc65b784a/01224554422-e1/01224554422-e1.jpg?ts=1785739659279&w=750",
-     "mine": [
-      "38",
-      "40"
-     ],
-     "price": 199.0
-    }
-   ]
-  },
-  {
-   "pid": "557850332",
-   "name": "MANTECO® REGULAR FIT WOOL BLEND JACKET",
-   "url": "https://www.zara.com/ge/en/regular-fit-wool-blend-jacket-manteco--p04517500.html?v1=557850332",
-   "price": 399.0,
-   "old": 599.0,
-   "disc": 33,
-   "cat": "SALE /  / JACKETS | COATS / JACKETS",
-   "family": "WIND-JACKET",
-   "comp": "Outer Shell: 90% wool, 10% cashmere; Lining: 52% viscose, 48% polyester",
-   "natural": 100.0,
-   "img": "https://static.zara.net/assets/public/6d15/0563/8d8f42bcaef6/1ea711ac59ba/04517500700-e1/04517500700-e1.jpg?ts=1791906711446&w=750",
-   "color": "Brown",
-   "mine": [
-    "L",
-    "S"
-   ],
-   "size_class": "top",
-   "verdict": "ok",
-   "reason": "",
-   "store": "Zara",
-   "colors": [
-    {
-     "color": "Brown",
-     "url": "https://www.zara.com/ge/en/regular-fit-wool-blend-jacket-manteco--p04517500.html?v1=557850332",
-     "img": "https://static.zara.net/assets/public/6d15/0563/8d8f42bcaef6/1ea711ac59ba/04517500700-e1/04517500700-e1.jpg?ts=1791906711446&w=750",
-     "mine": [
-      "S",
-      "L"
-     ],
-     "price": 399.0
-    }
-   ]
-  },
-  {
-   "pid": "553341820",
-   "name": "RELAXED FIT LEATHER SPLIT SUEDE BLAZER",
-   "url": "https://www.zara.com/ge/en/relaxed-fit-split-suede-leather-blazer-p08281101.html?v1=553341820",
-   "price": 399.0,
-   "old": 599.0,
-   "disc": 33,
-   "cat": "SALE /  / OVERSHIRTS | BLAZERS / BLAZERS",
-   "family": "BLAZER",
-   "comp": "Outer Shell: 100% pig leather; Lining: 100% polyester",
-   "natural": 100.0,
-   "img": "https://static.zara.net/assets/public/71d7/31b3/d8ee4de58a8c/a53fddbcdd17/08281101642-e1/08281101642-e1.jpg?ts=1792420812555&w=750",
-   "color": "Dark orange",
-   "mine": [
-    "L"
-   ],
-   "size_class": "tailoring",
-   "verdict": "ok",
-   "reason": "",
-   "store": "Zara",
-   "colors": [
-    {
-     "color": "Dark orange",
-     "url": "https://www.zara.com/ge/en/relaxed-fit-split-suede-leather-blazer-p08281101.html?v1=553341820",
-     "img": "https://static.zara.net/assets/public/71d7/31b3/d8ee4de58a8c/a53fddbcdd17/08281101642-e1/08281101642-e1.jpg?ts=1792420812555&w=750",
-     "mine": [
-      "L"
-     ],
-     "price": 399.0
-    }
-   ]
-  },
-  {
-   "pid": "553306779",
-   "name": "100% WOOL SUIT TROUSERS",
-   "url": "https://www.zara.com/ge/en/100-wool-suit-trousers-p04595381.html?v1=553306779",
+   "pid": "561538686",
+   "name": "WASHED STRAIGHT-LEG TROUSERS",
+   "url": "https://www.zara.com/ge/en/washed-straight-leg-trousers-p05862330.html?v1=561538686",
    "price": 149.0,
    "old": 219.0,
    "disc": 32,
-   "cat": "SALE /  / SUITS / VIEW ALL",
+   "cat": "SALE /  / TROUSERS / VIEW ALL",
    "family": "TROUSERS",
-   "comp": "Outer Shell: 100% wool",
+   "comp": "Outer Shell: 100% cotton",
    "natural": 100.0,
-   "img": "https://static.zara.net/assets/public/a689/28f3/e5b448abb19a/9f73f64f9581/04595381401-e1/04595381401-e1.jpg?ts=1783949189360&w=750",
-   "color": "Navy blue",
+   "img": "https://static.zara.net/assets/public/4463/b48a/311442eaa34e/cc39f8f8b48c/05862330727-e1/05862330727-e1.jpg?ts=1790675102928&w=750",
+   "color": "Vanilla",
    "mine": [
     "38",
     "40"
@@ -11615,9 +11567,9 @@
    "store": "Zara",
    "colors": [
     {
-     "color": "Navy blue",
-     "url": "https://www.zara.com/ge/en/100-wool-suit-trousers-p04595381.html?v1=553306779",
-     "img": "https://static.zara.net/assets/public/a689/28f3/e5b448abb19a/9f73f64f9581/04595381401-e1/04595381401-e1.jpg?ts=1783949189360&w=750",
+     "color": "Vanilla",
+     "url": "https://www.zara.com/ge/en/washed-straight-leg-trousers-p05862330.html?v1=561538686",
+     "img": "https://static.zara.net/assets/public/4463/b48a/311442eaa34e/cc39f8f8b48c/05862330727-e1/05862330727-e1.jpg?ts=1790675102928&w=750",
      "mine": [
       "38",
       "40"
@@ -11627,54 +11579,52 @@
    ]
   },
   {
-   "pid": "557268348",
-   "name": "REGULAR FIT ZIP DENIM JACKET",
-   "url": "https://www.zara.com/ge/en/regular-fit-zip-denim-jacket-p04470300.html?v1=557268348",
-   "price": 179.0,
-   "old": 259.0,
-   "disc": 31,
-   "cat": "SALE /  / JACKETS | COATS / JACKETS",
-   "family": "WIND-JACKET",
-   "comp": "Outer Shell: 100% cotton",
+   "pid": "586978197",
+   "name": "COTTON BLEND STRAIGHT-LEG JEANS",
+   "url": "https://www.zara.com/ge/en/straight-leg-cotton-blend-jeans-p03991390.html?v1=586978197",
+   "price": 149.0,
+   "old": 219.0,
+   "disc": 32,
+   "cat": "SALE /  / JEANS / VIEW ALL",
+   "family": "TROUSERS",
+   "comp": "Outer Shell: 93% cotton, 7% wool",
    "natural": 100.0,
-   "img": "https://static.zara.net/assets/public/33cf/f595/470a44e4ac0c/e8a33a1bae8f/04470300711-e1/04470300711-e1.jpg?ts=1786628678285&w=750",
-   "color": "Sand",
+   "img": "https://static.zara.net/assets/public/e671/f4da/f11e44be9f2b/0b310e875845/03991390801-e1/03991390801-e1.jpg?ts=1792414414082&w=750",
+   "color": "Anthracite Grey",
    "mine": [
-    "L",
-    "M",
-    "S"
+    "38",
+    "40"
    ],
-   "size_class": "top",
+   "size_class": "bottom",
    "verdict": "ok",
    "reason": "",
    "store": "Zara",
    "colors": [
     {
-     "color": "Sand",
-     "url": "https://www.zara.com/ge/en/regular-fit-zip-denim-jacket-p04470300.html?v1=557268348",
-     "img": "https://static.zara.net/assets/public/33cf/f595/470a44e4ac0c/e8a33a1bae8f/04470300711-e1/04470300711-e1.jpg?ts=1786628678285&w=750",
+     "color": "Anthracite Grey",
+     "url": "https://www.zara.com/ge/en/straight-leg-cotton-blend-jeans-p03991390.html?v1=586978197",
+     "img": "https://static.zara.net/assets/public/e671/f4da/f11e44be9f2b/0b310e875845/03991390801-e1/03991390801-e1.jpg?ts=1792414414082&w=750",
      "mine": [
-      "S",
-      "M",
-      "L"
+      "38",
+      "40"
      ],
-     "price": 179.0
+     "price": 149.0
     }
    ]
   },
   {
-   "pid": "561136552",
-   "name": "COTTON/LINEN RELAXED FIT OVERSHIRT",
-   "url": "https://www.zara.com/ge/en/cotton-linen-relaxed-fit-overshirt-p00706752.html?v1=561136552",
+   "pid": "549535285",
+   "name": "RELAXED FIT POCKET OVERSHIRT",
+   "url": "https://www.zara.com/ge/en/relaxed-fit-overshirt-with-pockets-p02020223.html?v1=549535285",
    "price": 179.0,
    "old": 259.0,
    "disc": 31,
    "cat": "SALE /  / OVERSHIRTS | BLAZERS / OVERSHIRTS",
    "family": "OVERSHIRT",
-   "comp": "Outer Shell: 73% cotton, 27% linen; Lining: 76% polyester, 24% cotton, 100% polyester",
+   "comp": "Outer Shell: 83% cotton, 17% linen",
    "natural": 100.0,
-   "img": "https://static.zara.net/assets/public/485f/76b9/9c14471fbf97/ea8c4b2259cd/00706752982-e1/00706752982-e1.jpg?ts=1786359840104&w=750",
-   "color": "Sea green",
+   "img": "https://static.zara.net/assets/public/c6a3/2a07/3b7f40e88f39/08d8fac988c7/02020223055-e1/02020223055-e1.jpg?ts=1784133717117&w=750",
+   "color": "Grey / Blue",
    "mine": [
     "L"
    ],
@@ -11684,9 +11634,9 @@
    "store": "Zara",
    "colors": [
     {
-     "color": "Sea green",
-     "url": "https://www.zara.com/ge/en/cotton-linen-relaxed-fit-overshirt-p00706752.html?v1=561136552",
-     "img": "https://static.zara.net/assets/public/485f/76b9/9c14471fbf97/ea8c4b2259cd/00706752982-e1/00706752982-e1.jpg?ts=1786359840104&w=750",
+     "color": "Grey / Blue",
+     "url": "https://www.zara.com/ge/en/relaxed-fit-overshirt-with-pockets-p02020223.html?v1=549535285",
+     "img": "https://static.zara.net/assets/public/c6a3/2a07/3b7f40e88f39/08d8fac988c7/02020223055-e1/02020223055-e1.jpg?ts=1784133717117&w=750",
      "mine": [
       "L"
      ],
@@ -11695,52 +11645,18 @@
    ]
   },
   {
-   "pid": "545404744",
-   "name": "KNIT HENLEY T-SHIRT",
-   "url": "https://www.zara.com/ge/en/knit-henley-t-shirt-p06086301.html?v1=545404744",
-   "price": 89.0,
-   "old": 129.0,
+   "pid": "579201057",
+   "name": "PADDED COTTON RELAXED FIT JACKET",
+   "url": "https://www.zara.com/ge/en/relaxed-fit-padded-cotton-jacket-p04365349.html?v1=579201057",
+   "price": 179.0,
+   "old": 259.0,
    "disc": 31,
-   "cat": "SALE /  / T-SHIRTS / VIEW ALL",
-   "family": "SWEATER",
-   "comp": "Outer Shell: 100% cotton",
+   "cat": "SALE /  / JACKETS | COATS / JACKETS",
+   "family": "WIND-JACKET",
+   "comp": "Outer Shell: 100% cotton; Lining: 80% polyester, 20% cotton; Filling: 100% polyester",
    "natural": 100.0,
-   "img": "https://static.zara.net/assets/public/ebde/c981/911d43dd9296/fdf1caacbc05/06086301818-e1/06086301818-e1.jpg?ts=1783428893395&w=750",
-   "color": "Charcoal grey",
-   "mine": [
-    "L",
-    "M"
-   ],
-   "size_class": "top",
-   "verdict": "ok",
-   "reason": "",
-   "store": "Zara",
-   "colors": [
-    {
-     "color": "Charcoal grey",
-     "url": "https://www.zara.com/ge/en/knit-henley-t-shirt-p06086301.html?v1=545404744",
-     "img": "https://static.zara.net/assets/public/ebde/c981/911d43dd9296/fdf1caacbc05/06086301818-e1/06086301818-e1.jpg?ts=1783428893395&w=750",
-     "mine": [
-      "M",
-      "L"
-     ],
-     "price": 89.0
-    }
-   ]
-  },
-  {
-   "pid": "548984799",
-   "name": "RETRO FOOTBALL RELAXED FIT POLO SHIRT",
-   "url": "https://www.zara.com/ge/en/retro-football-relaxed-fit-polo-shirt-p03992329.html?v1=548984799",
-   "price": 89.0,
-   "old": 129.0,
-   "disc": 31,
-   "cat": "SALE /  / POLO SHIRTS / VIEW ALL",
-   "family": "POLO SHIRT",
-   "comp": "Outer Shell: 100% cotton",
-   "natural": 100.0,
-   "img": "https://static.zara.net/assets/public/876e/f757/f8a24c3cbbfa/670fd313b218/03992329251-e1/03992329251-e1.jpg?ts=1785234824059&w=750",
-   "color": "Oyster-white",
+   "img": "https://static.zara.net/assets/public/649b/a5ee/43eb47468e6e/456a33cd7fba/04365349506-e1/04365349506-e1.jpg?ts=1790675120637&w=750",
+   "color": "Light khaki",
    "mine": [
     "L",
     "M",
@@ -11752,22 +11668,54 @@
    "store": "Zara",
    "colors": [
     {
-     "color": "Oyster-white",
-     "url": "https://www.zara.com/ge/en/retro-football-relaxed-fit-polo-shirt-p03992329.html?v1=548984799",
-     "img": "https://static.zara.net/assets/public/876e/f757/f8a24c3cbbfa/670fd313b218/03992329251-e1/03992329251-e1.jpg?ts=1785234824059&w=750",
+     "color": "Light khaki",
+     "url": "https://www.zara.com/ge/en/relaxed-fit-padded-cotton-jacket-p04365349.html?v1=579201057",
+     "img": "https://static.zara.net/assets/public/649b/a5ee/43eb47468e6e/456a33cd7fba/04365349506-e1/04365349506-e1.jpg?ts=1790675120637&w=750",
      "mine": [
       "S",
       "M",
       "L"
+     ],
+     "price": 179.0
+    }
+   ]
+  },
+  {
+   "pid": "545461204",
+   "name": "COTTON/LINEN RELAXED FIT TROUSERS",
+   "url": "https://www.zara.com/ge/en/cotton-linen-relaxed-fit-trousers-p04470460.html?v1=545461204",
+   "price": 89.0,
+   "old": 129.0,
+   "disc": 31,
+   "cat": "SALE /  / LINEN / TROUSERS",
+   "family": "TROUSERS",
+   "comp": "Outer Shell: 86% cotton, 14% linen",
+   "natural": 100.0,
+   "img": "https://static.zara.net/assets/public/2b42/bf35/e2ce42eaaa2f/92870cf787db/02735116500-e1/02735116500-e1.jpg?ts=1785139763080&w=750",
+   "color": "Green",
+   "mine": [
+    "M"
+   ],
+   "size_class": "bottom",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Green",
+     "url": "https://www.zara.com/ge/en/cotton-linen-relaxed-fit-trousers-p04470460.html?v1=545461204",
+     "img": "https://static.zara.net/assets/public/2b42/bf35/e2ce42eaaa2f/92870cf787db/02735116500-e1/02735116500-e1.jpg?ts=1785139763080&w=750",
+     "mine": [
+      "M"
      ],
      "price": 89.0
     }
    ]
   },
   {
-   "pid": "545475002",
+   "pid": "545475001",
    "name": "REGULAR FIT RIBBED KNIT POLO SHIRT",
-   "url": "https://www.zara.com/ge/en/regular-fit-ribbed-knit-polo-shirt-p02893335.html?v1=545475002",
+   "url": "https://www.zara.com/ge/en/regular-fit-ribbed-knit-polo-shirt-p02893335.html?v1=545475001",
    "price": 89.0,
    "old": 129.0,
    "disc": 31,
@@ -11775,8 +11723,8 @@
    "family": "SWEATER",
    "comp": "Outer Shell: 100% cotton",
    "natural": 100.0,
-   "img": "https://static.zara.net/assets/public/e462/6586/2be94c698a4e/58451a74602d/02893335717-e1/02893335717-e1.jpg?ts=1785422370874&w=750",
-   "color": "Chocolate",
+   "img": "https://static.zara.net/assets/public/73ff/05d0/5f6843ba9ece/a71d0ff58175/02893335504-e1/02893335504-e1.jpg?ts=1785422369946&w=750",
+   "color": "Emerald",
    "mine": [
     "L",
     "M"
@@ -11787,19 +11735,9 @@
    "store": "Zara",
    "colors": [
     {
-     "color": "Chocolate",
-     "url": "https://www.zara.com/ge/en/regular-fit-ribbed-knit-polo-shirt-p02893335.html?v1=545475002",
-     "img": "https://static.zara.net/assets/public/e462/6586/2be94c698a4e/58451a74602d/02893335717-e1/02893335717-e1.jpg?ts=1785422370874&w=750",
-     "mine": [
-      "M",
-      "L"
-     ],
-     "price": 89.0
-    },
-    {
-     "color": "Ecru",
-     "url": "https://www.zara.com/ge/en/regular-fit-ribbed-knit-polo-shirt-p02893335.html?v1=545475000",
-     "img": "https://static.zara.net/assets/public/e678/4dcf/6956470cbf44/908351c5b038/02893335712-e1/02893335712-e1.jpg?ts=1785422372281&w=750",
+     "color": "Emerald",
+     "url": "https://www.zara.com/ge/en/regular-fit-ribbed-knit-polo-shirt-p02893335.html?v1=545475001",
+     "img": "https://static.zara.net/assets/public/73ff/05d0/5f6843ba9ece/a71d0ff58175/02893335504-e1/02893335504-e1.jpg?ts=1785422369946&w=750",
      "mine": [
       "M",
       "L"
@@ -11809,18 +11747,52 @@
    ]
   },
   {
-   "pid": "553816801",
-   "name": "WAXED-EFFECT RELAXED FIT JACKET",
-   "url": "https://www.zara.com/ge/en/waxed-effect-relaxed-fit-jacket-p02006302.html?v1=553816801",
+   "pid": "545466104",
+   "name": "REGULAR FIT TEXTURED KNIT POLO SHIRT",
+   "url": "https://www.zara.com/ge/en/textured-regular-fit-knit-polo-shirt-p03284445.html?v1=545466104",
+   "price": 89.0,
+   "old": 129.0,
+   "disc": 31,
+   "cat": "SALE /  / POLO SHIRTS / KNITWEAR",
+   "family": "SWEATER",
+   "comp": "Outer Shell: 100% cotton",
+   "natural": 100.0,
+   "img": "https://static.zara.net/assets/public/acb8/f413/5b1549b9ae08/1fd9a902b006/03284445524-e1/03284445524-e1.jpg?ts=1785422430366&w=750",
+   "color": "Green marl",
+   "mine": [
+    "L",
+    "M"
+   ],
+   "size_class": "top",
+   "verdict": "ok",
+   "reason": "",
+   "store": "Zara",
+   "colors": [
+    {
+     "color": "Green marl",
+     "url": "https://www.zara.com/ge/en/textured-regular-fit-knit-polo-shirt-p03284445.html?v1=545466104",
+     "img": "https://static.zara.net/assets/public/acb8/f413/5b1549b9ae08/1fd9a902b006/03284445524-e1/03284445524-e1.jpg?ts=1785422430366&w=750",
+     "mine": [
+      "M",
+      "L"
+     ],
+     "price": 89.0
+    }
+   ]
+  },
+  {
+   "pid": "555104804",
+   "name": "REGULAR FIT WAXED-EFFECT JACKET",
+   "url": "https://www.zara.com/ge/en/regular-fit-waxed-effect-jacket-p01437365.html?v1=555104804",
    "price": 229.0,
    "old": 329.0,
    "disc": 30,
    "cat": "SALE /  / JACKETS | COATS / JACKETS",
    "family": "WIND-JACKET",
-   "comp": "Outer Shell: 100% cotton; Lining: 55% polyester, 45% cotton",
+   "comp": "Outer Shell: 100% cotton; Lining: 65% polyester, 35% cotton, 100% polyester; Filling: 100% polyester, 100% polyester",
    "natural": 100.0,
-   "img": "https://static.zara.net/assets/public/3d7b/4ad9/e5d547ea8779/e034a2a59ab2/02006302642-e1/02006302642-e1.jpg?ts=1782393743892&w=750",
-   "color": "Dark orange",
+   "img": "https://static.zara.net/assets/public/0bd0/df76/3c2743798b15/28cef226a7bd/01437365898-e1/01437365898-e1.jpg?ts=1789031543882&w=750",
+   "color": "Dark anthracite",
    "mine": [
     "L",
     "M",
@@ -11832,9 +11804,9 @@
    "store": "Zara",
    "colors": [
     {
-     "color": "Dark orange",
-     "url": "https://www.zara.com/ge/en/waxed-effect-relaxed-fit-jacket-p02006302.html?v1=553816801",
-     "img": "https://static.zara.net/assets/public/3d7b/4ad9/e5d547ea8779/e034a2a59ab2/02006302642-e1/02006302642-e1.jpg?ts=1782393743892&w=750",
+     "color": "Dark anthracite",
+     "url": "https://www.zara.com/ge/en/regular-fit-waxed-effect-jacket-p01437365.html?v1=555104804",
+     "img": "https://static.zara.net/assets/public/0bd0/df76/3c2743798b15/28cef226a7bd/01437365898-e1/01437365898-e1.jpg?ts=1789031543882&w=750",
      "mine": [
       "S",
       "M",
@@ -11845,202 +11817,263 @@
    ]
   }
  ],
- "markdowns_nosize": [
-  {
-   "pid": "555475105",
-   "name": "LEATHER TOTE BAG",
-   "url": "https://www.zara.com/ge/en/leather-tote-bag-p13363820.html?v1=555475105",
-   "price": 349.0,
-   "old": 559.0,
-   "disc": 38,
-   "cat": "SALE /  / VIEW ALL / SHOES  | BAGS",
-   "family": "HAND BAG-RUCKSACK",
-   "comp": "Outer Shell: 100% cow leather",
-   "natural": 100.0,
-   "img": "https://static.zara.net/assets/public/ce4f/9ee1/415242328458/49789f8fc92b/13363820500-e1/13363820500-e1.jpg?ts=1787584931711&w=750",
-   "color": "Green",
-   "mine": [],
-   "size_class": "shoes",
-   "verdict": "nosize",
-   "reason": "твоего размера нет",
-   "store": "Zara",
-   "colors": [
-    {
-     "color": "Green",
-     "url": "https://www.zara.com/ge/en/leather-tote-bag-p13363820.html?v1=555475105",
-     "img": "https://static.zara.net/assets/public/ce4f/9ee1/415242328458/49789f8fc92b/13363820500-e1/13363820500-e1.jpg?ts=1787584931711&w=750",
-     "mine": [],
-     "price": 349.0
-    }
-   ]
-  }
- ],
+ "markdowns_nosize": [],
  "markdowns_rejected": [
   {
-   "name": "TEXTURED RELAXED FIT T-SHIRT",
-   "url": "https://www.zara.com/ge/en/textured-relaxed-fit-t-shirt-p03992430.html?v1=545425970",
-   "price": 65.0,
-   "old": 99.0,
-   "disc": 34,
-   "comp": "Outer Shell: 51% polyester, 49% cotton",
-   "reason": "натуральных волокон 49% — меньше 80%"
-  },
-  {
-   "name": "GEOMETRIC JACQUARD SHIRT",
-   "url": "https://www.zara.com/ge/en/geometric-jacquard-shirt-p01450400.html?v1=555071556",
-   "price": 79.0,
-   "old": 129.0,
-   "disc": 39,
-   "comp": "Outer Shell: 56% viscose, 44% cotton",
-   "reason": "натуральных волокон 44% — меньше 80%"
-  },
-  {
-   "name": "PINSTRIPE PLEATED SUIT TROUSERS",
-   "url": "https://www.zara.com/ge/en/pinstripe-pleated-suit-trousers-p04692951.html?v1=582750405",
-   "price": 149.0,
-   "old": 219.0,
-   "disc": 32,
-   "comp": "Outer Shell: 55% linen, 45% polyester",
-   "reason": "натуральных волокон 55% — меньше 80%"
-  },
-  {
-   "name": "LEATHER STRAPPY SANDALS",
-   "url": "https://www.zara.com/ge/en/leather-strap-sandals-p12706720.html?v1=545461706",
-   "price": 89.0,
-   "old": 149.0,
-   "disc": 40,
-   "comp": "Upper: 100% cow leather; Lining: 100% polyester; Sole: 100% sbs; Insole: 100% polyester",
-   "reason": "подкладка синтетическая"
-  },
-  {
-   "name": "LEATHER LOAFERS",
-   "url": "https://www.zara.com/ge/en/leather-loafers-p12615820.html?v1=545422880",
-   "price": 149.0,
-   "old": 219.0,
-   "disc": 32,
-   "comp": "Upper: 100% cow leather; Lining: 100% polyester; Sole: 100% sbs; Insole: 100% polyester",
-   "reason": "подкладка синтетическая"
-  },
-  {
-   "name": "FABRIC BAG WITH LEATHER DETAILS",
-   "url": "https://www.zara.com/ge/en/fabric-bag-with-leather-details-p13104920.html?v1=605493008",
-   "price": 199.0,
+   "name": "VELVET ZIP JACKET",
+   "url": "https://www.zara.com/ge/en/velvet-zip-up-jacket-p05854123.html?v1=567348978",
+   "price": 179.0,
    "old": 299.0,
-   "disc": 33,
-   "comp": "Outer Shell: 100% cotton, 100% cow leather, 100% polyester; Lining: 100% polyester",
-   "reason": "подкладка синтетическая"
-  },
-  {
-   "name": "HENLEY POLO SHIRT WITH POCKETS",
-   "url": "https://www.zara.com/ge/en/henley-polo-shirt-with-pockets-p01025147.html?v1=568363235",
-   "price": 119.0,
-   "old": 179.0,
-   "disc": 34,
-   "comp": "Outer Shell: 90% lyocell, 10% polyester",
+   "disc": 40,
+   "comp": "Outer Shell: 93% polyester, 7% elastane; Lining: 100% polyester",
    "reason": "натуральных волокон 0% — меньше 80%"
   },
   {
-   "name": "LEATHER BAREFOOT DECK SHOES",
-   "url": "https://www.zara.com/ge/en/barefoot-leather-deck-shoes-p12402820.html?v1=564157169",
-   "price": 129.0,
-   "old": 219.0,
-   "disc": 41,
-   "comp": "Upper: 100% cow leather; Lining: 100% polyester; Sole: 100% rubber; Insole: 86% polyamide, 14% elastane",
-   "reason": "подкладка синтетическая"
-  },
-  {
-   "name": "RELAXED FIT FLOWING SHIRT",
-   "url": "https://www.zara.com/ge/en/relaxed-fit-jacquard-shirt-p00706610.html?v1=545732274",
-   "price": 119.0,
-   "old": 179.0,
-   "disc": 34,
-   "comp": "Outer Shell: 87% lyocell, 13% polyester",
-   "reason": "натуральных волокон 0% — меньше 80%"
-  },
-  {
-   "name": "GEOMETRIC JACQUARD RELAXED FIT SHIRT",
-   "url": "https://www.zara.com/ge/en/geometric-jacquard-relaxed-fit-shirt-p01450300.html?v1=545496260",
-   "price": 79.0,
-   "old": 129.0,
-   "disc": 39,
-   "comp": "Outer Shell: 55% viscose, 45% cotton",
-   "reason": "натуральных волокон 45% — меньше 80%"
-  },
-  {
-   "name": "NYLON CROSSBODY BAG WITH FLAP",
-   "url": "https://www.zara.com/ge/en/nylon-crossbody-bag-with-flap-p13525820.html?v1=548224899",
+   "name": "RETRO-STYLE TRAINERS",
+   "url": "https://www.zara.com/ge/en/retro-style-trainers-p12288820.html?v1=548237557",
    "price": 79.0,
    "old": 119.0,
    "disc": 34,
-   "comp": "Outer Shell: 70% polyamide, 30% polyester; Lining: 100% polyester",
+   "comp": "Upper: 77% polyester, 13% elastane, 10% polyurethane; Lining: 46% cotton, 30% polyurethane, 24% polyester; Sole: 100% sbs; Insole: 86% polyamide, 14% elastane; Tongue: 86% polyester, 14% elastane",
    "reason": "натуральных волокон 0% — меньше 80%"
   },
   {
-   "name": "KNIT HENLEY T-SHIRT",
-   "url": "https://www.zara.com/ge/en/knit-henley-t-shirt-p05755313.html?v1=545405041",
-   "price": 89.0,
+   "name": "SHIMMER EFFECT FLOWING SHIRT",
+   "url": "https://www.zara.com/ge/en/flowing-shiny-effect-shirt-p08491804.html?v1=571678704",
+   "price": 79.0,
    "old": 129.0,
-   "disc": 31,
-   "comp": "Outer Shell: 86% viscose, 14% polyester",
+   "disc": 39,
+   "comp": "Outer Shell: 78% viscose, 22% polyester",
    "reason": "натуральных волокон 0% — меньше 80%"
   },
   {
-   "name": "TEXTURED COMFORT BERMUDA SHORTS",
-   "url": "https://www.zara.com/ge/en/textured-comfort-bermuda-shorts-p07484401.html?v1=593637588",
-   "price": 59.0,
-   "old": 109.0,
-   "disc": 46,
-   "comp": "Outer Shell: 57% cotton, 40% polyester, 3% elastane",
-   "reason": "натуральных волокон 57% — меньше 80%"
+   "name": "WATER-REPELLENT REGULAR FIT TRENCH COAT",
+   "url": "https://www.zara.com/ge/en/regular-fit-water-repellent-trench-coat-p05854400.html?v1=567416307",
+   "price": 259.0,
+   "old": 379.0,
+   "disc": 32,
+   "comp": "Outer Shell: 52% polyamide, 48% cotton; Lining: 65% polyester, 35% cotton, 100% polyester; Filling: 100% polyester",
+   "reason": "натуральных волокон 48% — меньше 80%"
   },
   {
-   "name": "REGULAR FIT STRIPED JACQUARD SHIRT",
-   "url": "https://www.zara.com/ge/en/regular-fit-striped-jacquard-shirt-p04187352.html?v1=563631553",
-   "price": 79.0,
-   "old": 129.0,
-   "disc": 39,
-   "comp": "Outer Shell: 68% cotton, 20% polyester, 8% viscose, 4% other fibres",
-   "reason": "натуральных волокон 68% — меньше 80%"
+   "name": "LEATHER CHELSEA BOOTS",
+   "url": "https://www.zara.com/ge/en/leather-chelsea-boots-p12007820.html?v1=557338861",
+   "price": 149.0,
+   "old": 219.0,
+   "disc": 32,
+   "comp": "Upper: 80% cow leather, 15% polyester, 5% elastodiene; Lining: 100% polyester; Sole: 100% sbs; Insole: 86% polyamide, 14% elastane",
+   "reason": "подкладка синтетическая"
   },
   {
-   "name": "TEXTURED SHIRT",
-   "url": "https://www.zara.com/ge/en/textured-shirt-p04333476.html?v1=545465808",
-   "price": 79.0,
-   "old": 129.0,
-   "disc": 39,
-   "comp": "Outer Shell: 74% cotton, 26% polyester",
-   "reason": "натуральных волокон 74% — меньше 80%"
+   "name": "RELAXED FIT TRACKSUIT TROUSERS",
+   "url": "https://www.zara.com/ge/en/relaxed-fit-tracksuit-trousers-p01437352.html?v1=549476434",
+   "price": 119.0,
+   "old": 179.0,
+   "disc": 34,
+   "comp": "Outer Shell: 65% polyester, 28% cotton, 7% elastane",
+   "reason": "натуральных волокон 28% — меньше 80%"
   },
   {
-   "name": "RELAXED FIT FLOWING BERMUDA SHORTS",
-   "url": "https://www.zara.com/ge/en/relaxed-fit-flowing-bermuda-shorts-p03715223.html?v1=545410137",
-   "price": 79.0,
-   "old": 129.0,
-   "disc": 39,
-   "comp": "Outer Shell: 72% lyocell, 28% polyester",
-   "reason": "натуральных волокон 0% — меньше 80%"
+   "name": "CASUAL LEATHER LOAFERS",
+   "url": "https://www.zara.com/ge/en/casual-leather-loafers-p12614720.html?v1=545474772",
+   "price": 149.0,
+   "old": 219.0,
+   "disc": 32,
+   "comp": "Upper: 100% cow leather; Lining: 100% polyester; Sole: 100% sbs; Insole: 100% polyester",
+   "reason": "подкладка синтетическая"
   },
   {
-   "name": "FLUID REGULAR FIT SHIRT",
-   "url": "https://www.zara.com/ge/en/fluid-regular-fit-shirt-p07545465.html?v1=545485650",
-   "price": 79.0,
-   "old": 129.0,
-   "disc": 39,
-   "comp": "Outer Shell: 86% viscose, 14% polyamide",
-   "reason": "натуральных волокон 0% — меньше 80%"
-  },
-  {
-   "name": "FLUID STRIPED REGULAR FIT POLO SHIRT",
-   "url": "https://www.zara.com/ge/en/fluid-striped-regular-fit-polo-shirt-p05372325.html?v1=547261219",
-   "price": 89.0,
-   "old": 129.0,
-   "disc": 31,
-   "comp": "Outer Shell: 67% lyocell, 29% cotton, 4% elastane",
+   "name": "STRIPED SUIT DOUBLE-BREASTED BLAZER",
+   "url": "https://www.zara.com/ge/en/striped-suit-double-breasted-blazer-p01040749.html?v1=577368840",
+   "price": 259.0,
+   "old": 379.0,
+   "disc": 32,
+   "comp": "Outer Shell: 51% polyester, 29% wool, 16% viscose, 4% elastane; Lining: 100% polyester",
    "reason": "натуральных волокон 29% — меньше 80%"
   },
   {
+   "name": "STRIPED SUIT REGULAR FIT TROUSERS",
+   "url": "https://www.zara.com/ge/en/striped-suit-regular-fit-trousers-p01041749.html?v1=577368838",
+   "price": 119.0,
+   "old": 179.0,
+   "disc": 34,
+   "comp": "Outer Shell: 51% polyester, 29% wool, 16% viscose, 4% elastane",
+   "reason": "натуральных волокон 29% — меньше 80%"
+  },
+  {
+   "name": "LINEN/VISCOSE RELAXED FIT TROUSERS",
+   "url": "https://www.zara.com/ge/en/linen-viscose-relaxed-fit-trousers-p00706288.html?v1=560228635",
+   "price": 119.0,
+   "old": 179.0,
+   "disc": 34,
+   "comp": "Outer Shell: 63% linen, 37% viscose",
+   "reason": "натуральных волокон 63% — меньше 80%"
+  },
+  {
+   "name": "CHUNKY BASKETBALL TRAINERS",
+   "url": "https://www.zara.com/ge/en/chunky-basketball-trainers-p12262820.html?v1=561599024",
+   "price": 89.0,
+   "old": 149.0,
+   "disc": 40,
+   "comp": "Upper: 100% polyurethane; Lining: 100% polyester; Sole: 100% polyurethane; Insole: 100% polyester; Tongue: 100% polyurethane",
+   "reason": "натуральных волокон 0% — меньше 80%"
+  },
+  {
+   "name": "COMFORT REGULAR FIT BERMUDA SHORTS",
+   "url": "https://www.zara.com/ge/en/comfort-regular-fit-bermuda-shorts-p00347891.html?v1=548226667",
+   "price": 59.0,
+   "old": 109.0,
+   "disc": 46,
+   "comp": "Outer Shell: 83% polyester, 13% viscose, 4% elastane",
+   "reason": "натуральных волокон 0% — меньше 80%"
+  },
+  {
+   "name": "COMFORT REGULAR FIT BERMUDA SHORTS",
+   "url": "https://www.zara.com/ge/en/comfort-regular-fit-bermuda-shorts-p00347891.html?v1=545486300",
+   "price": 59.0,
+   "old": 109.0,
+   "disc": 46,
+   "comp": "Outer Shell: 86% polyester, 12% viscose, 2% elastane",
+   "reason": "натуральных волокон 0% — меньше 80%"
+  },
+  {
+   "name": "COTTON-LYOCELL REGULAR FIT SHIRT",
+   "url": "https://www.zara.com/ge/en/cotton-lyocell-regular-fit-shirt-p01028446.html?v1=568335751",
+   "price": 119.0,
+   "old": 179.0,
+   "disc": 34,
+   "comp": "Outer Shell: 61% cotton, 39% lyocell",
+   "reason": "натуральных волокон 61% — меньше 80%"
+  },
+  {
+   "name": "LYOCELL AND COTTON PLEATED TROUSERS",
+   "url": "https://www.zara.com/ge/en/lyocell-and-cotton-pleated-trousers-p08281254.html?v1=564520553",
+   "price": 119.0,
+   "old": 179.0,
+   "disc": 34,
+   "comp": "Outer Shell: 58% lyocell, 42% cotton",
+   "reason": "натуральных волокон 42% — меньше 80%"
+  },
+  {
+   "name": "REGULAR FIT STRIPED JACQUARD SHIRT",
+   "url": "https://www.zara.com/ge/en/regular-fit-striped-jacquard-shirt-p04187352.html?v1=545490393",
+   "price": 79.0,
+   "old": 129.0,
+   "disc": 39,
+   "comp": "Outer Shell: 70% cotton, 25% polyester, 5% other fibres",
+   "reason": "натуральных волокон 70% — меньше 80%"
+  },
+  {
+   "name": "FLUID LINEN - LYOCELL SHIRT",
+   "url": "https://www.zara.com/ge/en/fluid-linen---lyocell-shirt-p06089465.html?v1=564205318",
+   "price": 99.0,
+   "old": 159.0,
+   "disc": 38,
+   "comp": "Outer Shell: 57% linen, 43% lyocell",
+   "reason": "натуральных волокон 57% — меньше 80%"
+  },
+  {
+   "name": "REGULAR FIT SHIRT",
+   "url": "https://www.zara.com/ge/en/regular-fit-shirt-p04493144.html?v1=545486252",
+   "price": 99.0,
+   "old": 159.0,
+   "disc": 38,
+   "comp": "Outer Shell: 60% cotton, 40% polyester",
+   "reason": "натуральных волокон 60% — меньше 80%"
+  },
+  {
+   "name": "TEXTURED REGULAR FIT BERMUDA SHORTS",
+   "url": "https://www.zara.com/ge/en/textured-regular-fit-bermuda-shorts-p07147476.html?v1=545485756",
+   "price": 79.0,
+   "old": 129.0,
+   "disc": 39,
+   "comp": "Outer Shell: 78% cotton, 22% polyester",
+   "reason": "натуральных волокон 78% — меньше 80%"
+  },
+  {
+   "name": "PLAIN TOTE BAG",
+   "url": "https://www.zara.com/ge/en/plain-tote-bag-p13359820.html?v1=545485890",
+   "price": 79.0,
+   "old": 119.0,
+   "disc": 34,
+   "comp": "Outer Shell: 100% polyurethane; Lining: 100% polyester",
+   "reason": "натуральных волокон 0% — меньше 80%"
+  },
+  {
+   "name": "LEATHER COMBINATION ESPADRILLES",
+   "url": "https://www.zara.com/ge/en/leather-mix-espadrilles-p12710820.html?v1=545461641",
+   "price": 79.0,
+   "old": 119.0,
+   "disc": 34,
+   "comp": "Upper: 56% cow leather, 36% cotton, 8% polyester; Lining: 100% polyester; Sole: 100% sbs; Insole: 86% polyamide, 14% elastane",
+   "reason": "подкладка синтетическая"
+  },
+  {
+   "name": "STRAPPY SANDALS",
+   "url": "https://www.zara.com/ge/en/strappy-sandals-p12792820.html?v1=545461604",
+   "price": 89.0,
+   "old": 179.0,
+   "disc": 50,
+   "comp": "Upper: 90% polyurethane, 10% zamak; Lining: 90% polyester, 10% polyurethane; Sole: 100% sbs; Insole: 100% polyurethane",
+   "reason": "натуральных волокон 0% — меньше 80%"
+  },
+  {
+   "name": "LEATHER TOILETRY BAG",
+   "url": "https://www.zara.com/ge/en/leather-toiletry-bag-p13709920.html?v1=622926759",
+   "price": 119.0,
+   "old": 179.0,
+   "disc": 34,
+   "comp": "Outer Shell: 100% cow leather; Lining: 100% polyester",
+   "reason": "подкладка синтетическая"
+  },
+  {
+   "name": "REGULAR FIT STRIPED SHIRT",
+   "url": "https://www.zara.com/ge/en/regular-fit-striped-shirt-p02013938.html?v1=547866944",
+   "price": 119.0,
+   "old": 179.0,
+   "disc": 34,
+   "comp": "Outer Shell: 77% viscose, 14% polyamide, 9% lyocell",
+   "reason": "натуральных волокон 0% — меньше 80%"
+  },
+  {
+   "name": "REGULAR FIT PARKA WITH POCKETS",
+   "url": "https://www.zara.com/ge/en/regular-fit-pocket-parka-p03286505.html?v1=582663720",
+   "price": 229.0,
+   "old": 329.0,
+   "disc": 30,
+   "comp": "Outer Shell: 54% cotton, 37% polyester, 9% polyamide; Lining: 100% cotton, 100% polyester, 100% polyamide",
+   "reason": "натуральных волокон 54% — меньше 80%"
+  },
+  {
+   "name": "LEATHER HIKING ANKLE BOOT",
+   "url": "https://www.zara.com/ge/en/leather-hiking-ankle-boots-p12014920.html?v1=604594937",
+   "price": 199.0,
+   "old": 299.0,
+   "disc": 33,
+   "comp": "Upper: 100% cow leather; Lining: 100% polyester; Sole: 100% sbs; Insole: 100% polyester; Tongue: 100% cow leather",
+   "reason": "подкладка синтетическая"
+  },
+  {
+   "name": "HOUNDSTOOTH DOUBLE-BREASTED BLAZER",
+   "url": "https://www.zara.com/ge/en/houndstooth-double-breasted-blazer-p01132742.html?v1=578537382",
+   "price": 259.0,
+   "old": 379.0,
+   "disc": 32,
+   "comp": "Outer Shell: 55% polyester, 30% wool, 15% linen; Lining: 100% polyester",
+   "reason": "натуральных волокон 45% — меньше 80%"
+  },
+  {
+   "name": "RETRO FOOTBALL RELAXED FIT POLO SHIRT",
+   "url": "https://www.zara.com/ge/en/relaxed-fit-retro-football-polo-shirt-p04087327.html?v1=549492954",
+   "price": 89.0,
+   "old": 129.0,
+   "disc": 31,
+   "comp": "Outer Shell: 48% cotton, 48% polyester, 4% elastane",
+   "reason": "натуральных волокон 48% — меньше 80%"
+  },
+  {
    "name": "REGULAR FIT TEXTURED SHIRT",
-   "url": "https://www.zara.com/ge/en/regular-fit-textured-shirt-p03277401.html?v1=545485748",
+   "url": "https://www.zara.com/ge/en/regular-fit-textured-shirt-p03277401.html?v1=545485752",
    "price": 79.0,
    "old": 129.0,
    "disc": 39,
@@ -12048,121 +12081,31 @@
    "reason": "натуральных волокон 65% — меньше 80%"
   },
   {
-   "name": "FLUID RELAXED FIT SHIRT",
-   "url": "https://www.zara.com/ge/en/relaxed-fit-flowing-shirt-p03715840.html?v1=548068028",
-   "price": 79.0,
-   "old": 129.0,
-   "disc": 39,
-   "comp": "Outer Shell: 72% lyocell, 28% polyester",
-   "reason": "натуральных волокон 0% — меньше 80%"
-  },
-  {
-   "name": "COMFORT RELAXED FIT TROUSERS",
-   "url": "https://www.zara.com/ge/en/comfort-relaxed-fit-trousers-p07380123.html?v1=555454995",
+   "name": "FOLDABLE 25L SPORTS BACKPACK",
+   "url": "https://www.zara.com/ge/en/25l-foldable-sports-backpack-p13266620.html?v1=545413102",
    "price": 119.0,
    "old": 179.0,
    "disc": 34,
-   "comp": "Outer Shell: 63% polyester, 33% viscose, 4% elastane",
+   "comp": "Outer Shell: 100% polyamide, 100% polyester",
    "reason": "натуральных волокон 0% — меньше 80%"
   },
   {
-   "name": "RELAXED FIT VISCOSE/LINEN BERMUDA SHORTS",
-   "url": "https://www.zara.com/ge/en/relaxed-fit-viscose-linen-bermuda-shorts-p01437404.html?v1=545470424",
-   "price": 59.0,
-   "old": 109.0,
-   "disc": 46,
-   "comp": "Outer Shell: 60% viscose, 40% linen",
-   "reason": "натуральных волокон 40% — меньше 80%"
-  },
-  {
-   "name": "RELAXED FIT FLOWING SHIRT",
-   "url": "https://www.zara.com/ge/en/relaxed-fit-flowing-shirt-p04364653.html?v1=545412607",
-   "price": 99.0,
-   "old": 159.0,
-   "disc": 38,
-   "comp": "Outer Shell: 92% lyocell, 8% polyester",
-   "reason": "натуральных волокон 0% — меньше 80%"
-  },
-  {
-   "name": "STRAIGHT-LEG LYOCELL/COTTON TROUSERS",
-   "url": "https://www.zara.com/ge/en/lyocell-cotton-straight-leg-trousers-p06786801.html?v1=549681524",
-   "price": 99.0,
-   "old": 159.0,
-   "disc": 38,
-   "comp": "Outer Shell: 65% lyocell, 35% cotton",
-   "reason": "натуральных волокон 35% — меньше 80%"
-  },
-  {
-   "name": "RELAXED FIT COLLARLESS SUIT BLAZER",
-   "url": "https://www.zara.com/ge/en/relaxed-fit-collarless-suit-blazer-p00706864.html?v1=545422939",
-   "price": 259.0,
-   "old": 379.0,
-   "disc": 32,
-   "comp": "Outer Shell: 85% viscose, 15% linen; Lining: 75% polyester, 25% cotton",
-   "reason": "натуральных волокон 15% — меньше 80%"
-  },
-  {
-   "name": "RELAXED FIT DOUBLE-BREASTED BLAZER",
-   "url": "https://www.zara.com/ge/en/relaxed-fit-double-breasted-blazer-p04701872.html?v1=545422920",
+   "name": "HIGH COLLAR RELAXED FIT SUIT BLAZER",
+   "url": "https://www.zara.com/ge/en/high-collar-relaxed-fit-suit-blazer-p01054292.html?v1=588462044",
    "price": 259.0,
    "old": 429.0,
    "disc": 40,
-   "comp": "Outer Shell: 49% linen, 26% cotton, 25% polyester; Lining: 65% polyester, 35% cotton, 100% polyester",
-   "reason": "натуральных волокон 75% — меньше 80%"
+   "comp": "Outer Shell: 69% polyester, 22% viscose, 9% wool; Lining: 100% polyester, 95% polyester, 5% elastane",
+   "reason": "натуральных волокон 9% — меньше 80%"
   },
   {
-   "name": "STRIPED RELAXED FIT SHIRT",
-   "url": "https://www.zara.com/ge/en/striped-relaxed-fit-shirt-p01038634.html?v1=575807439",
-   "price": 119.0,
-   "old": 179.0,
-   "disc": 34,
-   "comp": "Outer Shell: 83% viscose, 17% polyamide",
-   "reason": "натуральных волокон 0% — меньше 80%"
-  },
-  {
-   "name": "COMFORT SUIT BLAZER",
-   "url": "https://www.zara.com/ge/en/comfort-suit-blazer-p04456999.html?v1=545486286",
-   "price": 199.0,
-   "old": 299.0,
-   "disc": 33,
-   "comp": "Outer Shell: 54% polyester, 39% viscose, 7% elastane; Lining: 100% polyester, 95% polyester, 5% elastane",
-   "reason": "натуральных волокон 0% — меньше 80%"
-  },
-  {
-   "name": "RELAXED FIT WESTERN SHIRT",
-   "url": "https://www.zara.com/ge/en/relaxed-fit-western-shirt-p03127327.html?v1=585333996",
-   "price": 119.0,
-   "old": 179.0,
-   "disc": 34,
-   "comp": "Outer Shell: 58% cotton, 27% viscose, 15% polyester",
-   "reason": "натуральных волокон 58% — меньше 80%"
-  },
-  {
-   "name": "RELAXED FIT FLOWING POLO SHIRT",
-   "url": "https://www.zara.com/ge/en/relaxed-fit-flowing-polo-shirt-p01195325.html?v1=545447383",
-   "price": 79.0,
-   "old": 129.0,
-   "disc": 39,
-   "comp": "Outer Shell: 93% viscose, 7% polyester",
-   "reason": "натуральных волокон 0% — меньше 80%"
-  },
-  {
-   "name": "RELAXED FIT FLOWING SHIRT",
-   "url": "https://www.zara.com/ge/en/relaxed-fit-flowing-shirt-p06352516.html?v1=600163693",
-   "price": 119.0,
-   "old": 179.0,
-   "disc": 34,
-   "comp": "Outer Shell: 64% polyester, 36% lyocell",
-   "reason": "натуральных волокон 0% — меньше 80%"
-  },
-  {
-   "name": "RELAXED FIT FLOWING SHIRT",
-   "url": "https://www.zara.com/ge/en/relaxed-fit-jacquard-shirt-p00706610.html?v1=545732275",
-   "price": 119.0,
-   "old": 179.0,
-   "disc": 34,
-   "comp": "Outer Shell: 87% lyocell, 13% polyester",
-   "reason": "натуральных волокон 0% — меньше 80%"
+   "name": "REGULAR FIT POCKET PARKA",
+   "url": "https://www.zara.com/ge/en/regular-fit-pocket-parka-p03286505.html?v1=582663719",
+   "price": 229.0,
+   "old": 329.0,
+   "disc": 30,
+   "comp": "Outer Shell: 54% cotton, 37% polyester, 9% polyamide; Lining: 100% cotton, 100% polyester, 100% polyamide",
+   "reason": "натуральных волокон 54% — меньше 80%"
   }
  ],
  "log": [
@@ -12237,7 +12180,7 @@
   "· miansai-2mm None  www.toddsnyder.com: 403",
   "✓ miansai-4mm 641  размер: M,L",
   "· tomwood-cushion None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
-  "✓ legramme-7g 1666  размер: 18",
+  "✓ legramme-7g 1666  размер: 18,19,20",
   "· hermes-ancre None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
   "✓ ald-cap 189  размер: Pine Grove / One Size",
   "· acne-face-beanie None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
@@ -12245,7 +12188,7 @@
   "· rl-cap None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
   "✓ cz-wool-scarf 89.0 129.0 размер: ",
   "✓ md-fringe-scarf 160.0 290.0 размер: ",
-  "✓ md-cash-scarf 370.0 690.0 размер: 01",
+  "✓ md-cash-scarf 370.0 690.0 размер: ",
   "· cos-cash-scarf None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
   "✓ begg-arran 1215  размер: Default Title",
   "· lp-grande-unita None  Магазин не отдаёт цены автоматически или закрыт защитой от ботов",
@@ -12271,7 +12214,7 @@
   "✓ shave-blades 95  размер: ",
   "✓ shave-gel 24  размер: ",
   "✓ z-trench 259.0 379.0 размер: S,M,L",
-  "✓ z-retro 119.0 179.0 размер: ",
+  "✓ z-retro 119.0 179.0 размер: 42",
   "✓ z-knit-blue 119.0 159.0 размер: M,L",
   "✓ z-track 129.0 179.0 размер: S,L",
   "✓ z-cap 49.0 69.0 размер: M",
@@ -12299,15 +12242,15 @@
   "✓ sp15 969  размер: Small / Black / Standard,Medium / Black / Standard,Large / Black / Standard,Extra Large / Black / Standard",
   "✓ sp16 99.0 129.0 размер: S,M",
   "✓ sp17 849  размер: ",
-  "✓ sp18 89.0 129.0 размер: M",
-  "✓ sp19 65.0 109.0 размер: S,M,L",
+  "✓ sp18 89.0 129.0 размер: M,L",
+  "✓ sp19 65.0 109.0 размер: S,M",
   "· sp20 None  reigningchamp.com: 404",
   "✓ sp21 399  размер: ",
   "✓ sp22 65.0 109.0 размер: S,M,L",
-  "✓ sp23 265  размер: XX Large / Heather Natural / Standard",
-  "✓ sp24 428  размер: Small / Coffee / Standard,Medium / Coffee / Standard,Large / Coffee / Standard,Extra Large / Coffee / Standard",
+  "✓ sp23 265  размер: Large / Heather Natural / Standard,XX Large / Heather Natural / Standard",
+  "✓ sp24 428  размер: Small / Coffee / Standard,Medium / Coffee / Standard,Large / Coffee / Standard",
   "· sp25 None  Zara: не JSON (вероятно, защита от ботов)",
-  "✓ sp26 99.0 129.0 размер: S",
+  "✓ sp26 99.0 129.0 размер: S,M,L",
   "✓ sp27 1055  размер: Small / Heather Black / Standard,Medium / Heather Black / Standard,Large / Heather Black / Standard,Extra Large / Heather Black / Standard,XX Large / Heather Black / Standard",
   "✓ sp28 428  размер: ",
   "✓ sp29 99.0 129.0 размер: M",
@@ -12318,7 +12261,7 @@
   "✓ sp34 396  размер: Small / Heather Natural / Slim,Medium / Heather Natural / Slim,Large / Heather Natural / Slim,Extra Large / Heather Natural / Slim,XX Large / Heather Natural / Slim",
   "✓ sp35 129.0 179.0 размер: M",
   "✓ sp37 297  размер: ",
-  "✓ sp38 79.0 109.0 размер: ",
+  "✓ sp38 79.0 109.0 размер: M",
   "✓ sp39 244  размер: ",
   "✓ sp40 333  размер: ",
   "✓ sp42 99.0 119.0 размер: ",
@@ -12354,7 +12297,7 @@
   "· sp73 None  reigningchamp.com: 404",
   "· sp74 None  reigningchamp.com: 404",
   "✓ sp75 492  размер: Small / Atlantic / Slim,Medium / Atlantic / Slim,Large / Atlantic / Slim,Extra Large / Atlantic / Slim",
-  "✓ sp76 969  размер: Medium / Navy / Relaxed,Large / Navy / Relaxed,Extra Large / Navy / Relaxed",
+  "✓ sp76 969  размер: Medium / Navy / Relaxed,Large / Navy / Relaxed,Extra Large / Navy / Relaxed,XX Large / Navy / Relaxed",
   "✓ sp77 587  размер: Extra Small / Navy/Championship White / Standard,Small / Navy/Championship White / Standard,Medium / Navy/Championship White / Standard,Large / Navy/Championship White / Standard",
   "· sp78 None  Не читается сборщиком: проверять вручную",
   "✓ sp79 648  размер: S,M,L",
@@ -12364,66 +12307,47 @@
   "✓ sp85 523  размер: S,M,L",
   "✓ sp86 99.0 159.0 размер: M,L",
   "✓ sp87 359  размер: ",
-  "Zara: категорий для уценок — 61",
-  "Zara: уценок от 30% — 1677"
+  "Zara: категорий для уценок — 62",
+  "Zara: уценок от 30% — 1723"
  ],
  "weather": {
   "today": {
-   "date": "2026-12-21",
-   "weekday": "понедельник",
-   "wd": 0,
-   "tmax": 10.8,
-   "tmin": -2.6,
-   "feel_max": 7.6,
-   "feel_min": -5.9,
-   "eve": 1.3,
-   "eve_feel": -2.1,
-   "precip": 0.0,
-   "pop": 0,
-   "code": 3,
-   "sky": "пасмурно",
-   "wind": 11.5,
-   "eff": 9.2,
-   "season": "win"
-  },
-  "tomorrow": {
    "date": "2026-12-22",
    "weekday": "вторник",
    "wd": 1,
-   "tmax": 4.0,
-   "tmin": -2.3,
-   "feel_max": 0.8,
-   "feel_min": -5.6,
-   "eve": 0.1,
-   "eve_feel": -2.6,
+   "tmax": 4.2,
+   "tmin": -2.9,
+   "feel_max": 1.2,
+   "feel_min": -6.2,
+   "eve": 1.3,
+   "eve_feel": -1.1,
    "precip": 0.0,
-   "pop": 0,
+   "pop": 3,
    "code": 3,
    "sky": "пасмурно",
-   "wind": 10.3,
-   "eff": 2.4,
+   "wind": 10.4,
+   "eff": 2.7,
+   "season": "win"
+  },
+  "tomorrow": {
+   "date": "2026-12-23",
+   "weekday": "среда",
+   "wd": 2,
+   "tmax": 7.0,
+   "tmin": -1.0,
+   "feel_max": 3.4,
+   "feel_min": -3.2,
+   "eve": 0.2,
+   "eve_feel": -2.5,
+   "precip": 0.0,
+   "pop": 3,
+   "code": 3,
+   "sky": "пасмурно",
+   "wind": 11.3,
+   "eff": 5.2,
    "season": "win"
   },
   "recent": [
-   {
-    "date": "2026-11-28",
-    "weekday": "суббота",
-    "wd": 5,
-    "tmax": 12.4,
-    "tmin": -0.4,
-    "feel_max": 9.3,
-    "feel_min": -3.9,
-    "eve": 5.1,
-    "eve_feel": 2.8,
-    "precip": 0.0,
-    "pop": 0,
-    "code": 3,
-    "sky": "пасмурно",
-    "wind": 8.4,
-    "eff": 10.9,
-    "season": "cm",
-    "at": "22:43"
-   },
    {
     "date": "2026-11-29",
     "weekday": "воскресенье",
@@ -12803,6 +12727,25 @@
     "eff": 9.2,
     "season": "win",
     "at": "16:36"
+   },
+   {
+    "date": "2026-12-22",
+    "weekday": "вторник",
+    "wd": 1,
+    "tmax": 4.2,
+    "tmin": -2.9,
+    "feel_max": 1.2,
+    "feel_min": -6.2,
+    "eve": 1.3,
+    "eve_feel": -1.1,
+    "precip": 0.0,
+    "pop": 3,
+    "code": 3,
+    "sky": "пасмурно",
+    "wind": 10.4,
+    "eff": 2.7,
+    "season": "win",
+    "at": "16:25"
    }
   ]
  }
